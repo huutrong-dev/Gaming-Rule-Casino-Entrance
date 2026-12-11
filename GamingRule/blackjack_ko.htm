@@ -1,0 +1,294 @@
+﻿
+
+
+    <!DOCTYPE html>
+<html >
+
+<head>
+
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <!-- <meta name="viewport" content="width=device-width, initial-scale=1"> -->
+	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+    <meta name="description" content="">
+    <meta name="author" content="">
+
+    <title>Gaming Rule</title>
+
+    <!-- Bootstrap Core CSS -->
+    <link href="bootstrap/css/bootstrap.min.css" rel="stylesheet">
+
+   
+    <!-- <script src="Scripts/jquery-1.4.1.min.js" type="text/javascript"></script> -->
+  <script>
+  document.onselectstart = function()
+{
+    window.getSelection().removeAllRanges();
+};
+</script>
+    <!-- Custom Fonts -->
+    <link href="bootstrap/font-awesome/css/font-awesome.min.css" rel="stylesheet" type="text/css">
+
+   <script src="Scripts/jquery-1.4.1.min.js" type="text/javascript"></script>
+  <script>
+      document.onselectstart = function () {
+          window.getSelection().removeAllRanges();
+      };
+</script>
+
+  <script>
+
+      var idleTime = 30000;
+		var idleTimer;
+
+		function startIdleTimer() {
+			idleTimer = setTimeout(goHome, idleTime);
+		}
+
+		function resetIdleTimer() {
+			clearTimeout(idleTimer);
+			startIdleTimer();
+		}
+
+		function goHome() {
+			window.location.href = "home.htm";
+		}
+
+		["touchstart","touchmove","click","scroll"].forEach(function(evt){
+			document.addEventListener(evt, resetIdleTimer, true);
+		});
+
+		startIdleTimer();
+            
+      
+    </script>
+ <script>
+	document.addEventListener('gesturestart', function (e) {
+		e.preventDefault();
+	});
+
+	document.addEventListener('touchmove', function (e) {
+    if (e.scale && e.scale !== 1) {
+        e.preventDefault();
+    }
+	}, { passive: false });
+
+	document.addEventListener('dblclick', function(e){
+		e.preventDefault();
+	}, { passive: false });
+</script>
+    
+  
+</head>
+
+<body style="overflow: -moz-scrollbars-vertical;overflow-x: hidden;">
+<Table width=100%>
+<tr>
+    <td width=10%><a href="home_ko.htm"><img border=0 width=69 height=80 id="Img1" src="assets/images/btn_back.png" alt=""></a></td>
+    <td width=80% style="text-align:center"> <span style="color:#6c000a;font-size:100px;font-weight:bold;font-family: 'Helvetica Neue',Helvetica,Arial,sans-serif;">게임 규칙</span></td>
+    <td width=10%></td>
+</tr>
+               
+           
+
+       
+    </Table>
+    <link href="assets/main.css" rel="stylesheet" type="text/css" />
+    <style>
+html, body{
+			overflow-y: auto;   
+			overflow-x: hidden; 
+			touch-action: pan-y;
+		}
+table.MsoTableGrid
+	{border:solid windowtext 1.0pt;
+	
+	
+	}
+ p.MsoNormal
+	{margin-top:0in;
+	margin-right:0in;
+	margin-bottom:10.0pt;
+	margin-left:0in;
+	line-height:115%;
+	
+	font-size:15.0pt;
+	padding:10px
+	}
+    ul.ul_cus     	     {
+		list-style: none;
+	     }
+
+ul.ul_cus li:before {
+		content: "\2663";
+	     }
+        .style6
+        {
+         
+            line-height: 115%;
+            vertical-align: baseline;
+         
+            font-family: Calibri, sans-serif;
+            margin-left: .5in;
+            margin-right: 0in;
+            margin-top: 0in;
+            margin-bottom: 10.0pt;
+        }
+        .style8
+        {
+         
+            line-height: 115%;
+            vertical-align: baseline;
+         
+            font-family: Calibri, sans-serif;
+            margin-left: .5in;
+            margin-right: 0in;
+            margin-top: 0in;
+            margin-bottom: .0001pt;
+        }
+        .style9
+        {
+         
+            line-height: 115%;
+            vertical-align: baseline;
+        
+            font-family: Calibri, sans-serif;
+            margin-left: .5in;
+            margin-right: 0in;
+            margin-top: 0in;
+            margin-bottom: .0001pt;
+        }
+        .style10
+        {
+            text-align: justify;
+        
+            line-height: 115%;
+         
+            font-family: Calibri, sans-serif;
+            margin-left: .5in;
+            margin-right: 0in;
+            margin-top: 0in;
+            margin-bottom: .0001pt;
+        }
+        .style11
+        {
+         
+            line-height: 115%;
+            vertical-align: baseline;
+         
+            font-family: Calibri, sans-serif;
+            margin-left: .5in;
+            margin-right: 0in;
+            margin-top: 0in;
+            margin-bottom: .0001pt;
+        }
+        .style12
+        {
+            color: #FF0000;
+        }
+    </style>
+<div style="padding:10px">
+
+<p class=MsoNormal align=center style='margin-bottom:0in;margin-bottom:.0001pt;
+text-align:center;line-height:normal'><b><span style='font-size:45.0pt;
+font-family:"Helvetica","sans-serif";mso-fareast-font-family:"Times New Roman";
+color:#333333'>블랙잭<o:p></o:p></span></b></p>
+<div class="game_rule">
+    <p class="MsoNormal">
+        <span lang="EN-US">블랙잭 또는 21 게임은 시대를 불문하고 가장 인기 있는 카지노 게임이다. 이 게임의 목적은 합이 21을 넘지 않으면서 21에 최대한 가깝게 가는 것이다.<o:p></o:p></span></p>
+    <p class="MsoNormal">
+        <span lang="EN-US">플레이어는 자신의 점수가 딜러보다 높으면 이긴다. 모든 그림 카드 (J, Q, K)는 10으로 간주하며 다른 카드는 액면 숫자로 계산한다. 단, 에이스는 1이나 11 중 어느 쪽으로도 계산할 수 있다. 받은 카드의 합이 21을 초과하지 않는 한 받을 수 있는 카드 수는 제한이 없다.<o:p></o:p></span></p>
+    <p class="MsoNormal">
+        <span lang="EN-US">블랙잭은 프랑스의 “Vingt-Et-Un” (20+1)이라는 게임에서 처음 유래된 것이다.<o:p></o:p></span></p>
+    <p class="MsoNormal">
+        <span lang="EN-US">이 게임이 미국에 건너온 후에는 “21”로 불렸는데 이 이름은 1930년대 네바다주에서 카지노 수가 점차 늘어나면서 독특한 베팅 방식으로 인해 블랙잭이라는 이름을 갖게 되었다. 새로운 배당률은 에이스와 잭 (J) 카드를 잡은 플레이어에게 10배 (10 to 1)의배당금을 지급했다. 당시에는 플레이어는 스페이드 에이스와 블랙잭 (스페이드 또는 클럽)을 잡아야 했다. 오늘날에는 블랙잭으로 받을 수 있는 최대 배당금은 3:2이다. 하지만 이는 아무 에이스와 아무 10점짜리 카드까지 확대되어 승률을 높였다.<o:p></o:p></span></p>
+    <p class="MsoNormal">
+        <span lang="EN-US">Grand Ho Tram Strip은 베트남에 기존의 블랙잭 버전을 도입했다.<o:p></o:p></span></p>
+  
+    <p class="MsoNormal">
+        <span lang="EN-US" style="text-align: left" class="headline2">플레이 방법</span></p>
+    <p class="MsoNormal">
+        <span lang="EN-US">플레이어는 카드를 받기 전에 걸고 싶은 액수의 돈을 건다. 각 플레이어는 자신이 앉아 있는 자리의 패만 컨트롤 할 수 있다. 플레이어는 카트가 배부되기 전에 페어에 사이드 베팅을 할 수 있다. 처음 두 카드가 페어일 경우 사이드 베팅을 한 플레이어는 11배의 배당을 받는다. 스플릿 후에도 페어 베팅을 선택할 수 있다. <o:p></o:p></span></p>
+    <p class="MsoNormal">
+        <span lang="EN-US">딜러는 그런 다음 “No More Bet”를 선언하며, 게임을 계속 진행한다.<o:p></o:p></span></p>
+    <p class="MsoNormal">
+        <span lang="EN-US">딜러는 플레이어들에게 각각 두 장의 카드를 뽑아서 나눠주며 (플레이어의 카드는 페이스-업으로 나눠주며, 플레이어는 카드에 손댈 수 없다), 딜러는 한 장만 갖는다.<o:p></o:p></span></p>
+    <p class="MsoNormal">
+        <span lang="EN-US">딜러는 자신의 카드가 에이스가 아닐 경우 서렌더 (Surrender)를 제의할 수 있다.<o:p></o:p></span></p>
+    <p class="MsoNormal">
+        <span lang="EN-US">딜러는 자신이 공개한 카드가 에이스일 경우 인슈어런스 (Insurance)를 제의할 수 있다.<o:p></o:p></span></p>
+    <p class="MsoNormal">
+        <span lang="EN-US">게임은 딜러 왼쪽에서부터 오른쪽으로 진행되면 각 플레이어는 자신의 패를 가지고 히트 (Hit)랄 것인지 스탠드 (Stand)할 것인지, 또는 더블 다운 (Double Down)할 것인지 스플릿 (Split)할 것인지를 정한다.<o:p></o:p></span></p>
+    <p class="MsoNormal">
+        <span>자신의 차례가 오면, 다음 선택을 해야 한다.<o:p></o:p></span></p>
+    <p class="MsoNormal">
+        <![if !supportLists]><span>·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        </span><![endif]><b><span>히트 (Hit):</span></b><span>&nbsp;카드 한 장을 더 받는다. 원하는 만큼 히트할 수 있다.<o:p></o:p></span></p>
+    <p class="MsoNormal">
+        <![if !supportLists]><span>·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        </span><![endif]><b><span>스탠드 (Stand):</span></b><span>&nbsp;자신의 순서를 건너 뛰고 다음 플레이어에게 패스한다.<o:p></o:p></span></p>
+    <p class="MsoNormal">
+        <![if !supportLists]><span>·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        </span><![endif]><b><span>더블 다운 (Double Down):</span></b><span>&nbsp;베팅액을 두배로 늘리고 딱 한 장의 카드만 더 받고 순서를 끝낸다.<o:p></o:p></span></p>
+    <p class="MsoNormal">
+        <![if !supportLists]><span>·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        </span><![endif]><b><span>스플릿 (Split):</span></b><span>&nbsp;두 장의 카드가 페어일 경우 (예를 들어 8 두 장), 두 장을 스플릿 하여 각각은 별도의 패로 하여 플레이한다. 각각에 대해 카드 한 장씩을 더 받은 후에 히트 (Hit)랄 것인지 스탠드 (Stand)할 것인지 결정한다. 패가 둘이기 때문에 각각에 베팅을 별도로 해야 한다.<o:p></o:p></span></p>
+    <p class="MsoNormal">
+        <![if !supportLists]><span>·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        </span><![endif]><b><span>서렌더 (Surrender):</span></b><span>&nbsp;대부분의 카지노는 이 옵션을 더 이상 제공하지 않는다. 서렌더는 패를 접고 베팅액의 절반을 돌려받는 것이다, 이는 플레이어가 스테이 하면 베팅액 전체를 잃을 가능성이 있는 경우 (예를 들어 플레이어의 카드의 합이 16이고 딜러의 페이스-업 카드가 10인 경우)에는 좋은 선택이 될 수 있다.<o:p></o:p></span></p>
+    <p class="MsoNormal">
+        <![if !supportLists]><span>·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        </span><![endif]><b><span lang="EN-US">이븐 머니(Even Money):</b><span>&nbsp;</span><span 
+            lang="EN-US">플레이어가 블랙잭이 나오고 딜러의 첫번째 페이스-업 카드가 에이스인 경우, 이븐 머니를 요청하면 게임 결과에 상관없이 즉시 1:1 배당을 받는다.<span><o:p></o:p></span></p>
+    <p class="MsoNormal">
+        <span lang="EN-US">모든 플레이어들이 위에서 설명한 결정을 마치면 딜러는 최소 17이 나올 때까지 카드를 계속 뽑아야 한다.<o:p></o:p></span></p>
+    <p class="MsoNormal">
+        <span lang="EN-US">딜러의 패가 21을 초과하게 되면 블랙잭을 제외한 모든 패는 1:1을 지급 받는다. 딜러의 패가 21을 초과하지 않을 경우 딜러의 패보다 높은 패를 가진 플레이어는 배당을 받고 낮은 패를 가진 플레이어는 패배한다.<o:p></o:p></span></p>
+    <p class="MsoNormal">
+        <b><span lang="EN-US"><o:p>&nbsp;</o:p><span class="style12">세부규칙<span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        </span></span><o:p></o:p></span></b></p>
+    <p class="style8" style="mso-add-space: auto; mso-list: l1 level1 lfo2;">
+        <![if !supportLists]><span lang="EN-US">1.<span>&nbsp;&nbsp; </span></span><![endif]>
+        <span lang="EN-US">게임 중간에 잘못 나눠준 카드는 슈에 있는 다음 카드로 간주하여 계속 사용한다.<span><o:p></o:p></span></span></p>
+    <p class="style9" style="mso-add-space: auto; mso-list: l1 level1 lfo2;">
+        <![if !supportLists]><span lang="EN-US">2.<span>&nbsp;&nbsp; </span></span><![endif]>
+        <span lang="EN-US">딜러의 패로 잘못 뽑은 카드는 해당 카드가 노출되지 않은 경우에는 버린다. 해당 카드가 노출된 경우에는 슈의 립 아래에 두고 다음 카드로 사용한다.<span><o:p></o:p></span></span></p>
+    <p class="style9" style="mso-add-space: auto; mso-list: l1 level1 lfo2;">
+        <![if !supportLists]><span lang="EN-US">3.<span>&nbsp;&nbsp; </span></span><![endif]>
+        <span lang="EN-US">슈에서 노출된 카드는 다음 카드인 것처럼 사용한다. 단, 그것이 새로운 게임에서 첫번째 카드인 경우에는 버린다.<span><o:p></o:p></span></span></p>
+    <p class="style10" style="mso-add-space: auto; mso-list: l1 level1 lfo2">
+        <![if !supportLists]><span lang="EN-US">4.<span>&nbsp;&nbsp; </span></span><![endif]>
+        <span lang="EN-US">게임 중간에 조커 카드나 다른 카드가 발견될 경우 해당 경기는 무효가 되며, 그 전에 진행된 모든 게임은 유효한 것으로 간주한다. 이 경우 해당 카드는 테이블에서 제거하며 카드 세트를 바꾸거나 슈를 바꾼 후 게임을 진행한다.<o:p></o:p></span></p>
+    <p class="style8" style="mso-add-space: auto; mso-list: l1 level1 lfo2;">
+        <![if !supportLists]><span lang="EN-US">5.<span>&nbsp;&nbsp; </span></span><![endif]>
+        <span lang="EN-US">카드를 처음 나눠줄 때 순서를 잘못한 경우에는 필요에 따라 올바른 순서로 재구성한다.<span><o:p></o:p></span></span></p>
+    <p class="style9" style="mso-add-space: auto; mso-list: l1 level1 lfo2;">
+        <![if !supportLists]><span lang="EN-US">6.<span>&nbsp;&nbsp; </span></span><![endif]>
+        <span lang="EN-US">두번째 이상의 카드를 나눠줄 때 베팅을 걸지 않은 자리에 카드가 배부된 경우 해당 박스의 카드는 버린다. 첫번째 카드를 나눠줄 때 이런 상황이 발생할 경우에는 상기 5항의 규칙을 적용한다.<span><o:p></o:p></span></span></p>
+    <p class="style9" style="mso-add-space: auto; mso-list: l1 level1 lfo2;">
+        <![if !supportLists]><span lang="EN-US">7.<span>&nbsp;&nbsp; </span></span><![endif]>
+        <span lang="EN-US">두번째 이상의 카드를 나눠줄 때 딜러가 첫번째 카드를 받지 않은 경우, 이미 자신의 패에 결정한 플레이어는 딜러가 첫번째 카드를 받기 전에 자신의 패를 완료하거나, 아니면 딜러에게 먼저 첫번째 카드를 받을 것을 요구할 수 있다. 첫번째 카드를 나눠줄 때 이런 상황이 발생할 경우에는 상기 5항의 규칙을 적용한다.<span><o:p></o:p></span></span></p>
+    <p class="style9" style="mso-add-space: auto; mso-list: l1 level1 lfo2;">
+        <![if !supportLists]><span lang="EN-US">8.<span>&nbsp;&nbsp; </span></span><![endif]>
+        <span lang="EN-US">두번째 이상의 카드를 나눠줄 때 베팅을 완료한 플레이어의 자리에 카드가 배부되지 않을 경우 해당 베팅은 무료로 간주한다. 첫번째 카드를 나눠줄 때 이런 상황이 발생할 경우에는 상기 5항의 규칙을 적용한다.<span><o:p></o:p></span></span></p>
+    <p class="style9" style="mso-add-space: auto; mso-list: l1 level1 lfo2;">
+        <![if !supportLists]><span lang="EN-US">9.<span>&nbsp;&nbsp; </span></span><![endif]>
+        <span lang="EN-US">베팅을 완료한 자리에 카드가 한 장만 배부되고 다음 카드를 나눠줄 때 이를 처음 발견한 경우, 플레이어는 베팅을 취소하거나 아니면 두번째 카드를 받는 것을 선택할 수 있다.<span><o:p></o:p></span></span></p>
+    <p class="style11" style="mso-add-space: auto; mso-list: l1 level1 lfo2;">
+        <![if !supportLists]><span lang="EN-US">10.<span>&nbsp; </span></span><![endif]>
+        <span lang="EN-US">새로운 패를 나눠주기 전이나 게임 전에 카드 잼이 발생하여 기계에서 카드를 제거해야 할 경우에는 잼을 해소한 후에 게임을 속행한다.<span><o:p></o:p></span></span></p>
+    <p class="style11" style="mso-add-space: auto; mso-list: l1 level1 lfo2;">
+        <![if !supportLists]><span lang="EN-US">11.<span>&nbsp; </span></span><![endif]>
+        <span lang="EN-US">One 2 Six 기계에서 게임 중에 손상된 카드가 발견될 경우 새로운 게임을 시작하기 전에 손상된 카드를 교체한다.<o:p></o:p></span></p>
+    <p class="style11" style="mso-add-space: auto; mso-list: l1 level1 lfo2;">
+        <![if !supportLists]><span lang="EN-US">12.<span>&nbsp; </span></span><![endif]>
+        <span lang="EN-US">상기 규칙에 관한 분쟁이 발생할 경우 테이블게임 매니저가 최종 결정권을 갖는다.<o:p></o:p></span></p>
+    <p class="style6" style="mso-add-space: auto;">
+        <span lang="EN-US"><o:p>&nbsp;</o:p></span></p>
+
+ 
+</div>
+</div>
+
+</body>
+</html>

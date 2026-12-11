@@ -1,0 +1,391 @@
+﻿    <!DOCTYPE html>
+<html >
+
+<head>
+
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <!-- <meta name="viewport" content="width=device-width, initial-scale=1"> -->
+	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+    <meta name="description" content="">
+    <meta name="author" content="">
+
+    <title>Gaming Rule</title>
+
+    <!-- Bootstrap Core CSS -->
+    <link href="bootstrap/css/bootstrap.min.css" rel="stylesheet">
+
+   
+
+  
+
+    <!-- Custom Fonts -->
+    <link href="bootstrap/font-awesome/css/font-awesome.min.css" rel="stylesheet" type="text/css">
+<!-- <script src="Scripts/jquery-1.4.1.min.js" type="text/javascript"></script> -->
+  <script>
+      document.onselectstart = function () {
+          window.getSelection().removeAllRanges();
+      };
+</script>
+
+    <script>
+
+        var idleTime = 30000;
+	var idleTimer;
+
+	function startIdleTimer() {
+		idleTimer = setTimeout(goHome, idleTime);
+	}
+
+	function resetIdleTimer() {
+		clearTimeout(idleTimer);
+		startIdleTimer();
+	}
+
+	function goHome() {
+		window.location.href = "home.htm";
+	}
+
+	["touchstart","touchmove","click","scroll"].forEach(function(evt){
+		document.addEventListener(evt, resetIdleTimer, true);
+	});
+
+	startIdleTimer();
+            
+      
+    </script>
+<script>
+	document.addEventListener('gesturestart', function (e) {
+		e.preventDefault();
+	});
+
+	document.addEventListener('touchmove', function (e) {
+		if (e.scale !== 1) { e.preventDefault(); }
+	}, { passive: false });
+
+	document.addEventListener('dblclick', function(e){
+		e.preventDefault();
+	}, { passive: false });
+</script>
+
+  
+</head>
+
+<body style="overflow: -moz-scrollbars-vertical;overflow-x: hidden;">
+<div class=row>
+        <div class="col-sm-12" style="background-color:white">
+              <div class=row"> 
+                  <div class="col-sm-1" style="vertical-align:middle;text-align:left;padding-left:10px">
+                   <a href="Home_cn.htm">  <h1><img src="assets/images/btn_back.png" height=80 /></h1></a>
+                </div>
+                  <div class="col-sm-10" id="parent-element" style="height:120px;text-align:center">
+                      <h1 style="color:#6c000a;font-size:100px;font-weight:bold">游戏规则</h1>
+                </div>
+                  <div class=col-sm-1 style="text-align:right;vertical-align:middle">
+                 
+                </div>
+            </div>
+           
+
+        </div>
+    </div>
+    <link href="assets/main.css" rel="stylesheet" type="text/css" />
+    <style>
+html, body{
+			overflow:hidden;
+			touch-action: manipulation;
+		}
+.game_rule{
+			width:100%;
+			margin-top:-80px;
+			display:flex;
+			justify-content:center;
+			align-items:center;
+			padding:20px;
+			box-sizing:border-box;
+		}
+
+		.game_rule img{
+			max-width:100%;
+			max-height:auto;
+			object-fit:contain;
+		}
+
+
+table.MsoTableGrid
+	{border:solid windowtext 1.0pt;
+	
+	
+	}
+ p.MsoNormal
+	{margin-top:0in;
+	margin-right:0in;
+	margin-bottom:10.0pt;
+	margin-left:0in;
+
+	font-size:20px;
+	
+	}
+	
+  
+        p.MsoListParagraphCxSpFirst
+	{margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.5in;
+	margin-bottom:.0001pt;
+	line-height:115%;
+	font-size:20px;
+	font-family:"Calibri","sans-serif";
+	}
+p.MsoListParagraphCxSpMiddle
+	{margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.5in;
+	margin-bottom:.0001pt;
+	line-height:115%;
+	font-size:20px;
+	font-family:"Calibri","sans-serif";
+	}
+p.MsoListParagraphCxSpLast
+	{margin-top:0in;
+	margin-right:0in;
+	margin-bottom:10.0pt;
+	margin-left:.5in;
+	line-height:115%;
+	font-size:20px;
+	font-family:"Calibri","sans-serif";
+	}
+
+      
+        .style2
+        {
+            text-indent: -13.5pt;
+            line-height: 115%;
+            font-size: 11.0pt;
+            font-family: Calibri, sans-serif;
+            color: black;
+            margin-left: .5in;
+            margin-right: 0in;
+            margin-top: 0in;
+            margin-bottom: 10.0pt;
+        }
+        .style3
+        {
+            color: #FF0000;
+        }
+
+      
+    </style>
+
+<div class="game_title">博彩责任制度</div>
+<div class="game_rule" style="margin:-10px 0 0 0;">
+	<img src="assets/images/RG_cn.jpg" alt="responsible gaming">
+<!-- <table width=100%> -->
+    <!-- <tr> -->
+        <!-- <td style="width:30%; border:3px solid black;padding:10px;vertical-align:top"> -->
+     
+            <!-- <div> -->
+                <!-- <table align="left" cellpadding="0" cellspacing="0" hspace="0" vspace="0"> -->
+                    <!-- <tr> -->
+                        <!-- <td align="left" valign="top"> -->
+                            <!-- <p class="MsoNormal"> -->
+                                <!-- <b><span lang="ZH-TW"><span class="style3">为何我公司大力支持和推进博彩责任制？</span><o:p></o:p></span></b></p> -->
+                            <!-- <p class="MsoNormal"> -->
+                                <!-- <b><span lang="EN-US"><o:p>&nbsp;</o:p></span></b></p> -->
+                            <!-- <p class="MsoNormal"> -->
+                                <!-- <b><span lang="ZH-TW">本公司支持和推进博彩责任制<o:p></o:p></span></b></p> -->
+                            <!-- <p class="MsoNormal"> -->
+                                <!-- <span lang="EN-US"><o:p>&nbsp;</o:p></span></p> -->
+                            <!-- <p class="MsoNormal"> -->
+                                <!-- <![if !supportLists]><span lang="EN-US">Ø<span>&nbsp; </span></span><![endif]> -->
+                                <!-- <span lang="ZH-TW">共同的社会责任</span><span lang="EN-US"><o:p></o:p></span></p> -->
+                            <!-- <p class="MsoNormal"> -->
+                                <!-- <![if !supportLists]><span lang="EN-US">Ø<span>&nbsp; </span></span><![endif]> -->
+                                <!-- <span lang="ZH-TW">关心和照顾的责任</span><span lang="EN-US"><o:p></o:p></span></p> -->
+                            <!-- <p class="MsoNormal"> -->
+                                <!-- <![if !supportLists]><span lang="EN-US">Ø<span>&nbsp; </span></span><![endif]> -->
+                                <!-- <span lang="ZH-TW">优质的服务</span><span lang="EN-US"><o:p></o:p></span></p> -->
+                            <!-- <p class="MsoNormal"> -->
+                                <!-- <span lang="EN-US"><o:p>&nbsp;</o:p></span></p> -->
+                            <!-- <p class="MsoNormal"> -->
+                                <!-- <b><span lang="ZH-TW"><span class="style3">我公司将如何推动博彩责任制？</span><o:p></o:p></span></b></p> -->
+                            <!-- <p class="MsoNormal"> -->
+                                <!-- <b><span lang="EN-US"><o:p>&nbsp;</o:p></span></b></p> -->
+                            <!-- <p class="MsoNormal"> -->
+                                <!-- <span lang="EN-US">&nbsp;</span><b><span lang="ZH-TW">对顾客我们将做到</span><span  -->
+                                    <!-- lang="EN-US"><o:p></o:p></span></b></p> -->
+                            <!-- <p class="MsoNormal"> -->
+                                <!-- <b><u><span lang="EN-US"><o:p><span>&nbsp;</span></o:p></span></u></b></p> -->
+                            <!-- <p class="MsoNormal"> -->
+                                <!-- <b><u><span lang="EN-US">&nbsp;</span><span lang="ZH-TW">顾客识别系统</span><span  -->
+                                    <!-- lang="EN-US"><o:p></o:p></span></u></b></p> -->
+                            <!-- <p class="MsoNormal"> -->
+                                <!-- <span lang="ZH-TW">顾客识别系统将安装于赌场的各个</span><span lang="EN-US"><o:p></o:p></span></p> -->
+                            <!-- <p class="MsoNormal"> -->
+                                <!-- <span lang="ZH-TW">入口处<o:p></o:p></span></p> -->
+                            <!-- <p class="MsoNormal"> -->
+                                <!-- <span lang="EN-US"><o:p>&nbsp;</o:p></span></p> -->
+                            <!-- <p class="MsoNormal"> -->
+                                <!-- <b><u><span lang="EN-US">&nbsp;</span><span lang="ZH-TW">顾客担保</span><span  -->
+                                    <!-- lang="EN-US"><o:p></o:p></span></u></b></p> -->
+                            <!-- <p class="MsoNormal"> -->
+                                <!-- <span lang="ZH-TW">张贴顾客担保程序的海报和介绍手</span><span lang="EN-US"><o:p></o:p></span></p> -->
+                            <!-- <p class="MsoNormal"> -->
+                                <!-- <span lang="ZH-TW">册在赌场的各个入口处<o:p></o:p></span></p> -->
+                            <!-- <p class="MsoNormal"> -->
+                                <!-- <b><u><span lang="EN-US"><o:p><span>&nbsp;</span></o:p></span></u></b></p> -->
+                            <!-- <p class="MsoNormal"> -->
+                                <!-- <b><u><span lang="EN-US"><o:p><span>&nbsp;</span></o:p></span></u></b></p> -->
+                            <!-- <p class="MsoNormal"> -->
+                                <!-- <b><u><span lang="ZH-TW">对未成年赌博的预防和制止措施</span><span lang="EN-US">/</span><span  -->
+                                    <!-- lang="ZH-CN">酒精</span></u></b><span lang="ZH-CN">消费</span><b><u><span  -->
+                                    <!-- lang="ZH-TW"><o:p></o:p></span></u></b></p> -->
+                            <!-- <p class="MsoNormal"> -->
+                                <!-- <span lang="EN-US">18</span><span lang="ZH-TW">周岁以下的未成年人严格禁止进</span><span  -->
+                                    <!-- lang="EN-US"><o:p></o:p></span></p> -->
+                            <!-- <p class="MsoNormal"> -->
+                                <!-- <span lang="ZH-TW">入赌博区域</span><span lang="ZH-CN">及购买消费酒精</span><span  -->
+                                    <!-- lang="ZH-TW">。标识</span><span lang="EN-US"><o:p></o:p></span></p> -->
+                            <!-- <p class="MsoNormal"> -->
+                                <!-- <span lang="ZH-TW">将张贴于各个入口处。</span><span lang="EN-US"><o:p></o:p></span></p> -->
+                        <!-- </td> -->
+                    <!-- </tr> -->
+                <!-- </table> -->
+            <!-- </div> -->
+        <!-- </td> -->
+        <!-- <td style="width:30%; border:3px solid black;padding:10px;vertical-align:top"> -->
+            <!-- <div> -->
+                <!-- <table align="left" cellpadding="0" cellspacing="0" hspace="0" vspace="0"> -->
+                    <!-- <tr> -->
+                        <!-- <td align="left" valign="top"> -->
+                            <!-- <p class="MsoNormal"> -->
+                                <!-- <b><span lang="ZH-TW"><span class="style3">什么叫做博彩责任制？</span></span></b><span lang="EN-US"><o:p></o:p></span></p> -->
+                            <!-- <p class="MsoNormal"> -->
+                                <!-- <b><u><span lang="EN-US"><o:p><span>&nbsp;</span></o:p></span></u></b></p> -->
+                            <!-- <p class="MsoNormal"> -->
+                                <!-- <b><u><span lang="ZH-TW">个人层面<o:p></o:p></span></u></b></p> -->
+                            <!-- <p class="MsoNormal"> -->
+                                <!-- <span lang="ZH-TW">负责任的游戏是指每一个单独的个体在自身条件允许的情况下所做出的理智和明智的选择。<o:p></o:p></span></p> -->
+                            <!-- <p class="MsoNormal"> -->
+                                <!-- <span lang="EN-US"><o:p>&nbsp;</o:p></span></p> -->
+                            <!-- <p class="MsoNormal"> -->
+                                <!-- <span lang="EN-US">&nbsp;</span><b><u><span lang="ZH-TW">行业透视</span></u></b><span  -->
+                                    <!-- lang="EN-US"><o:p></o:p></span></p> -->
+                            <!-- <p class="MsoNormal"> -->
+                                <!-- <span lang="ZH-TW">负责任的游戏是建立相关的政策以规范和有效减少或制止因赌博可能造成的相关伤害。<o:p></o:p></span></p> -->
+                            <!-- <p class="MsoNormal"> -->
+                                <!-- <span lang="EN-US"><o:p>&nbsp;</o:p></span></p> -->
+                            <!-- <p class="MsoNormal"> -->
+                                <!-- <span lang="EN-US"><o:p>&nbsp;</o:p></span></p> -->
+                            <!-- <p class="MsoNormal"> -->
+                                <!-- <span lang="EN-US"><o:p>&nbsp;</o:p></span></p> -->
+                            <!-- <p class="MsoNormal"> -->
+                                <!-- <b><span lang="EN-US">&nbsp;</span><span lang="ZH-TW" class="style3">博彩责任制的重点</span><span  -->
+                                    <!-- lang="EN-US"><o:p></o:p></span></b></p> -->
+                            <!-- <p class="MsoNormal"> -->
+                                <!-- <b><span lang="EN-US"><o:p>&nbsp;</o:p></span></b></p> -->
+                            <!-- <p class="MsoNormal"> -->
+                                <!-- <![if !supportLists]><span lang="EN-US">Ø<span>&nbsp; </span></span><![endif]> -->
+                                <!-- <span lang="ZH-TW">认识赌博像其他形式的娱乐一样会随着时间的推移消耗金钱。</span><span lang="EN-US"><o:p></o:p></span></p> -->
+                            <!-- <p class="MsoNormal"> -->
+                                <!-- <![if !supportLists]><span lang="EN-US">Ø<span>&nbsp; </span></span><![endif]> -->
+                                <!-- <span lang="ZH-TW">开始前期根据自身情况做出时间和金钱的预算。</span><span lang="EN-US"><o:p></o:p></span></p> -->
+                            <!-- <p class="MsoNormal"> -->
+                                <!-- <![if !supportLists]><span lang="EN-US">Ø<span>&nbsp; </span></span><![endif]> -->
+                                <!-- <span lang="ZH-TW">制定预算并严格遵守。</span><span lang="EN-US"><o:p></o:p></span></p> -->
+                            <!-- <p class="MsoNormal"> -->
+                                <!-- <![if !supportLists]><span lang="EN-US">Ø<span>&nbsp; </span></span><![endif]> -->
+                                <!-- <span lang="ZH-TW">严格控制自己的下注范围。</span><span lang="EN-US">“</span><span  -->
+                                    <!-- lang="ZH-TW">用理智下注，绝不超出预算</span><span lang="ZH-CN">。”</span><span  -->
+                                    <!-- lang="EN-US"><o:p></o:p></span></p> -->
+                            <!-- <span lang="ZH-TW">接受输的事实，绝不继续追赶</span></td> -->
+                    <!-- </tr> -->
+                <!-- </table> -->
+            <!-- </div> -->
+        <!-- </td> -->
+        <!-- <td style="width:30%; border:3px solid black;padding:10px;vertical-align:top"> -->
+         
+            <!-- <div> -->
+                <!-- <table align="left" cellpadding="0" cellspacing="0" hspace="0" vspace="0"> -->
+                    <!-- <tr> -->
+                        <!-- <td align="left" valign="top"> -->
+                            <!-- <p class="MsoNormal"> -->
+                                <!-- <span class="headline2" lang="ZH-TW">博彩责任</span><span lang="EN-US"><o:p></o:p></span></p> -->
+                            <!-- <p class="MsoNormal"> -->
+                                <!-- <span lang="EN-US"><o:p>&nbsp;</o:p></span></p> -->
+                            <!-- <p class="MsoNormal"> -->
+                                <!-- <b><span lang="ZH-TW">问题赌博的征兆</span><span lang="EN-US"><o:p></o:p></span></b></p> -->
+                            <!-- <p class="MsoNormal"> -->
+                                <!-- <span lang="EN-US"><o:p>&nbsp;</o:p></span></p> -->
+                            <!-- <p class="MsoNormal"> -->
+                                <!-- <![if !supportLists]><span lang="EN-US">Ø<span> </span></span><![endif]> -->
+                                <!-- <span lang="ZH-TW">对他人隐藏赌博活动</span><span lang="EN-US"><o:p></o:p></span></p> -->
+                            <!-- <p class="MsoNormal"> -->
+                                <!-- <![if !supportLists]><span lang="EN-US">Ø<span> </span></span><![endif]> -->
+                                <!-- <span lang="ZH-TW">冒着关系破裂或其他应承担义务的危险下赌博</span><span lang="EN-US"><o:p></o:p></span></p> -->
+                            <!-- <p class="MsoNormal"> -->
+                                <!-- <![if !supportLists]><span lang="EN-US">Ø<span> </span></span><![endif]> -->
+                                <!-- <span lang="ZH-TW">超时间和金钱负担下赌博</span><span lang="EN-US"><o:p></o:p></span></p> -->
+                            <!-- <p class="MsoNormal"> -->
+                                <!-- <![if !supportLists]><span lang="EN-US">Ø<span> </span></span><![endif]> -->
+                                <!-- <span lang="ZH-TW">借债赌博</span><span lang="EN-US"><o:p></o:p></span></p> -->
+                            <!-- <p class="MsoNormal"> -->
+                                <!-- <![if !supportLists]><span lang="EN-US">Ø<span> </span></span><![endif]> -->
+                                <!-- <span lang="ZH-TW">一直追赶想赢回本钱的赌博</span><span lang="EN-US"><o:p></o:p></span></p> -->
+                            <!-- <p class="MsoNormal"> -->
+                                <!-- <![if !supportLists]><span lang="EN-US">Ø<span> </span></span><![endif]> -->
+                                <!-- <span lang="ZH-TW">在经济上有伪造，欺诈或偷盗等违法犯罪行为下的赌博。</span><span lang="EN-US"><o:p></o:p></span></p> -->
+                            <!-- <p class="MsoNormal"> -->
+                                <!-- <![if !supportLists]><span lang="EN-US">Ø<span> </span></span><![endif]> -->
+                                <!-- <span lang="ZH-TW">由于赌博造成的失眠问题</span><span lang="EN-US"><o:p></o:p></span></p> -->
+                            <!-- <p class="MsoNormal"> -->
+                                <!-- <![if !supportLists]><span lang="EN-US">Ø<span> </span></span><![endif]> -->
+                                <!-- <span lang="ZH-TW">由于赌博造成的自我伤害</span><span lang="EN-US"><o:p></o:p></span></p> -->
+                            <!-- <p class="MsoNormal"> -->
+                                <!-- <![if !supportLists]><span lang="EN-US">Ø<span> </span></span><![endif]> -->
+                                <!-- <span lang="ZH-TW">尝试通过赌博来偿还金融债务</span><span lang="EN-US"><o:p></o:p></span></p> -->
+                            <!-- <p class="MsoNormal"> -->
+                                <!-- <![if !supportLists]><span lang="EN-US">Ø<span> </span></span><![endif]> -->
+                                <!-- <span lang="ZH-TW">再三的试图减少或停止赌博而</span><span lang="EN-US"><o:p></o:p></span></p> -->
+                            <!-- <p class="MsoNormal"> -->
+                                <!-- <span lang="ZH-TW">不能成功<o:p></o:p></span></p> -->
+                            <!-- <p class="style2" style="text-underline: black;"> -->
+                                <!-- <span lang="EN-US"><o:p>&nbsp;</o:p></span></p> -->
+                            <!-- <p class="style2" style="text-underline: black;"> -->
+                                <!-- <span lang="EN-US"><o:p>&nbsp;</o:p></span></p> -->
+                            <!-- <p class="MsoNormal"> -->
+                                <!-- <b><span lang="ZH-TW">问题赌博的后果</span><span lang="EN-US"><o:p></o:p></span></b></p> -->
+                            <!-- <p class="MsoNormal"> -->
+                                <!-- <span lang="EN-US"><o:p>&nbsp;</o:p></span></p> -->
+                            <!-- <p class="MsoNormal"> -->
+                                <!-- <![if !supportLists]><span lang="EN-US">Ø<span>&nbsp; </span></span><![endif]> -->
+                                <!-- <span lang="ZH-TW">情绪不定；萎靡不振。</span><span lang="EN-US"><o:p></o:p></span></p> -->
+                            <!-- <p class="MsoNormal"> -->
+                                <!-- <![if !supportLists]><span lang="EN-US">Ø<span>&nbsp; </span></span><![endif]> -->
+                                <!-- <span lang="ZH-TW">家庭关系破裂</span><span lang="EN-US"><o:p></o:p></span></p> -->
+                            <!-- <p class="MsoNormal"> -->
+                                <!-- <![if !supportLists]><span lang="EN-US">Ø<span>&nbsp; </span></span><![endif]> -->
+                                <!-- <span lang="ZH-TW">自我伤害的可能</span><span lang="EN-US"><o:p></o:p></span></p> -->
+                            <!-- <p class="MsoNormal"> -->
+                                <!-- <![if !supportLists]><span lang="EN-US">Ø<span>&nbsp; </span></span><![endif]> -->
+                                <!-- <span lang="ZH-TW">经济损失</span><span lang="EN-US"><o:p></o:p></span></p> -->
+                            <!-- <p class="MsoNormal"> -->
+                                <!-- <![if !supportLists]><span lang="EN-US">Ø<span>&nbsp; </span></span><![endif]> -->
+                                <!-- <span lang="ZH-TW">破产</span><span lang="EN-US"><o:p></o:p></span></p> -->
+                            <!-- <p class="MsoNormal"> -->
+                                <!-- <![if !supportLists]><span lang="EN-US">Ø<span>&nbsp; </span></span><![endif]> -->
+                                <!-- <span lang="ZH-TW">刑事犯罪</span><span lang="EN-US"><o:p></o:p></span></p> -->
+                        <!-- </td> -->
+                    <!-- </tr> -->
+                <!-- </table> -->
+            <!-- </div> -->
+         
+        <!-- </td> -->
+
+    <!-- </tr> -->
+<!-- </table>    -->
+</div>
+</body>
+</html>

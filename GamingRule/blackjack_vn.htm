@@ -1,0 +1,495 @@
+﻿
+
+
+    <!DOCTYPE html>
+<html >
+
+<head>
+
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <!-- <meta name="viewport" content="width=device-width, initial-scale=1"> -->
+	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+    <meta name="description" content="">
+    <meta name="author" content="">
+
+    <title>Gaming Rule</title>
+
+    <!-- Bootstrap Core CSS -->
+    <link href="bootstrap/css/bootstrap.min.css" rel="stylesheet">
+
+   
+    <!-- <script src="Scripts/jquery-1.4.1.min.js" type="text/javascript"></script> -->
+  <script>
+  document.onselectstart = function()
+{
+    window.getSelection().removeAllRanges();
+};
+</script>
+    <!-- Custom Fonts -->
+    <link href="bootstrap/font-awesome/css/font-awesome.min.css" rel="stylesheet" type="text/css">
+
+   <script src="Scripts/jquery-1.4.1.min.js" type="text/javascript"></script>
+  <script>
+      document.onselectstart = function () {
+          window.getSelection().removeAllRanges();
+      };
+</script>
+
+  <script>
+
+      var idleTime = 30000;
+	var idleTimer;
+
+	function startIdleTimer() {
+		idleTimer = setTimeout(goHome, idleTime);
+	}
+
+	function resetIdleTimer() {
+		clearTimeout(idleTimer);
+		startIdleTimer();
+	}
+
+	function goHome() {
+		window.location.href = "home.htm";
+	}
+
+	["touchstart","touchmove","click","scroll"].forEach(function(evt){
+		document.addEventListener(evt, resetIdleTimer, true);
+	});
+
+	startIdleTimer();
+            
+      
+    </script>
+ <script>
+	document.addEventListener('gesturestart', function (e) {
+		e.preventDefault();
+	});
+
+	document.addEventListener('touchmove', function (e) {
+    if (e.scale && e.scale !== 1) {
+        e.preventDefault();
+    }
+	}, { passive: false });
+
+	document.addEventListener('dblclick', function(e){
+		e.preventDefault();
+	}, { passive: false });
+</script>
+    
+  
+</head>
+
+<body style="overflow: -moz-scrollbars-vertical;overflow-x: hidden;">
+<div class=row>
+        <div class="col-sm-12" style="background-color:white">
+             <div class=row"> 
+                  <div class="col-sm-1" style="vertical-align:middle;text-align:left;padding-left:10px">
+                   <a href="Home_vn.htm">  <h1><img src="assets/images/btn_back.png" height=80 /></h1></a>
+                </div>
+                  <div class="col-sm-10" id="parent-element" style="height:120px;text-align:center">
+                        <h1 style="color:#6c000a;font-size:85px;font-weight:bold">LUẬT TRÒ CHƠI</h1>
+                </div>
+                  <div class=col-sm-1 style="text-align:right;vertical-align:middle">
+                 
+                </div>
+            </div>
+           
+
+        </div>
+    </div>
+    <link href="assets/main.css" rel="stylesheet" type="text/css" />
+	<style>
+html, body{
+			overflow-y: auto;   
+			overflow-x: hidden; 
+			touch-action: pan-y;
+		}
+
+table.MsoTableGrid
+	{border:solid windowtext 1.0pt;
+	}
+ p.MsoNormal
+	{margin-top:0in;
+	margin-right:0in;
+	margin-bottom:10.0pt;
+	margin-left:0in;
+	line-height:115%;
+	
+	font-size:20px;
+	padding:10px
+	}
+    ul.ul_cus     	     {
+		list-style: none;
+	     }
+.style9
+    {
+        color: #FF0000;
+        font-weight: bold;
+    }
+.fw {
+		font-weight: bold;
+	}
+ul.ul_cus li:before {
+		content: "\2663";
+	     }
+        p.MsoListParagraphCxSpFirst
+	{margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.5in;
+	margin-bottom:.0001pt;
+	line-height:115%;
+	font-size:20px;
+	font-family:"Calibri","sans-serif";
+	}
+p.MsoListParagraphCxSpLast
+	{margin-top:0in;
+	margin-right:0in;
+	margin-bottom:10.0pt;
+	margin-left:.5in;
+	line-height:115%;
+	font-size:20px;
+	font-family:"Calibri","sans-serif";
+	}
+p.MsoListParagraph
+	{margin-top:0in;
+	margin-right:0in;
+	margin-bottom:10.0pt;
+	margin-left:.5in;
+	line-height:115%;
+	font-size:20px;
+	font-family:"Calibri","sans-serif";
+	}
+p.MsoListParagraphCxSpMiddle
+	{margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.5in;
+	margin-bottom:.0001pt;
+	line-height:115%;
+	font-size:20px;
+	font-family:"Calibri","sans-serif";
+	}
+    </style>
+<div style="padding:10px">
+
+<div class="game_title">BLACKJACK</div>
+<div class="game_rule">
+<span lang="EN-US" class="style9">GIỚI THIỆU</span>
+    <p class="MsoNormal">
+        <span>Trò chơi phổ biến nhất mọi thời đại được xem là Blackjack, hay còn gọi là 
+        21 điểm. Mục tiêu của trò chơi này là càng gần với 21 điểm càng tốt mà không 
+        được vượt quá số điểm này.<o:p></o:p></span></p>
+    <p class="MsoNormal">
+        <span>Bạn sẽ thắng nếu bài của bạn có điểm cao hơn bài của nhân viên chia bài. 
+        Những lá bài bằng hình ảnh mang giá trị là Mười (10), các lá bài khác sẽ có giá 
+        trị tương ứng với số của nó ngoại trừ con Át (Xì) có thể được tính là Một (1) 
+        hay Mười Một (11). Số lượng lá bài được chia sẽ không giới hạn, chỉ cần tổng số 
+        điểm không vượt quá 21. <o:p></o:p></span>
+    </p>
+    <p class="MsoNormal">
+        <span>Phiên bản đầu tiên của trò chơi 21 điểm - Blackjack ở Châu Âu được bắt 
+        nguồn từ Pháp với tên gọi là “Vingt-Et-Un” (20 và 1)<o:p></o:p></span></p>
+    <p class="MsoNormal">
+        <span>Blackjack sau đó gọi là Hai Mươi Mốt khi nó đến Mỹ và có tên mới là 
+        Blackjack khi số lượng các sòng bài ở Nevada ngày càng tăng trong những năm 
+        1930. Vào thời điểm đó người chơi được trả 10 lần so với tiền cược nếu hai quân 
+        bài đầu tiên của họ là Át Bích và Bồi Đen (Bích hoặc Chuồn)<o:p></o:p></span></p>
+    <p class="MsoNormal">
+        <span>Ngày nay, việc trả Blackjack là đặt 2 trả 3 với điều kiện là người chơi 
+        chỉ cần có một quần bài Át và một quân bài có giá trị 10.<o:p></o:p></span></p>
+    <p class="MsoNormal">
+        <span>The Grand Ho Tram hứa hẹn sẽ mang đến một phiên bản thật sự hấp dẫn 
+        về trò chơi Blackjack tại Việt Nam.<o:p></o:p></span></p>
+		
+	</br>
+	<span lang="EN-US" class="style9">MÔ TẢ, GIẢI THÍCH TỪ NGỮ, HÌNH ẢNH, CHỈ DẪN CÁCH SỬ DỤNG, CÁCH CHƠI </span>
+	<!-- <img src="assets/images/blackjack2.png" width="661" height="247" style="display:block; margin:auto;"><br><br> -->
+
+	<img src="assets/images/blackjack3.png" width="661" height="247" style="display:block; margin:auto;"><br><br>
+
+	<!-- <img src="assets/images/blackjack4.png" width="661" height="247" style="display:block; margin:auto;"> -->
+    <p class="MsoNormal">
+        <span>Người chơi sẽ đặt chip vào một hoặc nhiều ô cược gần mình nhất. Người chơi 
+        có quyền kiểm soát tụ bài tương ứng với tiền cược nơi mình ngồi. <o:p></o:p></span></p>
+		
+	<p class="MsoNormal"><span>Người chơi cũng có thể đặt thêm vào:</br></span></p>
+	<p class="MsoNormal"><span lang="EN-US">&nbsp;&nbsp;&nbsp;&nbsp;&#x2666;	Pair (Đôi): Nếu hai lá bài đầu tiên là đôi, tiền đặt cược vào ô Pair sẽ được trả gấp 11 lần.<o:p></o:p></span></p>
+	<!-- <p class="MsoNormal"><span lang="EN-US">&nbsp;&nbsp;&nbsp;&nbsp;&#x2666;	Vị trí được đặt cuối cùng là trên 13 và dưới 13 (over 13/under 13). Nếu tổng điểm của 2 lá bài đầu tiên là dưới 13 hoặc trên 13 thì cược đặt ở những vị trí tương sẽ được trả với tỉ lệ 1:1.<o:p></o:p></span></p> -->
+	<p class="MsoNormal"><span lang="EN-US">&nbsp;&nbsp;&nbsp;&nbsp;&#x2666;	21 + 3: Nếu 2 lá đầu tiên của khách kết hợp với lá đầu tiên của dealer tạo thành thùng phá sảnh, thùng, sảnh hoặc 3 con cùng loại, khách sẽ trúng cược theo bảng tỉ lệ sau:<o:p></o:p></span></p>
+		
+	
+	 <table border="1" cellpadding="0" cellspacing="0" class="MsoTableGrid" style="margin: auto;">
+	  <tr>
+            <td colspan="2" valign="top" width="449">
+                <p align="center" class="MsoNormal fw">
+                    <span lang="EN-US">Giá Trị Bài<o:p></o:p></span></p>
+            </td>
+            <td valign="top" width="267">
+                <p align="center" class="MsoNormal fw">
+                    <span lang="EN-US">Tỉ Lệ Chung<o:p></o:p></span></p>
+            </td>
+        </tr>
+		<tr>
+            <td colspan="2" valign="top" width="449">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">Thùng Phá Sảnh<o:p></o:p></span></p>
+            </td>
+            <td valign="top" width="267">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">30:1<o:p></o:p></span></p>
+            </td>
+        </tr>
+		<tr>
+            <td colspan="2" valign="top" width="449">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">Ba Con Cùng Loại<o:p></o:p></span></p>
+            </td>
+            <td valign="top" width="267">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">20:1<o:p></o:p></span></p>
+            </td>
+        </tr>
+		<tr>
+            <td colspan="2" valign="top" width="449">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">Sảnh<o:p></o:p></span></p>
+            </td>
+            <td valign="top" width="267">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">10:1<o:p></o:p></span></p>
+            </td>
+        </tr>
+		<tr>
+            <td colspan="2" valign="top" width="449">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">Thùng<o:p></o:p></span></p>
+            </td>
+            <td valign="top" width="267">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">5:1<o:p></o:p></span></p>
+            </td>
+        </tr>
+	 </table>
+	
+	<!-- <p class="MsoNormal"><span lang="EN-US">&nbsp;&nbsp;&nbsp;&nbsp;&#x2666;	Lucky Fortune: Nếu 2 lá đầu tiên của khách kết hợp với lá đầu tiên của dealer tạo thành một trong những tụ có giá trị 777, 678, 21 điểm đồng chất, 21 điểm không đồng chất, 20 điểm và 19 điểm. Bên dưới là bảng tỉ lệ chung:<o:p></o:p></span></p> -->
+	 
+	 <!-- <table border="1" cellpadding="0" cellspacing="0" class="MsoTableGrid" style="margin: auto;"> -->
+		 <!-- <tr> -->
+            <!-- <td colspan="2" valign="top" width="449"> -->
+                <!-- <p align="center" class="MsoNormal fw"> -->
+                    <!-- <span lang="EN-US">Giá Trị Bài<o:p></o:p></span></p> -->
+            <!-- </td> -->
+            <!-- <td valign="top" width="267"> -->
+                <!-- <p align="center" class="MsoNormal fw"> -->
+                    <!-- <span lang="EN-US">Tỉ Lệ Chung<o:p></o:p></span></p> -->
+            <!-- </td> -->
+        <!-- </tr> -->
+		<!-- <tr> -->
+			 <!-- <td colspan="2" valign="top" width="449"> -->
+                <!-- <p align="center" class="MsoNormal"> -->
+                    <!-- <span lang="EN-US">777<o:p></o:p></span></p> -->
+            <!-- </td> -->
+            <!-- <td valign="top" width="267"> -->
+                <!-- <p align="center" class="MsoNormal"> -->
+                    <!-- <span lang="EN-US">50:1<o:p></o:p></span></p> -->
+            <!-- </td> -->
+		<!-- </tr> -->
+		<!-- <tr> -->
+			 <!-- <td colspan="2" valign="top" width="449"> -->
+                <!-- <p align="center" class="MsoNormal"> -->
+                    <!-- <span lang="EN-US">678<o:p></o:p></span></p> -->
+            <!-- </td> -->
+            <!-- <td valign="top" width="267"> -->
+                <!-- <p align="center" class="MsoNormal"> -->
+                    <!-- <span lang="EN-US">25:1<o:p></o:p></span></p> -->
+            <!-- </td> -->
+		<!-- </tr> -->
+		<!-- <tr> -->
+			 <!-- <td colspan="2" valign="top" width="449"> -->
+                <!-- <p align="center" class="MsoNormal"> -->
+                    <!-- <span lang="EN-US">21 Đồng Chất<o:p></o:p></span></p> -->
+            <!-- </td> -->
+            <!-- <td valign="top" width="267"> -->
+                <!-- <p align="center" class="MsoNormal"> -->
+                    <!-- <span lang="EN-US">10:1<o:p></o:p></span></p> -->
+            <!-- </td> -->
+		<!-- </tr> -->
+		<!-- <tr> -->
+			 <!-- <td colspan="2" valign="top" width="449"> -->
+                <!-- <p align="center" class="MsoNormal"> -->
+                    <!-- <span lang="EN-US">21 Không Đồng Chất<o:p></o:p></span></p> -->
+            <!-- </td> -->
+            <!-- <td valign="top" width="267"> -->
+                <!-- <p align="center" class="MsoNormal"> -->
+                    <!-- <span lang="EN-US">3:1<o:p></o:p></span></p> -->
+            <!-- </td> -->
+		<!-- </tr> -->
+		<!-- <tr> -->
+			 <!-- <td colspan="2" valign="top" width="449"> -->
+                <!-- <p align="center" class="MsoNormal"> -->
+                    <!-- <span lang="EN-US">20 Điểm<o:p></o:p></span></p> -->
+            <!-- </td> -->
+            <!-- <td valign="top" width="267"> -->
+                <!-- <p align="center" class="MsoNormal"> -->
+                    <!-- <span lang="EN-US">2:1<o:p></o:p></span></p> -->
+            <!-- </td> -->
+		<!-- </tr> -->
+		<!-- <tr> -->
+			 <!-- <td colspan="2" valign="top" width="449"> -->
+                <!-- <p align="center" class="MsoNormal"> -->
+                    <!-- <span lang="EN-US">19 Điểm<o:p></o:p></span></p> -->
+            <!-- </td> -->
+            <!-- <td valign="top" width="267"> -->
+                <!-- <p align="center" class="MsoNormal"> -->
+                    <!-- <span lang="EN-US">1:1<o:p></o:p></span></p> -->
+            <!-- </td> -->
+		<!-- </tr> -->
+	 <!-- </table> -->
+		
+    <p class="MsoNormal">
+        <span>Vòng chơi bắt đầu khi nhân viên Dealer thông báo: &quot;Không nhận thêm cược&quot; 
+        và các lá bài được chia.<o:p></o:p></span></p>
+    <p class="MsoNormal">
+        <span>Nhân viên Dealer sẽ chia 2 lá bài đầu tiên cho mỗi tụ có đặt cược và 1 lá 
+        cho tụ của Dealer (bài sẽ mở sẵn khi chia, và người chơi sẽ không chạm vào bài) <o:p></o:p>
+        </span>
+    </p>
+    <!-- <p class="MsoNormal">
+        <span>Người chơi được phép dừng chơi và thua một nửa số tiền cược của ván đó 
+        (nếu bài nhà cái không phải là lá Át)<o:p></o:p></span></p> -->
+    <p class="MsoNormal">
+        <span>Người chơi được chựa chọn mua hay không mua bảo hiểm (khi bài nhà cái có 
+        lá Át) <o:p></o:p></span>
+    </p>
+    <p class="MsoNormal">
+        <span>Ván bài được bắt đầu từ trái qua phải của nhân viên Dealer và mỗi người 
+        chơi sẽ quyết định lượt của mình: rút thêm bài, dừng, cược gấp đôi hay tách tụ, 
+        cụ thể như sau:<o:p></o:p></span></p>
+    <p class="MsoNormal">
+        <![if !supportLists]><span>&nbsp;&nbsp;&nbsp;&nbsp;•&nbsp;
+        </span><![endif]><b><span>Rút thêm bài</span></b><span>: Người chơi được quyền 
+        rút thêm bài bao nhiêu lá tùy ý miễn không được vượt quá 21 điểm.<o:p></o:p></span></p>
+    <p class="MsoNormal">
+        <![if !supportLists]><span>&nbsp;&nbsp;&nbsp;&nbsp;•&nbsp;
+        </span><![endif]><b><span>Dừng</span></b><span>: Kết thúc lượt và tới lượt người 
+        chơi kế tiếp<o:p></o:p></span></p>
+    <p class="MsoNormal">
+        <![if !supportLists]><span>&nbsp;&nbsp;&nbsp;&nbsp;•&nbsp;
+        </span><![endif]><b><span>Cược gấp đôi:</span></b><span> Gấp đôi số tiền cược, 
+        người chơi chỉ được rút thêm một lá và kết thúc lượt chơi của mình.<o:p></o:p></span></p>
+    <p class="MsoNormal">
+        <![if !supportLists]><span>&nbsp;&nbsp;&nbsp;&nbsp;•&nbsp;
+        </span><![endif]><b><span>Tách tụ:</span></b><span> Nếu có hai lá bài giống nhau 
+        (ví dụ hai lá 8) người chơi có thể đặt thêm số tiền bằng với tiền cược ban đầu 
+        để tách ra thành hai tụ riêng biệt, mỗi tụ được chia thêm một lá bài và sau đó 
+        người chơi có thể rút thêm hay dừng trên mỗi tụ.<o:p></o:p></span></p>
+    <!-- <p class="MsoNormal"> -->
+        <!-- <![if !supportLists]><span>&nbsp;&nbsp;&nbsp;&nbsp;• &nbsp;&nbsp; -->
+        <!-- </span><![endif]><b><span>Chịu thua một nửa:</span></b><span> hầu hết các sòng  -->
+        <!-- bài không còn lựa chọn này, ngừng chơi cho phép người chơi dừng chơi và thua một  -->
+        <!-- nửa số tiền cược. Lựa chọn này rất tốt cho người chơi khi họ có nguy cơ thua  -->
+        <!-- toàn bộ số tiền đặt cược của ván đó nếu bài của họ 16 điềm trong khi lá bài mở  -->
+        <!-- sẵn của Dealer là 10 điểm.<o:p></o:p></span></p> -->
+    <p class="MsoNormal">
+        <![if !supportLists]><span>&nbsp;&nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;
+        </span><![endif]><b><span>1 chung 1:</span></b><span> Nếu Người Chơi có 
+        Blackjack và lá bài đầu tiên của tụ Dealer là Át, người chơi có quyền yêu cầu 
+        nhận trước tiền thắng cược với tỷ lệ1 chung 1, bất kể kết quả của ván đó ra sao.<o:p></o:p></span></p>
+
+    <p class="MsoNormal">
+        <span>Sau khi tất cả người chơi đã có quyết định về tụ bài của mình, nhân viên 
+        Dealer sẽ rút bài cho tụ nhà cái cho tới khi được ít nhất 17 điểm.<o:p></o:p></span></p>
+
+    <p class="MsoNormal">
+        <span>Nếu điểm nhà cái quá 21, tất cả số tiền cược sẽ được trả với tỷ lệ1 chung 
+        1, ngoại trừ Blackjack. Nếu bài nhà cái không quá 21 điểm, người chơi sẽ thắng 
+        cược nếu có điểm cao hơn, và sẽ thua cược nếu có điểm thấp hơn nhà cái.<b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <o:p></o:p>
+        </b></span>
+    </p>
+ 
+	<p class="MsoNormal">
+        <span class="headline2">TỶ LỆ TRẢ THƯỞNG</span></p>
+	<p class="MsoNormal">
+		<span>Tất cả số tiền cược sẽ được trả với tỷ lệ 1 chung 1, ngoại trừ Blackjack sẽ được trả 1,5 lần. <o:p></o:p></span></p>
+		
+	<p class="MsoNormal">
+        <span class="headline2">PHƯƠNG THỨC TRẢ THƯỞNG</span></p>
+	<p class="MsoNormal">
+		<span>Tất cả các trò chơi trên bàn sẽ được trả thưởng trực tiếp bằng phỉnh. <o:p></o:p></span></p>
+		
+    <p class="MsoNormal">
+        <span class="headline2">XỬ LÝ CÁC VẤN ĐỀ BẤT THƯỜNG</span></p>
+    <p class="MsoNormal">
+        <![if !supportLists]><span>1.&nbsp;</span><![endif]>
+        <span>Một lá bài được chia sai giữa ván bài sẽ được sử dụng như là lá bài tiếp 
+        theo trong máy chia bài<o:p></o:p></span></p>
+    <p class="MsoNormal">
+        <![if !supportLists]><span>2.&nbsp;</span><![endif]>
+        <span>Một lá bài được chia dư vào tụ đã hoàn tất của nhân viên chia bài sẽ bị 
+        hủy bỏ nếu nó bị lộ. Nếu lá bài chưa bị lộ ra thì sẽ tạm đặt dưới mép của máy 
+        chia bài và sử dụng như là lá bài đầu tiên của ván tiếp theo.<o:p></o:p></span></p>
+    <p class="MsoNormal">
+        <![if !supportLists]><span>3.&nbsp;</span><![endif]>
+        <span>Một lá bài bị mở sẵn trong máy chia bài sẽ được sử dụng như là lá bài 
+        tiếp theo của ván bài. Lá bài này chỉ bị hủy bỏ khi nó là lá bài đầu tiên của 
+        một ván bài mới. <o:p></o:p></span>
+    </p>
+    <p class="MsoNormal">
+        <![if !supportLists]><span>4.&nbsp;</span><![endif]>
+        <span>Nếu bất cứ lá bài Joker hoặc lá bài lạ nào được tìm thấy trong quá trình 
+        chia bài, ván bài đó sẽ bị&nbsp; hủy. Kết quả các ván bài trước đó sẽ không đổi. 
+        Bộ bài đó sẽ được thay thế bằng một bộ bài mới.<o:p></o:p></span></p>
+    <p class="MsoNormal">
+        <![if !supportLists]><span>5.&nbsp; </span><![endif]>
+        <span>Nếu phát hiện ra bài bị chia sai vị trí trong quá trình chia hai lá đầu 
+        tiên cho mỗi tụ, các lá bài sẽ được sắp xếp lại cho đúng thứ tự nếu có thể.<o:p></o:p></span></p>
+    <p class="MsoNormal">
+        <![if !supportLists]><span>6.&nbsp;</span><![endif]>
+        <span>Nếu phát hiện ra một tụ bài được chia mà không có tiền cược vào giữa ván 
+        bài, các lá bài của tụ đó sẽ bị hủy. Nếu phát hiện trong qua trình chia hai 
+        lá đầu tiên, quy tắc số 5 sẽ được áp dụng.<o:p></o:p></span></p>
+    <p class="MsoNormal">
+        <![if !supportLists]><span>7.&nbsp;</span><![endif]>
+        <span>Nếu phát hiện ra tụ của người chia bài chưa có lá bài đầu tiên thì người 
+        đang quyết định tụ bài của mình vào thời điểm đó có thể hoàn tất tụ bài của 
+        mình trước khi nhân viên chia lá đầu tiên cho nhà cái, HOẶC cho phép nhân viên 
+        chia lá bài đầu tiên cho nhà cái trước, rồi quyết định tụ bài của mình sau. 
+        Nếu phát hiện trong qua trình chia hai lá đầu tiên, quy tắc số 5 sẽ được áp 
+        dụng.<o:p></o:p></span></p>
+    <p class="MsoNormal">
+        <![if !supportLists]><span>8.&nbsp;</span><![endif]>
+        <span>Nếu phát hiện ra một tụ có tiền cược mà không có bài vào giữa ván 
+        bài, tiền cược đó sẽ vô hiệu. Nếu phát hiện trong quá trình chia hai lá 
+        đầu tiên, quy tắc số 5 sẽ được áp dụng.<o:p></o:p></span></p>
+    <p class="MsoNormal">
+        <![if !supportLists]><span>9.&nbsp;</span><![endif]>
+        <span>Nếu phát hiện ra một tụ có tiền cược mà chỉ có một lá bài vào giữa 
+        ván bài, người chơi tụ đó có quyền lựa chọn rút lại tiền cược, HOẶC 
+        nhận thêm lá bài thứ hai khi tới lượt mình quyết định tụ bài đó.<o:p></o:p></span></p>
+    <p class="MsoNormal">
+        <![if !supportLists]><span>10.&nbsp;</span><![endif]><span>Nếu 
+        bài bị kẹt trong máy trước hay giữa ván bài, dù cần phải lấy bài ra 
+        khỏi máy thì ván bài vẫn sẽ được tiếp tục sau khi hoàn tất việc sửa 
+        máy.<o:p></o:p></span></p>
+    <p class="MsoNormal">
+        <![if !supportLists]><span>11.&nbsp;</span><![endif]><span>Trong 
+        trường hợp bài bị hư trong máy, lá bài đó sẽ được thay thế trước khi 
+        chia ván bài mới.<o:p></o:p><o:p></o:p></span></p>
+	</br>
+	<p class="MsoNormal"><span class="headline2">CƠ CHẾ XỬ LÝ TRANH CHẤP KHI CÓ SỰ KHÔNG THỐNG NHẤT GIỮA DOANH NGHIỆP VÀ NGƯỜI CHƠI</span></p>
+	</br>
+	<span>&nbsp;1.	Khi có tranh chấp phát sinh, một Giám Sát Viên hoặc cấp trên của bộ phận điều hành đánh bạc liên quan của Casino phải được thông báo ngay lập tức để tiến hành điều tra tranh chấp và đưa ra cách giải quyết tranh chấp.  </span>
+	</br></br><span>&nbsp;2.	Casino sẽ, thông qua việc điều tra dựa trên các thông tin đã có, thực hiện các công việc như ghi chép hệ thống, dữ liệu máy, phỏng vấn các bên có liên quan, xem lại ghi hình giám sát… để giải quyết tranh chấp của khách hàng theo các quy tắc đánh bạc và các quy định của luật và quy chế về đánh bạc. </span>
+	</br></br><span>&nbsp;3.	Tất cả các tranh chấp sẽ được xử lý dựa trên quy định cụ thể của từng trò chơi.</span>
+	</br></br><span>&nbsp;4.	Nếu tranh chấp được xác định do nguyên nhân từ một sự cố thiết bị đánh bạc hoặc lỗi quy trình không do khách hàng, ban điều hành Casino sẽ thực hiện những hành động như sau để giải quyết tranh chấp:</span>
+	</br></br><span>&nbsp;&nbsp;a.	Casino có thể giữ lại toàn bộ khoản tín dụng đặt cược và/hoặc khoản tín dụng thắng có liên quan và gắn liền với tranh chấp hoặc sự cố thiết bị một cách không hạn định và cho đến khi cuộc điều tra hoàn tất và tính hợp pháp của lần thắng được xác minh một cách hợp lý;</span>
+	</br></br><span>&nbsp;&nbsp;b.	Thiết bị đánh bạc liên quan được tắt trong khi điều tra; hoặc </span>
+	</br></br><span>&nbsp;&nbsp;c.	Nhân viên liên quan đến lỗi quy trình sẽ được hướng dẫn theo các quy trình và chính sách do Phòng Nhân Sự của Casino quy định.</span>
+	</br></br><span>&nbsp;5.	Ban quản lý có quyền đưa ra quyết định cuối cùng nếu có bất kỳ tranh chấp nào. </span>
+	</br></br><span>&nbsp;6.	Trường hợp người chơi không hài lòng với quyết định của Ban Điều Hành casino và toàn bộ quy trình nội bộ để giải quyết tranh chấp đều không đưa đến kết quả như mong muốn, người chơi luôn có thể đưa tranh chấp ra giải quyết bởi một cơ quan có thẩm quyền giải quyết tranh chấp có, nếu có, hoặc, đưa ra giải quyết chung cuộc bởi các tòa án hoặc trọng tài có thẩm quyền tại Việt Nam.</span>
+
+</body>
+</html>

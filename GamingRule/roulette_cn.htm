@@ -1,0 +1,614 @@
+﻿
+
+
+    <!DOCTYPE html>
+<html >
+
+<head>
+
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <!-- <meta name="viewport" content="width=device-width, initial-scale=1"> -->
+	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+    <meta name="description" content="">
+    <meta name="author" content="">
+
+    <title>Gaming Rule</title>
+
+    <!-- Bootstrap Core CSS -->
+    <link href="bootstrap/css/bootstrap.min.css" rel="stylesheet">
+
+   
+
+  
+
+    <!-- Custom Fonts -->
+    <link href="bootstrap/font-awesome/css/font-awesome.min.css" rel="stylesheet" type="text/css">
+<!-- <script src="Scripts/jquery-1.4.1.min.js" type="text/javascript"></script> -->
+  <script>
+      document.onselectstart = function () {
+          window.getSelection().removeAllRanges();
+      };
+</script>
+
+    <script>
+
+        var idleTime = 30000;
+	var idleTimer;
+
+	function startIdleTimer() {
+		idleTimer = setTimeout(goHome, idleTime);
+	}
+
+	function resetIdleTimer() {
+		clearTimeout(idleTimer);
+		startIdleTimer();
+	}
+
+	function goHome() {
+		window.location.href = "home.htm";
+	}
+
+	["touchstart","touchmove","click","scroll"].forEach(function(evt){
+		document.addEventListener(evt, resetIdleTimer, true);
+	});
+
+	startIdleTimer();
+            
+      
+    </script>
+<script>
+	document.addEventListener('gesturestart', function (e) {
+		e.preventDefault();
+	});
+
+	document.addEventListener('touchmove', function (e) {
+    if (e.scale && e.scale !== 1) {
+        e.preventDefault();
+    }
+	}, { passive: false });
+
+	document.addEventListener('dblclick', function(e){
+		e.preventDefault();
+	}, { passive: false });
+</script>
+  
+</head>
+
+<body style="overflow: -moz-scrollbars-vertical;overflow-x: hidden;">
+<div class=row>
+        <div class="col-sm-12" style="background-color:white">
+              <div class=row"> 
+                  <div class="col-sm-1" style="vertical-align:middle;text-align:left;padding-left:10px">
+                   <a href="Home_cn.htm">  <h1><img src="assets/images/btn_back.png" height=80 /></h1></a>
+                </div>
+                  <div class="col-sm-10" id="parent-element" style="height:120px;text-align:center">
+                      <h1 style="color:#6c000a;font-size:100px;font-weight:bold">游戏规则</h1>
+                </div>
+                  <div class=col-sm-1 style="text-align:right;vertical-align:middle">
+                 
+                </div>
+            </div>
+           
+
+        </div>
+    </div>
+    <link href="assets/main.css" rel="stylesheet" type="text/css" />
+    <style>
+html, body{
+			overflow-y: auto;   
+			overflow-x: hidden; 
+			touch-action: pan-y;
+		}
+table.MsoTableGrid{
+    margin-left:auto;
+    margin-right:auto;
+    border-collapse:collapse;
+}
+
+/* căn giữa toàn bộ nội dung trong ô */
+table.MsoTableGrid td,
+table.MsoTableGrid th{
+    text-align:center !important;
+    vertical-align:middle !important;
+}
+
+/* ép các thẻ bên trong td cũng căn giữa */
+table.MsoTableGrid td *{
+    text-align:center !important;
+}
+
+/* bỏ margin của p để không lệch */
+table.MsoTableGrid p{
+    margin:0;
+}
+ p.MsoNormal
+	{margin-top:0in;
+	margin-right:0in;
+	margin-bottom:10.0pt;
+	margin-left:0in;
+	line-height:115%;
+	font-size:15pt;
+	
+	}
+	
+  
+        p.MsoListParagraphCxSpFirst
+	{margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+
+	margin-bottom:.0001pt;
+	line-height:115%;
+	font-size:15pt;
+	font-family:"Calibri","sans-serif";
+	}
+p.MsoListParagraphCxSpMiddle
+	{margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+
+	margin-bottom:.0001pt;
+	line-height:115%;
+	font-size:15pt;
+	font-family:"Calibri","sans-serif";
+	}
+p.MsoListParagraphCxSpLast
+	{margin-top:0in;
+	margin-right:0in;
+	margin-bottom:10.0pt;
+
+	line-height:115%;
+	font-size:15pt;
+	font-family:"Calibri","sans-serif";
+	}
+
+      .style1 td,
+		.style1 th{
+			text-align:center !important;
+			vertical-align:middle !important;
+		}
+
+		.style1 td *{
+			text-align:center !important;
+		}
+        .style1
+		{
+			border-collapse: collapse;
+			line-height: 115%;
+			font-size: 10.0pt;
+			font-family: "Times New Roman", serif;
+			border-style: none;
+			border-color: inherit;
+			border-width: medium;
+			margin: auto;   /* căn giữa bảng */
+			background: #CED7E7;
+		}
+		.style1{margin: auto}
+        .style2
+        {
+            text-indent: -.25in;
+            line-height: 115%;
+            font-size: 11.0pt;
+            font-family: Calibri, sans-serif;
+            color: black;
+            margin-left: .5in;
+            margin-right: 0in;
+            margin-top: 0in;
+            margin-bottom: 10.0pt;
+        }
+
+      
+    </style>
+<div style="padding:10px">
+
+<div class="game_title">轮盘游戏</DIV>
+<div class="game_rule">
+
+    <p class="MsoNormal">
+        <span lang="ZH-TW">自</span><span lang="EN-US">17</span><span lang="ZH-TW">世纪以来轮盘一直以其独特而神秘成为备受人们关注和青睐的游戏</span><span 
+            lang="ZH-CN">之一</span><span lang="ZH-TW">。而此游戏之所以风靡全球在一定程度上取决于游戏规则的简单和易懂。</span><span 
+            lang="EN-US"><o:p></o:p></span></p>
+    <p class="MsoNormal">
+        <span lang="EN-US"><o:p>&nbsp;</o:p></span></p>
+	<p class="MsoNormal">
+		<img 
+			src="assets/images/content_roulette.png"
+			width="524"
+			height="280"
+			style="display:block; margin:auto;" />
+	</p>
+    <p class="MsoNormal">
+        <span lang="EN-US"><o:p>&nbsp;</o:p></span></p>
+ 
+    <p class="MsoNormal">
+        <span lang="EN-US"><o:p>&nbsp;</o:p></span></p>
+    <p class="MsoNormal">
+        <b><span lang="ZH-TW">游戏规则<o:p></o:p></span></b></p>
+    <p class="MsoNormal">
+        <b><span lang="EN-US"><o:p>&nbsp;</o:p></span></b></p>
+    <p class="MsoNormal">
+        <span lang="ZH-TW">注码主要分内部和外部两个部分，如左</span><span lang="ZH-CN">下</span><span 
+            lang="ZH-TW">图所示。并且有各自不同的下注限额。通常外部下注部分的上限会高出很多。这其中有几种原因，但最主要是因为内部注码的赔率会高很多。<o:p></o:p></span></p>
+    <p class="MsoNormal">
+        <span lang="EN-US"><o:p>&nbsp;</o:p></span></p>
+    <table border="1" cellpadding="0" cellspacing="0" class="style1" 
+        style="mso-table-layout-alt: fixed; mso-border-alt: solid white 1.0pt; mso-yfti-tbllook: 1184; mso-padding-alt: 0in 5.4pt 0in 5.4pt; mso-border-insideh: 1.0pt solid white; mso-border-insidev: 1.0pt solid white" 
+        width="800">
+        <tr>
+            <td rowspan="6" valign="top" width="326">
+                <p class="MsoNormal">
+                    <span style="font-family:&quot;Arial&quot;,&quot;sans-serif&quot;;
+  mso-ansi-language:VI;mso-fareast-language:VI;mso-no-proof:yes">
+                    <img height="203" 
+                        src="assets/images/content_roulette_pic1.png" 
+                        v:shapes="Picture_x0020_1" width="312" /></span><span lang="EN-US"><o:p></o:p></span></p>
+            </td>
+            <td valign="top" width="72">
+                <p class="MsoNormal">
+                    <span lang="ZH-TW">下注</span><span lang="EN-US"></span></p>
+            </td>
+            <td valign="top" width="189">
+                <p align="center" class="MsoNormal">
+                    <span lang="ZH-TW">说明</span><span lang="EN-US"></span></p>
+            </td>
+            <td valign="top" width="57">
+                <p class="MsoNormal">
+                    <span lang="ZH-TW">赔率</span><span lang="EN-US"></span></p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top" width="72">
+                <p align="center" class="MsoNormal">
+                    <b><span lang="EN-US">Straight-up</span></b></p>
+                <p align="center" class="MsoNormal">
+                    <span lang="ZH-TW">直接号码押注</span><span lang="EN-US"><o:p></o:p></span></p>
+            </td>
+            <td valign="top" width="189">
+                <p align="center" class="MsoNormal">
+                    <span lang="ZH-TW">一个独立的号码：直接下注在一个独立的号码上面</span><span lang="EN-US"></span></p>
+            </td>
+            <td valign="top" width="57">
+                <p align="right" class="MsoNormal">
+                    <span lang="EN-US">35:1</span></p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top" width="72">
+                <p align="center" class="MsoNormal">
+                    <b><span lang="EN-US">Split></span></b></p>
+                <p align="center" class="MsoNormal">
+                    <span lang="ZH-TW">两码押注</span><span lang="EN-US"></span></p>
+            </td>
+            <td valign="top" width="189">
+                <p align="center" class="MsoNormal">
+                    <span lang="ZH-TW">两个号码：下注在相邻的两个号码中间的线上</span><span lang="EN-US"></span></p>
+            </td>
+            <td valign="top" width="57">
+                <p align="right" class="MsoNormal">
+                    <span lang="EN-US">17:1</span></p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top" width="72">
+                <p align="center" class="MsoNormal">
+                    <b><span lang="EN-US">Street<o:p></o:p></span></b></p>
+                <p align="center" class="MsoNormal">
+                    <span lang="ZH-TW">竖排三码押注</span><span lang="EN-US"></span></p>
+            </td>
+            <td valign="top" width="189">
+                <p align="center" class="MsoNormal">
+                    <span lang="ZH-TW">三个号码：下注在任何一条三个号码外面的线上</span><span lang="EN-US"></span></p>
+            </td>
+            <td valign="top" width="57">
+                <p align="right" class="MsoNormal">
+                    <span lang="EN-US">11:1</span></p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top" width="72">
+                <p align="center" class="MsoNormal">
+                    <b><span lang="EN-US">Corner</span></b></p>
+                <p align="center" class="MsoNormal">
+                    <span lang="ZH-TW">方形四码</span><span lang="EN-US"></span></p>
+            </td>
+            <td valign="top" width="189">
+                <p align="center" class="MsoNormal">
+                    <span lang="ZH-TW">四个号码：下注在任何四个号码中间的点上。只有</span><span lang="EN-US">0</span><span 
+                        lang="ZH-TW">，</span><span lang="EN-US">1</span><span lang="ZH-TW">，</span><span 
+                        lang="EN-US">2</span><span lang="ZH-TW">，</span><span lang="EN-US">3</span><span 
+                        lang="ZH-TW">这四个数字是个例外下注在</span><span lang="EN-US">0</span><span 
+                        lang="ZH-TW">，</span><span lang="EN-US">1</span><span lang="ZH-TW">和</span><span 
+                        lang="EN-US">2</span><span lang="ZH-TW">，</span><span lang="EN-US">3</span><span 
+                        lang="ZH-TW">的交叉点上</span><span lang="EN-US"><o:p></o:p></span></p>
+            </td>
+            <td valign="top" width="57">
+                <p align="right" class="MsoNormal">
+                    <span lang="EN-US">8:1</span></p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top" width="72">
+                <p align="center" class="MsoNormal">
+                    <b><span lang="EN-US">Six Line<o:p></o:p></span></b></p>
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">. </span><span lang="ZH-TW">两竖排六码</span><span lang="EN-US"><o:p></o:p></span></p>
+            </td>
+            <td valign="top" width="189">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US"><o:p>&nbsp;</o:p></span></p>
+                <p align="center" class="MsoNormal">
+                    <span lang="ZH-TW">六个号码：下注在每两竖条外面的线上</span><span lang="EN-US"><o:p></o:p></span></p>
+            </td>
+            <td valign="top" width="57">
+                <p align="right" class="MsoNormal">
+                    <span lang="EN-US">5:1<o:p></o:p></span></p>
+            </td>
+        </tr>
+    </table>
+    <p class="MsoNormal">
+        <span lang="EN-US"><o:p>&nbsp;</o:p></span></p>
+    <p class="MsoNormal">
+        <span lang="EN-US"><o:p>&nbsp;</o:p></span></p>
+    <table border="1" cellpadding="0" cellspacing="0" class="style1" 
+        style="mso-table-layout-alt: fixed; mso-border-alt: solid white 1.0pt; mso-yfti-tbllook: 1184; mso-padding-alt: 0in 5.4pt 0in 5.4pt; mso-border-insideh: 1.0pt solid white; mso-border-insidev: 1.0pt solid white" 
+        width="800">
+        <tr>
+            <td rowspan="10" valign="top" width="328">
+                <p class="MsoNormal">
+                    
+                    <span style="font-family:&quot;Arial&quot;,&quot;sans-serif&quot;;
+  mso-ansi-language:VI;mso-fareast-language:VI;mso-no-proof:yes">
+                    <img height="225" 
+                        src="assets/images/content_roulette_pic2.png" 
+                        v:shapes="Picture_x0020_2" width="307" /></span><span 
+                        lang="EN-US"><o:p></o:p></span></p>
+            </td>
+            <td valign="top" width="71">
+                <p class="MsoNormal">
+                    <span lang="ZH-TW">下注</span><span lang="EN-US"><o:p></o:p></span></p>
+            </td>
+            <td valign="top" width="187">
+                <p align="center" class="MsoNormal">
+                    <span lang="ZH-TW">说明</span><span lang="EN-US"><o:p></o:p></span></p>
+            </td>
+            <td valign="top" width="60">
+                <p class="MsoNormal">
+                    <span lang="ZH-TW">赔率</span><span lang="EN-US"><o:p></o:p></span></p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top" width="71">
+                <p class="MsoNormal">
+                    <b><span lang="EN-US">Column<o:p></o:p></span></b></p>
+                <p class="MsoNormal">
+                    <span lang="ZH-TW">直线押注</span><span lang="EN-US"><o:p></o:p></span></p>
+            </td>
+            <td valign="top" width="187">
+                <p class="MsoNormal">
+                    <span lang="ZH-TW">十二个号码：下注在任何一行十二个号码的后面即</span><span lang="EN-US">34</span><span 
+                        lang="ZH-TW">，</span><span lang="EN-US">35</span><span lang="ZH-TW">，</span><span 
+                        lang="EN-US">36</span><span lang="ZH-TW">这三个号码旁边的方框里</span><span 
+                        lang="EN-US"><o:p></o:p></span></p>
+            </td>
+            <td valign="top" width="60">
+                <p align="right" class="MsoNormal">
+                    <span lang="EN-US">2:1<o:p></o:p></span></p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top" width="71">
+                <p class="MsoNormal">
+                    <b><span lang="EN-US">Dozen<o:p></o:p></span></b></p>
+                <p class="MsoNormal">
+                    <span lang="ZH-TW">十二码押注</span><span lang="EN-US"><o:p></o:p></span></p>
+            </td>
+            <td valign="top" width="187">
+                <p class="MsoNormal">
+                    <span lang="ZH-TW">十二个号码：</span><span lang="EN-US">1-12</span><span 
+                        lang="ZH-TW">，</span><span lang="EN-US"> 13-24</span><span lang="ZH-TW">，</span><span 
+                        lang="EN-US"> 25-36 </span><span lang="ZH-TW">三个部分的注码下注在台面上面分别标示有第一个</span><span 
+                        lang="EN-US">12</span><span lang="ZH-TW">，第二个</span><span lang="EN-US">12</span><span 
+                        lang="ZH-TW">和第三个</span><span lang="EN-US">12</span><span lang="ZH-TW">的地方</span><span 
+                        lang="EN-US"><o:p></o:p></span></p>
+            </td>
+            <td valign="top" width="60">
+                <p align="right" class="MsoNormal">
+                    <span lang="EN-US">2:1<o:p></o:p></span></p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top" width="71">
+                <p class="MsoNormal">
+                    <b><span lang="EN-US">1-18<o:p></o:p></span></b></p>
+            </td>
+            <td valign="top" width="187">
+                <p class="MsoNormal">
+                    <span lang="ZH-TW">十八个号码：下注在台面上标示有</span><span lang="EN-US">1-18</span><span 
+                        lang="ZH-TW">的方框里。</span><span lang="EN-US"><o:p></o:p></span></p>
+            </td>
+            <td valign="top" width="60">
+                <p align="right" class="MsoNormal">
+                    <span lang="EN-US">1:1<o:p></o:p></span></p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top" width="71">
+                <p class="MsoNormal">
+                    <b><span lang="EN-US">19-36<o:p></o:p></span></b></p>
+            </td>
+            <td valign="top" width="187">
+                <p class="MsoNormal">
+                    <span lang="ZH-TW">十八个号码：下注在台面上标示有</span><span lang="EN-US">19-36</span><span 
+                        lang="ZH-TW">的方框里。</span><span lang="EN-US"><o:p></o:p></span></p>
+            </td>
+            <td valign="top" width="60">
+                <p align="right" class="MsoNormal">
+                    <span lang="EN-US">1:1<o:p></o:p></span></p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top" width="71">
+                <p class="MsoNormal">
+                    <b><span lang="EN-US">Odd<o:p></o:p></span></b></p>
+                <p class="MsoNormal">
+                    <span lang="ZH-TW">奇数</span><span lang="EN-US"><o:p></o:p></span></p>
+            </td>
+            <td valign="top" width="187">
+                <p class="MsoNormal">
+                    <span lang="ZH-TW">奇数号码：下注在台面上表示有</span><span lang="EN-US">ODD</span><span 
+                        lang="ZH-TW">的方框里。</span><span lang="EN-US"><o:p></o:p></span></p>
+            </td>
+            <td valign="top" width="60">
+                <p align="right" class="MsoNormal">
+                    <span lang="EN-US">1:1<o:p></o:p></span></p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top" width="71">
+                <p class="MsoNormal">
+                    <b><span lang="EN-US">Even<o:p></o:p></span></b></p>
+                <p class="MsoNormal">
+                    <span lang="ZH-TW">偶数</span><span lang="EN-US"><o:p></o:p></span></p>
+            </td>
+            <td valign="top" width="187">
+                <p class="MsoNormal">
+                    <span lang="ZH-TW">偶数号码：下注在台面上标示有</span><span lang="EN-US">EVEN</span><span 
+                        lang="ZH-TW">的方框里。</span><span lang="EN-US"><o:p></o:p></span></p>
+            </td>
+            <td valign="top" width="60">
+                <p align="right" class="MsoNormal">
+                    <span lang="EN-US">1:1<o:p></o:p></span></p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top" width="71">
+                <p class="MsoNormal">
+                    <b><span lang="EN-US">Red <o:p></o:p></span></b>
+                </p>
+                <p class="MsoNormal">
+                    <span lang="ZH-TW">红色</span><span lang="EN-US"><o:p></o:p></span></p>
+            </td>
+            <td valign="top" width="187">
+                <p class="MsoNormal">
+                    <span lang="ZH-TW">所有红色的号码：下注在台面上标示有</span><span lang="EN-US">RED</span><span 
+                        lang="ZH-TW">的方框里。</span><span lang="EN-US"><o:p></o:p></span></p>
+            </td>
+            <td valign="top" width="60">
+                <p align="right" class="MsoNormal">
+                    <span lang="EN-US">1:1<o:p></o:p></span></p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top" width="71">
+                <p class="MsoNormal">
+                    <b><span lang="EN-US">Black<o:p></o:p></span></b></p>
+                <p class="MsoNormal">
+                    <span lang="EN-US">&nbsp;</span><span lang="ZH-TW">黑色</span><span lang="EN-US"><o:p></o:p></span></p>
+            </td>
+            <td valign="top" width="187">
+                <p class="MsoNormal">
+                    <span lang="ZH-TW">所有黑色的号码：下注在台面上标示有</span><span lang="EN-US">BLACK</span><span 
+                        lang="ZH-TW">的方框里。</span><span lang="EN-US"><o:p></o:p></span></p>
+            </td>
+            <td valign="top" width="60">
+                <p align="right" class="MsoNormal">
+                    <span lang="EN-US">1:1<o:p></o:p></span></p>
+            </td>
+        </tr>
+        <tr>
+            <td colspan="3" valign="top" width="318">
+                <p class="MsoNormal">
+                    <span lang="ZH-TW">如果中奖号码为绿色的</span><span lang="EN-US">“0”</span><span 
+                        lang="ZH-TW">即表示所有下注在外部的注码通通输掉。</span><span lang="EN-US"><o:p></o:p></span></p>
+            </td>
+        </tr>
+    </table><br>
+    <p class="MsoNormal">
+        <b><span lang="ZH-TW">奖金支付方式</span><span 
+            lang="ZH-TW">：<o:p></o:p></span></b></p>
+	<p class="MsoNormal">
+        <span lang="ZH-TW">所有中奖赌注均以筹码支付。</span></p>
+	<p class="MsoNormal">
+        <b><span lang="ZH-TW">违规事宜及处理方式：</span><span 
+            lang="ZH-TW">：<o:p></o:p></span></b></p>
+	
+    <p class="MsoNormal">
+        <span lang="EN-US">1. </span><span lang="ZH-TW">当以下任何情形发生时</span><span 
+            lang="ZH-CN">荷官将会立即宣布游戏无效</span><span lang="ZH-TW">：</span><span 
+            lang="EN-US"><o:p></o:p></span></p>
+    <p class="MsoNormal" 
+        style="mso-list: l0 level1 lfo1; mso-element: frame; mso-element-wrap: auto; mso-height-rule: exactly; text-underline: black;">
+        <![if !supportLists]><span lang="ZH-TW">➢<span>&nbsp;&nbsp; </span></span><![endif]>
+        <span lang="ZH-CN">当球</span><span lang="ZH-TW">在转动时轮盘停止转动。<o:p></o:p></span></p>
+    <p class="MsoNormal" 
+        style="mso-list: l0 level1 lfo1; mso-element: frame; mso-element-wrap: auto; mso-height-rule: exactly; text-underline: black;">
+        <![if !supportLists]><span lang="ZH-TW">➢<span>&nbsp;&nbsp; </span></span><![endif]>
+        <span lang="ZH-TW">球的转动和轮盘的转动方向相同。<o:p></o:p></span></p>
+    <p class="MsoNormal" 
+        style="mso-list: l0 level1 lfo1; mso-element: frame; mso-element-wrap: auto; mso-height-rule: exactly; text-underline: black;">
+        <![if !supportLists]><span lang="ZH-TW">➢<span>&nbsp;&nbsp; </span></span><![endif]>
+        <span lang="ZH-TW">荷官合理判断认为球会在轮盘转动少于</span><span lang="EN-US">4</span><span 
+            lang="ZH-TW">圈前掉落在号码上。<o:p></o:p></span></p>
+    <p class="MsoNormal" 
+        style="mso-list: l0 level1 lfo1; mso-element: frame; mso-element-wrap: auto; mso-height-rule: exactly; text-underline: black;">
+        <![if !supportLists]><span lang="ZH-TW">➢<span>&nbsp;&nbsp; </span></span><![endif]>
+        <span lang="ZH-TW">任何外力或外物掉入轮盘内致使球的跌落<o:p></o:p></span></p>
+    <p class="MsoNormal" 
+        style="mso-list: l0 level1 lfo1; mso-element: frame; mso-element-wrap: auto; mso-height-rule: exactly; text-underline: black;">
+        <![if !supportLists]><span lang="ZH-TW">➢<span>&nbsp;&nbsp; </span></span><![endif]>
+        <span lang="ZH-TW">球飞出轮盘转动轨道以外。<o:p></o:p></span></p>
+    <p class="MsoNormal" 
+        style="mso-list: l0 level1 lfo1; mso-element: frame; mso-element-wrap: auto; mso-height-rule: exactly; text-underline: black;">
+        <![if !supportLists]><span lang="ZH-CN">➢<span>&nbsp;&nbsp; </span></span><![endif]>
+        <span lang="ZH-CN">球</span><span lang="ZH-TW">在未下注完之前跌落</span><span 
+            lang="ZH-CN"><o:p></o:p></span></p>
+    <p class="MsoNormal" 
+        style="mso-list: l0 level1 lfo1; mso-element: frame; mso-element-wrap: auto; mso-height-rule: exactly; text-underline: black;">
+        <![if !supportLists]><span lang="ZH-TW">➢<span>&nbsp;&nbsp; </span></span><![endif]>
+        <span lang="ZH-TW">任何人为的对于球或轮盘的转动干预<o:p></o:p></span></p>
+    <p class="MsoNormal" 
+        style="mso-list: l0 level1 lfo1; mso-element: frame; mso-element-wrap: auto; mso-height-rule: exactly; text-underline: black;">
+        <![if !supportLists]><span lang="ZH-TW">➢<span>&nbsp;&nbsp; </span></span><![endif]>
+        <span lang="ZH-TW">在荷官合理的判断下任何已经发生或正在发生的有可能扰乱或类似损害游戏结果完整的事件。<o:p></o:p></span></p>
+    <p class="MsoNormal" 
+        style="mso-list: l0 level1 lfo1; mso-element: frame; mso-element-wrap: auto; mso-height-rule: exactly; text-underline: black;">
+        <![if !supportLists]><span lang="ZH-TW">➢<span>&nbsp;&nbsp; </span></span><![endif]>
+        <span lang="ZH-TW">一旦荷官宣布游戏无效，他（她）将会试图阻止球跌落在任何一个号码上。<o:p></o:p></span></p>
+    <p class="MsoNormal" 
+        style="mso-list: l0 level1 lfo1; mso-element: frame; mso-element-wrap: auto; mso-height-rule: exactly; text-underline: black;">
+        <![if !supportLists]><span lang="ZH-TW">➢<span>&nbsp;&nbsp; </span></span><![endif]>
+        <span lang="ZH-TW">一旦荷官宣布游戏无效无论球是否跌落在任意一个号码都</span><span lang="ZH-CN">将</span><span 
+            lang="ZH-TW">属于无效游戏。<o:p></o:p></span></p>
+    <p class="MsoNormal">
+        <span lang="EN-US">2. </span><span lang="ZH-TW">在任何情况下本公司领导层都有权决定游戏无效并保留任何纠纷的解释和决定权。</span><span 
+            lang="EN-US"><o:p></o:p></span></p>
+	<p class="MsoNormal">
+        <b><span lang="ZH-TW">娱乐场与会员之间的争议解决程序</span><span 
+            lang="ZH-TW">：<o:p></o:p></span></b></p>
+	<p class="MsoNormal" 
+        style="mso-list: l0 level1 lfo1; mso-element: frame; mso-element-wrap: auto; mso-height-rule: exactly; text-underline: black;">
+        <![if !supportLists]><span lang="ZH-TW">1.	当发生争议时，应立即通知相关博彩管理部门的主管或经理进行调查及处理。</span></p>
+	<p class="MsoNormal" 
+        style="mso-list: l0 level1 lfo1; mso-element: frame; mso-element-wrap: auto; mso-height-rule: exactly; text-underline: black;">
+        <![if !supportLists]><span lang="ZH-TW">2.	娱乐场将依据系统记录、访谈、监控录像等进行调查，并依博彩法规解决争议。</span></p>
+	<p class="MsoNormal" 
+        style="mso-list: l0 level1 lfo1; mso-element: frame; mso-element-wrap: auto; mso-height-rule: exactly; text-underline: black;">
+        <![if !supportLists]><span lang="ZH-TW">3.	所有争议将依照具体游戏规则处理。</span></p>
+	<p class="MsoNormal" 
+        style="mso-list: l0 level1 lfo1; mso-element: frame; mso-element-wrap: auto; mso-height-rule: exactly; text-underline: black;">
+        <![if !supportLists]><span lang="ZH-TW">4.	若争议因设备故障或非会员造成的流程错误引起，娱乐场管理层可：</span></p>
+		<p class="MsoNormal" style = "margin-left: 40px"><span lang="ZH-TW">• 保留相关赌注或彩金直至调查结束</span></p>
+		<p class="MsoNormal" style = "margin-left: 40px"><span lang="ZH-TW">• 调查期间关闭相关机器</span></p>
+		<p class="MsoNormal" style = "margin-left: 40px"><span lang="ZH-TW">• 根据人事政策对相关员工进行指导</span></p>
+	<p class="MsoNormal" 
+        style="mso-list: l0 level1 lfo1; mso-element: frame; mso-element-wrap: auto; mso-height-rule: exactly; text-underline: black;">
+        <![if !supportLists]><span lang="ZH-TW">5.	管理层拥有最终裁决权。</span></p>
+	<p class="MsoNormal" 
+        style="mso-list: l0 level1 lfo1; mso-element: frame; mso-element-wrap: auto; mso-height-rule: exactly; text-underline: black;">
+        <![if !supportLists]><span lang="ZH-TW">6.	若会员对娱乐场管理层的决定不满，可向相关主管机构申诉，或通过越南法院或仲裁机构寻求解决。</span></p>
+			
+    </div>
+</div>
+</body>
+</html>

@@ -1,0 +1,742 @@
+﻿
+
+    <!DOCTYPE html>
+<html >
+
+<head>
+
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <!-- <meta name="viewport" content="width=device-width, initial-scale=1"> -->
+	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+    <meta name="description" content="">
+    <meta name="author" content="">
+
+    <title>Gaming Rule</title>
+
+    <!-- Bootstrap Core CSS -->
+    <link href="bootstrap/css/bootstrap.min.css" rel="stylesheet">
+
+   
+
+  
+
+    <!-- Custom Fonts -->
+    <link href="bootstrap/font-awesome/css/font-awesome.min.css" rel="stylesheet" type="text/css">
+<!-- <script src="Scripts/jquery-1.4.1.min.js" type="text/javascript"></script> -->
+  <script>
+      document.onselectstart = function () {
+          window.getSelection().removeAllRanges();
+      };
+</script>
+  
+   
+    <script>
+      
+        var idleTime = 30000;
+	var idleTimer;
+
+	function startIdleTimer() {
+		idleTimer = setTimeout(goHome, idleTime);
+	}
+
+	function resetIdleTimer() {
+		clearTimeout(idleTimer);
+		startIdleTimer();
+	}
+
+	function goHome() {
+		window.location.href = "home.htm";
+	}
+
+	["touchstart","touchmove","click","scroll"].forEach(function(evt){
+		document.addEventListener(evt, resetIdleTimer, true);
+	});
+
+	startIdleTimer();
+            
+      
+    </script>
+<script>
+	document.addEventListener('gesturestart', function (e) {
+		e.preventDefault();
+	});
+
+	document.addEventListener('touchmove', function (e) {
+    if (e.scale && e.scale !== 1) {
+        e.preventDefault();
+    }
+	}, { passive: false });
+
+	document.addEventListener('dblclick', function(e){
+		e.preventDefault();
+	}, { passive: false });
+</script>
+</head>
+
+<body style="overflow: -moz-scrollbars-vertical;overflow-x: hidden;">
+<div class=row>
+        <div class="col-sm-12" style="background-color:white">
+          <div class=row"> 
+                  <div class="col-sm-1" style="vertical-align:middle;text-align:left;padding-left:10px">
+                   <a href="Home_cn.htm">  <h1><img src="assets/images/btn_back.png" height=80 /></h1></a>
+                </div>
+                  <div class="col-sm-10" id="parent-element" style="height:120px;text-align:center">
+                      <h1 style="color:#6c000a;font-size:100px;font-weight:bold">游戏规则</h1>
+                </div>
+                  <div class=col-sm-1 style="text-align:right;vertical-align:middle">
+                 
+                </div>
+            </div>
+           
+
+        </div>
+    </div>
+    <link href="assets/main.css" rel="stylesheet" type="text/css" />
+    <style>
+html, body{
+			overflow-y: auto;   
+			overflow-x: hidden; 
+			touch-action: pan-y;
+		}
+table.MsoTableGrid
+	{border:solid windowtext 1.0pt;
+	
+	
+	}
+ p.MsoNormal
+	{margin-top:0in;
+	margin-right:0in;
+	margin-bottom:10.0pt;
+	margin-left:0in;
+	line-height:115%;
+	
+	font-size:15.0pt;
+	padding:10px
+	}
+  
+        .style3
+        {
+            width: 72px;
+            height: 96px;
+        }
+        .style9
+        {
+            text-indent: -.25in;
+            line-height: 115%;
+            font-size: 11.0pt;
+            font-family: Calibri, sans-serif;
+            color: black;
+            margin-left: .5in;
+            margin-right: 0in;
+            margin-top: 0in;
+            margin-bottom: 10.0pt;
+            background: white;
+        }
+        .style10
+        {
+            text-indent: -.25in;
+            line-height: 115%;
+            font-size: 11.0pt;
+            font-family: Calibri, sans-serif;
+            color: black;
+            margin-left: .5in;
+            margin-right: 0in;
+            margin-top: 0in;
+            margin-bottom: 10.0pt;
+        }
+        .style11
+        {
+            line-height: 115%;
+            font-size: 11.0pt;
+            font-family: Calibri, sans-serif;
+            color: black;
+            margin-left: .5in;
+            margin-right: 0in;
+            margin-top: 0in;
+            margin-bottom: 10.0pt;
+        }
+        .style12
+		{
+			border-collapse: collapse;
+			font-size: 10pt;
+			font-family: "Times New Roman", serif;
+			background: #CED7E7;
+
+			margin-left: auto;   /* căn giữa bảng */
+			margin-right: auto;
+		}
+
+		.style12 td,
+		.style12 th
+		{
+			text-align: center;      /* căn giữa ngang */
+			vertical-align: middle;  /* căn giữa dọc */
+		}
+        .style13
+        {
+            width: 1212px;
+        }
+        .style14
+        {
+            width: 356px;
+        }
+        .style15
+        {
+            width: 296px;
+        }
+    </style>
+<div style="padding:10px">
+
+<div class="game_title">加勒比海扑克游戏规则</div>
+<div class="game_rule">
+
+
+    <p class="MsoNormal">
+        <span lang="ZH-TW">
+        濠庄加州扑克游戏是一个令人兴奋的扑克游戏，加勒比扑克起源于加勒比海上的豪华游艇，在极短的时间内它便风靡北美和欧洲。濠庄加州扑克是玩家和荷官</span><span 
+            lang="EN-US">/</span><span lang="ZH-TW">庄家的牌对比分胜负而不是玩家和玩家对比。还有</span><span 
+            lang="ZH-CN">设有</span><span lang="ZH-TW">头奖奖金</span><span lang="EN-US">/Jackpot 
+        Bonus</span><span lang="ZH-TW">是累积奖金更</span><span lang="ZH-CN">易受到大多数玩家的喜爱</span><span 
+            lang="ZH-TW">。如果玩家手上的五张牌对比大过庄家，</span><span lang="ZH-CN">则</span><span 
+            lang="ZH-TW">玩家和庄家对比胜出，其他玩家的牌有胜过阁下的牌也不会影响到阁下胜出。</span><span lang="EN-US"><o:p></o:p></span></p>
+    <p class="MsoNormal">
+        <span lang="EN-US"><o:p>&nbsp;</o:p></span></p>
+       
+       <p class="MsoNormal">
+        <b><span lang="ZH-TW">台面总赔付<o:p></o:p></span></b></p>
+    <p class="MsoNormal">
+        <span lang="ZH-TW">总赔付给玩家在每个下注里最大</span><span lang="EN-US"> 7500 </span><span lang="ZH-TW">
+        美元 </span><span lang="EN-US"><o:p></o:p></span></p>
+    <p class="MsoNormal">
+        <span lang="EN-US"><o:p>&nbsp;</o:p></span></p>
+        
+    <p class="MsoNormal">
+        <b><span lang="ZH-TW">游戏规则</span><span lang="ZH-CN">及处理方式</span><span 
+            lang="ZH-TW"><o:p></o:p></span></b></p>
+    <p class="MsoNormal">
+        <span lang="EN-US"><o:p>&nbsp;</o:p></span></p>
+    <p class="MsoNormal" 
+        style="mso-list: l0 level1 lfo1; mso-element: frame; mso-element-wrap: auto; mso-height-rule: exactly; text-underline: black;">
+        <![if !supportLists]><span lang="ZH-TW">♠<span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        </span></span><![endif]><span lang="ZH-TW">每位玩家可以下注在</span><span lang="EN-US">Ante(</span><span 
+            lang="ZH-TW">底注</span><span lang="EN-US">)</span><span lang="ZH-TW">里<o:p></o:p></span></p>
+    <p class="MsoNormal" 
+        style="mso-list: l0 level1 lfo1; mso-element: frame; mso-element-wrap: auto; mso-height-rule: exactly; text-underline: black;">
+        <![if !supportLists]><span lang="ZH-TW">♠<span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        </span></span><![endif]><span lang="ZH-TW">每位玩家也可以选择下注在累积奖金</span><span 
+            lang="EN-US">/Progressive Jackpot</span><span lang="ZH-TW"><o:p></o:p></span></p>
+    <p class="MsoNormal" 
+        style="mso-list: l0 level1 lfo1; mso-element: frame; mso-element-wrap: auto; mso-height-rule: exactly; text-underline: black;">
+        <![if !supportLists]><span lang="ZH-TW">♠<span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        </span></span><![endif]><span lang="ZH-TW">
+        每位玩家和庄家各发五张牌，玩家五张牌面朝下，庄家四张牌面朝下，一张牌面朝上。<o:p></o:p></span></p>
+    <p class="MsoNormal" 
+        style="mso-list: l0 level1 lfo1; mso-element: frame; mso-element-wrap: auto; mso-height-rule: exactly; text-underline: black;">
+        <![if !supportLists]><span lang="ZH-TW">♠<span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        </span></span><![endif]><span lang="ZH-TW">玩家可以检查他们的牌，但不允许共享信息。<o:p></o:p></span></p>
+    <p class="MsoNormal" 
+        style="mso-list: l0 level1 lfo1; mso-element: frame; mso-element-wrap: auto; mso-height-rule: exactly; text-underline: black;">
+        <![if !supportLists]><span lang="ZH-TW">♠<span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        </span></span><![endif]><span lang="ZH-TW">玩家违规将导致输牌和输掉所有赌注。<o:p></o:p></span></p>
+    <p class="MsoNormal" 
+        style="mso-list: l0 level1 lfo1; mso-element: frame; mso-element-wrap: auto; mso-height-rule: exactly; text-underline: black;">
+        <![if !supportLists]><span lang="ZH-TW">♠<span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        </span></span><![endif]><span lang="ZH-TW">玩家可以选择玩牌</span><span lang="EN-US">/</span><span 
+            lang="ZH-TW">加注（</span><span lang="EN-US">Play</span><span lang="ZH-TW">）或者收牌</span><span 
+            lang="EN-US">/</span><span lang="ZH-TW">合牌（</span><span lang="EN-US">Fold</span><span 
+            lang="ZH-TW">）。玩家选择玩牌必须在加注区另外再下底注两倍的赌金。<o:p></o:p></span></p>
+    <p class="MsoNormal" 
+        style="mso-list: l0 level1 lfo1; mso-element: frame; mso-element-wrap: auto; mso-height-rule: exactly; text-underline: black;">
+        <![if !supportLists]><span lang="ZH-TW">♠<span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        </span></span><![endif]><span lang="ZH-TW">玩家选择收牌将输掉所有底注。<o:p></o:p></span></p>
+    <p class="MsoNormal" 
+        style="mso-list: l0 level1 lfo1; mso-element: frame; mso-element-wrap: auto; mso-height-rule: exactly; text-underline: black;">
+        <![if !supportLists]><span lang="ZH-TW">♠<span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        </span></span><![endif]><span lang="ZH-TW">所有玩家做出选择后，庄家将翻开手中的另外四张牌</span><span 
+            lang="ZH-CN">组合后</span><span lang="ZH-TW">与玩家的牌进行比较。<o:p></o:p></span></p>
+    <p class="MsoNormal" 
+        style="mso-list: l0 level1 lfo1; mso-element: frame; mso-element-wrap: auto; mso-height-rule: exactly; text-underline: black;">
+        <![if !supportLists]><span lang="ZH-TW">♠<span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        </span></span><![endif]><span lang="ZH-TW">庄家的牌必须</span><span lang="ZH-CN">同时具</span><span 
+            lang="ZH-TW">有一张</span><span lang="EN-US"> A </span><span lang="ZH-TW">和</span><span 
+            lang="EN-US"> K </span><span lang="ZH-TW">或者更好的牌，才有资格开玩家的牌进行对比。<o:p></o:p></span></p>
+    <p class="MsoNormal" 
+        style="mso-list: l0 level1 lfo1; mso-element: frame; mso-element-wrap: auto; mso-height-rule: exactly; text-underline: black;">
+        <![if !supportLists]><span lang="ZH-TW">♠<span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        </span></span><![endif]><span lang="ZH-TW">庄家的五张牌有</span><span lang="EN-US">A
+        </span><span lang="ZH-TW">和</span><span lang="EN-US"> K </span>
+        <span lang="ZH-TW">或更好的牌，将会和玩家进行比较，如果玩家的牌面</span><span lang="ZH-CN">组合</span><span 
+            lang="ZH-TW">高于庄家的牌面</span><span lang="ZH-CN">组合</span><span lang="ZH-TW">，则算赢。<o:p></o:p></span></p>
+    <p class="MsoNormal" 
+        style="mso-list: l0 level1 lfo1; mso-element: frame; mso-element-wrap: auto; mso-height-rule: exactly; text-underline: black;">
+        <![if !supportLists]><span lang="ZH-TW">♠<span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        </span></span><![endif]><span lang="ZH-TW">庄家没有资格开玩家的牌则</span><span 
+            lang="EN-US">“</span><span lang="ZH-TW">庄家收牌</span><span lang="EN-US">”</span><span 
+            lang="ZH-TW">，即玩家</span><span lang="ZH-CN">仅</span><span lang="ZH-TW">可赢得与底注相等的赌金。</span><span 
+            lang="ZH-CN">其他的赌注将会打和（赌注不会赔及会归还给玩家）</span><span lang="ZH-TW"><o:p></o:p></span></p>
+    <p class="MsoNormal" 
+        style="mso-list: l0 level1 lfo1; mso-element: frame; mso-element-wrap: auto; mso-height-rule: exactly; text-underline: black;">
+        <![if !supportLists]><span lang="ZH-TW">♠<span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        </span></span><![endif]><span lang="ZH-TW">在庄家有资格开</span><span lang="ZH-CN">牌</span><span 
+            lang="ZH-TW">的情况下，且玩家的牌面</span><span lang="ZH-CN">组合</span><span 
+            lang="ZH-TW">高于庄家的牌面</span><span lang="ZH-CN">组合</span><span lang="ZH-TW">，则会赢得与底注相等的赌金以及按照赔率规则去计算加注赌金的赔付及红利赌金。<o:p></o:p></span></p>
+    <p class="style11" 
+        style="mso-element: frame; mso-element-wrap: auto; mso-height-rule: exactly; text-underline: black;">
+        <span lang="EN-US"><o:p>&nbsp;</o:p></span></p>
+    <p class="MsoNormal">
+        <b><span lang="ZH-TW">牌面</span><span lang="ZH-CN">组合</span><span lang="ZH-TW">赔率从</span><span 
+            lang="ZH-CN">高到低排列如下：</span></b><span lang="ZH-TW"><o:p></o:p></span></p>
+    <table border="1" cellpadding="0" cellspacing="0" class="style12" 
+        style="mso-table-layout-alt: fixed; mso-border-alt: solid white 1.0pt; mso-yfti-tbllook: 1184; mso-padding-alt: 0in 5.4pt 0in 5.4pt; mso-border-insideh: 1.0pt solid white; mso-border-insidev: 1.0pt solid white" 
+        width="800">
+        <tr>
+            <td valign="top" class="style15">
+                <p class="MsoNormal">
+                    <b><span lang="EN-US">牌面组合名称</span></b><span lang="EN-US"><o:p></o:p></span></p>
+            </td>
+            <td valign="top" class="style13">
+                <p class="MsoNormal">
+                    <b><span lang="EN-US">排列</span></b><span lang="EN-US"><o:p></o:p></span></p>
+            </td>
+            <td valign="top" class="style14">
+                <p align="center" class="MsoNormal">
+                    <b><span lang="EN-US">赔率</span></b><span lang="EN-US"><o:p></o:p></span></p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top" class="style15">
+                <p class="MsoNormal">
+                    <span lang="EN-US"><o:p>&nbsp;</o:p></span></p>
+                <p class="MsoNormal">
+                    <span lang="EN-US">Royal Flush/</span><span lang="ZH-TW">皇家同花顺</span><span 
+                        lang="EN-US"><o:p></o:p></span></p>
+            </td>
+            <td valign="top" class="style13">
+                <p class="MsoNormal">
+                    <span lang="EN-US">
+                    <span><img alt="" class="style3" src="assets/images/card/ace_spade.png" /><img 
+                        alt="" class="style3" src="assets/images/card/king_spade.png" /></span></span>
+
+                
+                    <span><img alt="" 
+                        class="style3" src="assets/images/card/queen_spade.png" /><img alt="" 
+                        class="style3" src="assets/images/card/Jack_spade.png" /></span><span ></span>
+                    <img alt="" class="style3" src="assets/images/card/10_spade.png" /></p>
+
+            </td>
+            <td valign="top" class="style14">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US"><o:p>&nbsp;</o:p></span></p>
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">100 </span><span lang="ZH-CN">：</span><span lang="EN-US">1<o:p></o:p></span></p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top" class="style15">
+                <p class="MsoNormal">
+                    <span lang="EN-US"><o:p>&nbsp;</o:p></span></p>
+                <p class="MsoNormal">
+                    <span lang="EN-US">Straight Flush/</span><span lang="ZH-TW">小同花顺</span><span 
+                        lang="EN-US"><o:p></o:p></span></p>
+            </td>
+            <td valign="top" class="style13">
+              <p class="MsoNormal">
+                    <span><img alt="" class="style3" src="assets/images/card/5_spade.png" /><img 
+                        alt="" class="style3" src="assets/images/card/4_spade.png" /><img alt="" 
+                        class="style3" src="assets/images/card/3_spade.png" /><img alt="" 
+                        class="style3" src="assets/images/card/2_spade.png" /><img alt="" 
+                        class="style3" src="assets/images/card/ace_spade.png" /></span><span ></span>
+                </p>
+            </td>
+            <td valign="top" class="style14">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US"><o:p>&nbsp;</o:p></span></p>
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">50 </span><span lang="ZH-CN">：1</span><span lang="EN-US"><o:p></o:p></span></p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top" class="style15">
+                <p class="MsoNormal">
+                    <span lang="EN-US"><o:p>&nbsp;</o:p></span></p>
+                <p class="MsoNormal">
+                    <span lang="EN-US">Four of A Kind/</span><span lang="ZH-TW">四同号（四条）</span><span 
+                        lang="EN-US"><o:p></o:p></span></p>
+            </td>
+            <td valign="top" class="style13">
+                 <p class="MsoNormal">
+                    <span >&nbsp;</span><span></span><span ></span>
+                    <img alt="" class="style3" src="assets/images/card/ace_spade.png" /><img alt="" 
+                        class="style3" src="assets/images/card/ace_club.png" /><img alt="" 
+                        class="style3" src="assets/images/card/ace_diamond.png" /><img alt="" 
+                        class="style3" src="assets/images/card/ace_heart.png" /><img alt="" 
+                        class="style3" src="assets/images/card/8_heart.png" /></p>
+            </td>
+            <td valign="top" class="style14">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US"><o:p>&nbsp;</o:p></span></p>
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">20 </span><span lang="ZH-CN">：1</span><span lang="EN-US"><o:p></o:p></span></p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top" class="style15">
+                <p class="MsoNormal">
+                    <span lang="EN-US"><o:p>&nbsp;</o:p></span></p>
+                <p class="MsoNormal">
+                    <span lang="EN-US">Full House/</span><span lang="ZH-TW">葫芦</span><span 
+                        lang="EN-US">&nbsp;</span><span lang="ZH-TW">（三带二）</span><span lang="EN-US"><o:p></o:p></span></p>
+            </td>
+            <td valign="top" class="style13">
+              <p class="MsoNormal">
+                    <span ><img alt="" class="style3" src="assets/images/card/3_spade.png" /><img 
+                        alt="" class="style3" src="assets/images/card/3_club.png" /><img alt="" 
+                        class="style3" src="assets/images/card/3_diamond.png" /><img alt="" class="style3" src="assets/images/card/8_heart.png" /><img 
+                        alt="" class="style3" src="assets/images/card/8_club.png" /></span><span ></span>
+                </p>
+            </td>
+            <td valign="top" class="style14">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US"><o:p>&nbsp;</o:p></span></p>
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">7 </span><span lang="ZH-CN">：</span><span lang="EN-US"> 1<o:p></o:p></span></p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top" class="style15">
+                <p class="MsoNormal">
+                    <span lang="EN-US"><o:p>&nbsp;</o:p></span></p>
+                <p class="MsoNormal">
+                    <span lang="EN-US">Flush/</span><span lang="ZH-TW">同花</span><span lang="EN-US"><o:p></o:p></span></p>
+            </td>
+            <td valign="top" class="style13">
+               <p class="MsoNormal">
+                    <span>
+                    <img alt="" class="style3" src="assets/images/card/queen_heart.png" /><img 
+                        alt="" class="style3" src="assets/images/card/jack_heart.png" /><img alt="" 
+                        class="style3" src="assets/images/card/5_heart.png" /><img alt="" 
+                        class="style3" src="assets/images/card/3_heart.png" /><img alt="" 
+                        class="style3" src="assets/images/card/2_heart.png" /></span><span ></span>
+                </p>
+            </td>
+            <td valign="top" class="style14">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US"><o:p>&nbsp;</o:p></span></p>
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">5 </span><span lang="ZH-CN">：</span><span lang="EN-US"> 1<o:p></o:p></span></p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top" class="style15">
+                <p class="MsoNormal">
+                    <span lang="EN-US">Straight/</span><span lang="ZH-TW">顺子</span><span 
+                        lang="EN-US"><o:p></o:p></span></p>
+                <p class="MsoNormal">
+                    <span lang="EN-US">&nbsp;(<b>5,</b></span><b><span lang="EN-US">&nbsp;4,&nbsp;3,&nbsp;2,&nbsp;Ace</span><span 
+                        lang="ZH-TW">：</span><span lang="EN-US">Ace</span><span lang="ZH-TW">属于</span><span 
+                        lang="EN-US">&nbsp;</span><span lang="ZH-TW">最小顺号牌</span></b><span lang="EN-US">)<o:p></o:p></span></p>
+            </td>
+            <td valign="top" class="style13">
+               <p class="MsoNormal">
+                    <span>
+                    <img alt="" class="style3" src="assets/images/card/ace_heart.png" /><img alt="" 
+                        class="style3" src="assets/images/card/king_club.png" /><img alt="" 
+                        class="style3" src="assets/images/card/queen_heart.png" /><img alt="" 
+                        class="style3" src="assets/images/card/Jack_spade.png" /><img alt="" 
+                        class="style3" src="assets/images/card/10_spade.png" /></span><b><span 
+                        ></span></b></p>
+            </td>
+            <td valign="top" class="style14">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US"><o:p>&nbsp;</o:p></span></p>
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">4 </span><span lang="ZH-CN">：</span><span lang="EN-US"> 1<o:p></o:p></span></p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top" class="style15">
+                <p class="MsoNormal">
+                    <span lang="EN-US"><o:p>&nbsp;</o:p></span></p>
+                <p class="MsoNormal">
+                    <span lang="EN-US">Three of A Kind/</span><span lang="ZH-TW">三同号</span><span 
+                        lang="EN-US"><o:p></o:p></span></p>
+            </td>
+            <td valign="top" class="style13">
+               <p class="MsoNormal">
+                    <span>
+                    <img alt="" class="style3" src="assets/images/card/9_spade.png" /><img alt="" 
+                        class="style3" src="assets/images/card/9_club.png" /><img alt="" 
+                        class="style3" src="assets/images/card/9_diamond.png" /><img alt="" 
+                        class="style3" src="assets/images/card/7_heart.png" /><img alt="" 
+                        class="style3" src="assets/images/card/3_club.png" /></span><span ></span>
+                </p>
+            </td>
+            <td>
+                <p align="center" class="MsoNormal">
+                    3<span lang="EN-US"> </span><span lang="ZH-CN">：</span><span lang="EN-US"> 1<o:p></o:p></span></p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top" class="style15">
+                <p class="MsoNormal">
+                    <span lang="EN-US"><o:p>&nbsp;</o:p></span></p>
+                <p class="MsoNormal">
+                    <span lang="EN-US">Two Pairs/</span><span lang="ZH-TW">两对</span><span 
+                        lang="EN-US"><o:p></o:p></span></p>
+            </td>
+            <td valign="top" class="style13">
+                   <p class="MsoNormal">
+                    <span>
+                    <img alt="" class="style3" src="assets/images/card/7_heart.png" /><img alt="" 
+                        class="style3" src="assets/images/card/7_club.png" /><img alt="" 
+                        class="style3" src="assets/images/card/5_heart.png" /><img alt="" 
+                        class="style3" src="assets/images/card/5_club.png" /><img alt="" 
+                        class="style3" src="assets/images/card/queen_heart.png" /></span><span ></span>
+                </p>
+            </td>
+               <td>
+                <p align="center" class="MsoNormal">
+                    2<span lang="EN-US"> </span><span lang="ZH-CN">：</span><span lang="EN-US"> 1<o:p></o:p></span></p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top" class="style15">
+                <p class="MsoNormal">
+                    <span lang="EN-US"><o:p>&nbsp;</o:p></span></p>
+                <p class="MsoNormal">
+                    <span lang="EN-US">One Pair/</span><span lang="ZH-TW">一对</span><span 
+                        lang="EN-US"><o:p></o:p></span></p>
+            </td>
+            <td valign="top" class="style13">
+             <p class="MsoNormal">
+                    <span>
+                    <img alt="" class="style3" src="assets/images/card/Jack_spade.png" /><img 
+                        alt="" class="style3" src="assets/images/card/jack_heart.png" /><img alt="" 
+                        class="style3" src="assets/images/card/king_club.png" /><img alt="" 
+                        class="style3" src="assets/images/card/9_diamond.png" /><img alt="" 
+                        class="style3" src="assets/images/card/7_spade.png" /></span><span ></span>
+                </p>
+            </td>
+            <td valign="top" class="style14">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US"><o:p>&nbsp;</o:p></span></p>
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">1 </span><span lang="ZH-CN">：1</span><span lang="EN-US"><o:p></o:p></span></p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top" class="style15">
+                <p class="MsoNormal">
+                    <span lang="EN-US"><o:p>&nbsp;</o:p></span></p>
+                <p class="MsoNormal">
+                    <span lang="EN-US">Ace-King/Ace</span><span lang="ZH-TW">和</span><span 
+                        lang="EN-US">King</span><span lang="ZH-TW">牌</span><span lang="EN-US"><o:p></o:p></span></p>
+            </td>
+            <td valign="top" class="style13">
+                  <p class="MsoNormal">
+                    <span>
+                    <img alt="" class="style3" src="assets/images/card/ace_heart.png" /><img alt="" 
+                        class="style3" src="assets/images/card/king_spade.png" />
+                    <img alt="" class="style3" src="assets/images/card/8_spade.png" /><img alt="" 
+                        class="style3" src="assets/images/card/7_heart.png" /><img alt="" 
+                        class="style3" src="assets/images/card/3_club.png" /></span><span ></span>
+                </p>
+            </td>
+            <td valign="top" class="style14">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US"><o:p>&nbsp;</o:p></span></p>
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">1 </span><span lang="ZH-CN">：</span><span lang="EN-US"> 1<o:p></o:p></span></p>
+            </td>
+        </tr>
+    </table>
+    <p class="MsoNormal">
+        <span lang="EN-US"><o:p>&nbsp;</o:p></span></p>
+    <p class="MsoNormal">
+        <b><span lang="ZH-TW">牌面顺序从高到低如下：<o:p></o:p></span></b></p>
+    <p class="MsoNormal" 
+        style="mso-list: l1 level1 lfo2; mso-element: frame; mso-element-wrap: auto; mso-height-rule: exactly; text-underline: black;">
+        <![if !supportLists]><span lang="EN-US">➢<span>&nbsp;&nbsp; </span></span><![endif]>
+        <span lang="EN-US">A</span><span lang="ZH-TW">，</span><span lang="EN-US">K</span><span 
+            lang="ZH-TW">，</span><span lang="EN-US">Q</span><span lang="ZH-TW">，</span><span 
+            lang="EN-US">J</span><span lang="ZH-TW">，</span><span lang="EN-US">10</span><span 
+            lang="ZH-TW">，</span><span lang="EN-US">9</span><span lang="ZH-TW">，</span><span 
+            lang="EN-US">8</span><span lang="ZH-TW">，</span><span lang="EN-US">7</span><span 
+            lang="ZH-TW">，</span><span lang="EN-US">6</span><span lang="ZH-TW">，</span><span 
+            lang="EN-US">5</span><span lang="ZH-TW">，</span><span lang="EN-US">4</span><span 
+            lang="ZH-TW">，</span><span lang="EN-US">3</span><span lang="ZH-TW">，</span><span 
+            lang="EN-US">2<o:p></o:p></span></p>
+    <p class="MsoNormal" 
+        style="mso-list: l1 level1 lfo2; mso-element: frame; mso-element-wrap: auto; mso-height-rule: exactly; text-underline: black;">
+        <![if !supportLists]><span lang="EN-US">➢<span>&nbsp;&nbsp; </span></span><![endif]>
+        <span lang="EN-US">Ace</span><span lang="ZH-TW">牌面在顺子</span><span lang="EN-US"> 
+        5</span><span lang="ZH-TW">，</span><span lang="EN-US">4</span><span 
+            lang="ZH-TW">，</span><span lang="EN-US">3</span><span lang="ZH-TW">，</span><span 
+            lang="EN-US">2</span><span lang="ZH-TW">，</span><span lang="EN-US">Ace</span><span 
+            lang="ZH-TW">中算最小。</span><span lang="EN-US"><o:p></o:p></span></p>
+    <p class="MsoNormal">
+        <b><span lang="ZH-TW">累计积宝大奖</span></b><span lang="ZH-TW"><o:p></o:p></span></p>
+    <p class="MsoNormal">
+        <span lang="ZH-TW">是在荷官发牌之前玩家可以选择性下注，如果玩家参与了积宝大奖，奖金发放比例如下：<o:p></o:p></span></p>
+    <table border="1" cellpadding="0" cellspacing="0" class="style12" 
+        style="mso-table-layout-alt: fixed; mso-border-alt: solid white 1.0pt; mso-yfti-tbllook: 1184; mso-padding-alt: 0in 5.4pt 0in 5.4pt; mso-border-insideh: 1.0pt solid white; mso-border-insidev: 1.0pt solid white" 
+        width="600">
+        <tr>
+            <td valign="top" width="398">
+                <p align="center" class="MsoNormal">
+                    <b><span lang="ZH-TW">牌面组合</span></b><span lang="EN-US"><o:p></o:p></span></p>
+            </td>
+            <td valign="top" width="202">
+                <p align="center" class="MsoNormal">
+                    <b><span lang="ZH-TW">奖金</span></b><span lang="EN-US"><o:p></o:p></span></p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top" width="398">
+                <p class="MsoNormal">
+                    <span lang="EN-US">Royal Flush /</span><span lang="ZH-TW">皇家同花顺</span><span 
+                        lang="EN-US"><o:p></o:p></span></p>
+            </td>
+            <td valign="top" width="202">
+                <p align="center" class="MsoNormal">
+                    <b><span lang="ZH-TW">累积彩池</span><span lang="EN-US"> 100%</span></b><span 
+                        lang="EN-US"><o:p></o:p></span></p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top" width="398">
+                <p class="MsoNormal">
+                    <span lang="EN-US">Straight Flush/</span><span lang="ZH-TW">小同花顺</span><span 
+                        lang="EN-US"><o:p></o:p></span></p>
+            </td>
+            <td valign="top" width="202">
+                <p align="center" class="MsoNormal">
+                    <b><span lang="ZH-TW">累积彩池</span><span lang="EN-US"> 10%</span></b><span 
+                        lang="EN-US"><o:p></o:p></span></p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top" width="398">
+                <p class="MsoNormal">
+                    <span lang="EN-US">Four of A Kind/</span><span lang="ZH-TW">四同号（四条）</span><span 
+                        lang="EN-US"><o:p></o:p></span></p>
+            </td>
+            <td valign="top" width="202">
+                <p align="center" class="MsoNormal">
+                    <b><span lang="EN-US">$250</span></b><span lang="EN-US"><o:p></o:p></span></p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top" width="398">
+                <p class="MsoNormal">
+                    <span lang="EN-US">Full House/</span><span lang="ZH-TW">葫芦</span><span 
+                        lang="EN-US">&nbsp;</span><span lang="ZH-TW">（三带二）</span><span lang="EN-US"><o:p></o:p></span></p>
+            </td>
+            <td valign="top" width="202">
+                <p align="center" class="MsoNormal">
+                    <b><span lang="EN-US">$50</span></b><span lang="EN-US"><o:p></o:p></span></p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top" width="398">
+                <p class="MsoNormal">
+                    <span lang="EN-US">Flush/</span><span lang="ZH-TW">同花</span><span lang="EN-US"><o:p></o:p></span></p>
+            </td>
+            <td valign="top" width="202">
+                <p align="center" class="MsoNormal">
+                    <b><span lang="EN-US">$25</span></b><span lang="EN-US"><o:p></o:p></span></p>
+            </td>
+        </tr>
+    </table>
+    <p class="MsoNormal">
+        <span lang="ZH-TW"><o:p>&nbsp;</o:p></span></p>
+    <p class="MsoNormal">
+        <b><span lang="ZH-TW">违规事宜</span><span lang="ZH-CN">及处理方式</span><span 
+            lang="ZH-TW"><o:p></o:p></span></b></p>
+    <p class="MsoNormal" 
+        style="mso-list: l2 level1 lfo3; mso-element: frame; mso-element-wrap: auto; mso-height-rule: exactly; text-underline: black;">
+        <![if !supportLists]><span lang="ZH-TW">1.<span>&nbsp;&nbsp;&nbsp; </span>
+        </span><![endif]><span lang="ZH-TW">荷官忘记发牌给庄家</span><span lang="EN-US">/</span><span 
+            lang="ZH-TW">玩家，则该游戏作废，玩家可以重新下注或更改注码。<o:p></o:p></span></p>
+    <p class="MsoNormal" 
+        style="mso-list: l2 level1 lfo3; mso-element: frame; mso-element-wrap: auto; mso-height-rule: exactly; text-underline: black;">
+        <![if !supportLists]><span lang="ZH-TW">2.<span>&nbsp;&nbsp;&nbsp; </span>
+        </span><![endif]><span lang="ZH-TW">如果发现发给庄家的牌数量不对，则该游戏无效。<o:p></o:p></span></p>
+    <p class="MsoNormal" 
+        style="mso-list: l2 level1 lfo3; mso-element: frame; mso-element-wrap: auto; mso-height-rule: exactly; text-underline: black;">
+        <![if !supportLists]><span lang="ZH-TW">3.<span>&nbsp;&nbsp;&nbsp; </span>
+        </span><![endif]><span lang="ZH-TW">游戏进行中，如果发现有一门已经下注但荷官忘记</span><span 
+            lang="ZH-CN">发牌</span><span lang="ZH-TW">，其他有牌的玩家可以选择继续或者退出这轮游戏。<o:p></o:p></span></p>
+    <p class="MsoNormal" 
+        style="mso-list: l2 level1 lfo3; mso-element: frame; mso-element-wrap: auto; mso-height-rule: exactly; text-underline: black;">
+        <![if !supportLists]><span lang="ZH-TW">4.<span>&nbsp;&nbsp;&nbsp; </span>
+        </span><![endif]><span lang="ZH-TW">如果有一门没有下注但荷官已经</span><span lang="ZH-CN">发牌</span><span 
+            lang="ZH-TW">，如果错误发现在有其他玩家已经看过牌的情况下，那么庄家仅仅会作废没有下注的那一门，而游戏则会继续进行。<o:p></o:p></span></p>
+    <p class="MsoNormal" 
+        style="mso-list: l2 level1 lfo3; mso-element: frame; mso-element-wrap: auto; mso-height-rule: exactly; text-underline: black;">
+        <![if !supportLists]><span lang="ZH-TW">5.<span>&nbsp;&nbsp;&nbsp; </span>
+        </span><![endif]><span lang="ZH-TW">游戏中若发现一张</span><span lang="ZH-CN">明牌</span><span 
+            lang="ZH-TW">，这不构成发错牌。这种情况下荷官将会把牌</span><span lang="ZH-CN">面</span><span 
+            lang="ZH-TW">朝下放回，这手游戏会继续进行。如果该</span><span lang="ZH-CN">明牌</span><span 
+            lang="ZH-TW">发现在庄家则会用作即将要开的那一张</span><span lang="ZH-CN">牌。</span><span 
+            lang="ZH-TW"><o:p></o:p></span></p>
+    <p class="MsoNormal" 
+        style="mso-list: l2 level1 lfo3; mso-element: frame; mso-element-wrap: auto; mso-height-rule: exactly; text-underline: black;">
+        <![if !supportLists]><span lang="ZH-TW">6.<span>&nbsp;&nbsp;&nbsp; </span>
+        </span><![endif]><span lang="ZH-TW">若一局当中出现两张或以上的明牌则改局游戏作废。<o:p></o:p></span></p>
+    <p class="MsoNormal" 
+        style="mso-list: l2 level1 lfo3; mso-element: frame; mso-element-wrap: auto; mso-height-rule: exactly; text-underline: black;">
+        <![if !supportLists]><span lang="ZH-TW">7.<span>&nbsp;&nbsp;&nbsp; </span>
+        </span><![endif]><span lang="ZH-TW">
+        玩家不得换牌或相互传达自己牌上的信息。若有违规那玩家手中的牌将被视为死牌，并立即输掉底注和积宝赌金。并且</span><span lang="ZH-CN">有可能会</span><span 
+            lang="ZH-TW">被取消继续进行游戏的资格。<o:p></o:p></span></p>
+    <p class="MsoNormal" 
+        style="mso-list: l2 level1 lfo3; mso-element: frame; mso-element-wrap: auto; mso-height-rule: exactly; text-underline: black;">
+        <![if !supportLists]><span lang="ZH-TW">8.<span>&nbsp;&nbsp;&nbsp; </span>
+        </span><![endif]><span lang="ZH-TW">关于累积奖金的赔付事宜，为了确保奖金发放的有效性赔款期限有可能被延长至</span><span 
+            lang="EN-US">72</span><span lang="ZH-TW">小时内。<o:p></o:p></span></p>
+    <p class="MsoNormal" 
+        style="mso-list: l2 level1 lfo3; mso-element: frame; mso-element-wrap: auto; mso-height-rule: exactly; text-underline: black;">
+        <![if !supportLists]><span lang="ZH-TW">9.<span>&nbsp;&nbsp;&nbsp; </span>
+        </span><![endif]><span lang="ZH-TW">
+        如果有任何玩家不经意地拿起属于另一玩家的牌，在经过赌场监控部门确认后，该牌将返回到应有的玩家手中。<o:p></o:p></span></p>
+    <p class="MsoNormal" 
+        style="mso-list: l2 level1 lfo3; mso-element: frame; mso-element-wrap: auto; mso-height-rule: exactly; text-underline: black;">
+        <![if !supportLists]><span lang="ZH-TW">10.<span> </span></span><![endif]>
+        <span lang="ZH-TW">在对玩家的注码进行赔付过程中发现其</span><span lang="EN-US">“</span><span 
+            lang="ZH-TW">加注</span><span lang="EN-US">/Bet”</span><span lang="ZH-TW">小于</span><span 
+            lang="EN-US">“</span><span lang="ZH-TW">底注</span><span lang="EN-US">/Ante”</span><span 
+            lang="ZH-TW">的双倍</span><span lang="EN-US">,</span><span lang="ZH-TW">荷官将会根据实际的注码赔付，并会告知玩家正确的下注程序。<o:p></o:p></span></p>
+    <p class="MsoNormal" 
+        style="mso-list: l2 level1 lfo3; mso-element: frame; mso-element-wrap: auto; mso-height-rule: exactly; text-underline: black;">
+        <![if !supportLists]><span lang="ZH-TW">11.<span> </span></span><![endif]>
+        <span lang="ZH-TW">在对玩家的注码进行赔付过程发现其</span><span lang="EN-US">“</span><span 
+            lang="ZH-TW">加注</span><span lang="EN-US">/Bet”</span><span lang="ZH-TW">超出</span><span 
+            lang="EN-US">“</span><span lang="ZH-TW">底注</span><span lang="EN-US">/Ante”</span><span 
+            lang="ZH-TW">的双倍</span><span lang="EN-US">,</span><span lang="ZH-TW">荷官将会根据</span><span 
+            lang="EN-US">“</span><span lang="ZH-TW">底注</span><span lang="EN-US">/Ante”</span><span 
+            lang="ZH-TW">的双倍注码赔付，并会告知玩家正确的下注程序。<o:p></o:p></span></p>
+    <p class="MsoNormal" 
+        style="mso-list: l2 level1 lfo3; mso-element: frame; mso-element-wrap: auto; mso-height-rule: exactly; text-underline: black;">
+        <![if !supportLists]><span lang="ZH-TW">12.<span> </span></span><![endif]>
+        <span lang="ZH-TW">当游戏进行过程中如果客人没有足够底注双倍的加注</span><span lang="ZH-CN">注码</span><span 
+            lang="ZH-TW">，那么</span><span lang="ZH-CN">将被视为自动弃权并立即输掉底</span><span 
+            lang="ZH-TW">注及积宝赌金。<o:p></o:p></span></p>
+    <p class="MsoNormal" 
+        style="mso-list: l2 level1 lfo3; mso-element: frame; mso-element-wrap: auto; mso-height-rule: exactly; text-underline: black;">
+        <![if !supportLists]><span lang="ZH-TW">13.<span> </span></span><![endif]>
+        <span lang="ZH-TW">游戏中如果发现有牌发到没有下注的玩家盒子里，那么多余的牌将会收起并放置到弃牌盒处，而该游戏将会继续进行。<o:p></o:p></span></p>
+    <p class="MsoNormal" 
+        style="mso-list: l2 level1 lfo3; mso-element: frame; mso-element-wrap: auto; mso-height-rule: exactly; text-underline: black;">
+        <![if !supportLists]><span lang="ZH-TW">14.<span> </span></span><![endif]>
+        <span lang="ZH-TW">本公司领导层将保留以上陈述事宜及任何可能发生的纠纷的解释和最终决定权。<o:p></o:p></span></p>
+&nbsp;
+
+ 
+  
+    
+    </div>
+</div>
+</body>
+</html>

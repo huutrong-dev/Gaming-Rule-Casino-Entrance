@@ -1,0 +1,454 @@
+﻿
+
+    <!DOCTYPE html>
+<html >
+
+<head>
+
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <!-- <meta name="viewport" content="width=device-width, initial-scale=1"> -->
+	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+    <meta name="description" content="">
+    <meta name="author" content="">
+
+    <title>Gaming Rule</title>
+
+    <!-- Bootstrap Core CSS -->
+    <link href="bootstrap/css/bootstrap.min.css" rel="stylesheet">
+
+   
+
+  
+
+    <!-- Custom Fonts -->
+    <link href="bootstrap/font-awesome/css/font-awesome.min.css" rel="stylesheet" type="text/css">
+
+  <!-- <script src="Scripts/jquery-1.4.1.min.js" type="text/javascript"></script> -->
+  <script>
+      document.onselectstart = function () {
+          window.getSelection().removeAllRanges();
+      };
+</script>
+
+   <script>
+
+       var idleTime = 30000;
+	var idleTimer;
+
+	function startIdleTimer() {
+		idleTimer = setTimeout(goHome, idleTime);
+	}
+
+	function resetIdleTimer() {
+		clearTimeout(idleTimer);
+		startIdleTimer();
+	}
+
+	function goHome() {
+		window.location.href = "home.htm";
+	}
+
+	["touchstart","touchmove","click","scroll"].forEach(function(evt){
+		document.addEventListener(evt, resetIdleTimer, true);
+	});
+
+	startIdleTimer();
+            
+      
+    </script>
+<script>
+	document.addEventListener('gesturestart', function (e) {
+		e.preventDefault();
+	});
+
+	document.addEventListener('touchmove', function (e) {
+    if (e.scale && e.scale !== 1) {
+        e.preventDefault();
+    }
+	}, { passive: false });
+
+	document.addEventListener('dblclick', function(e){
+		e.preventDefault();
+	}, { passive: false });
+</script>
+</head>
+
+<body style="overflow: -moz-scrollbars-vertical;overflow-x: hidden;">
+<div class=row>
+        <div class="col-sm-12" style="background-color:white">
+              <div class=row"> 
+                  <div class="col-sm-1" style="vertical-align:middle;text-align:left;padding-left:10px">
+                   <a href="Home_vn.htm">  <h1><img src="assets/images/btn_back.png" height=80 /></h1></a>
+                </div>
+                  <div class="col-sm-10" id="parent-element" style="height:120px;text-align:center">
+                   <h1 style="color:#6c000a;font-size:85px;font-weight:bold">LUẬT TRÒ CHƠI</h1>
+                </div>
+                  <div class=col-sm-1 style="text-align:right;vertical-align:middle">
+                 
+                </div>
+            </div>
+           
+
+        </div>
+    </div>
+    <link href="assets/main.css" rel="stylesheet" type="text/css" />
+ <style>
+	html, body{
+			overflow-y: auto;   
+			overflow-x: hidden; 
+			touch-action: pan-y;
+		}
+	table.MsoTableGrid{
+		margin-left:auto;
+		margin-right:auto;
+		border-collapse:collapse;
+	}
+
+	table.MsoTableGrid td,
+	table.MsoTableGrid th{
+		text-align:center !important;
+		vertical-align:middle !important;
+	}
+	table.MsoTableGrid p{
+		margin:0;
+	}
+
+	p.MsoNormal
+		{margin-top:0in;
+		margin-right:0in;
+		margin-bottom:10.0pt;
+		margin-left:0in;
+		line-height:115%;
+		font-size: 15.0pt;
+	}
+	
+.bg-header{
+	background-color: #d1cccc
+}
+
+        p.MsoListParagraphCxSpFirst
+	{margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.5in;
+	margin-bottom:.0001pt;
+	line-height:115%;
+	font-size:20px;
+	font-family:"Calibri","sans-serif";
+	}
+p.MsoListParagraphCxSpMiddle
+	{margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.5in;
+	margin-bottom:.0001pt;
+	line-height:115%;
+	font-size:20px;
+	font-family:"Calibri","sans-serif";
+	}
+p.MsoListParagraphCxSpLast
+	{margin-top:0in;
+	margin-right:0in;
+	margin-bottom:10.0pt;
+	margin-left:.5in;
+	line-height:115%;
+	font-size:20px;
+	font-family:"Calibri","sans-serif";
+	}
+
+    </style>
+<div style="padding:10px">
+
+<div class="game_title">SICBO</div>
+<div class="game_rule">
+	<span lang="EN-US" class="headline2">GIỚI THIỆU</span>
+	</br></br>
+    <p class="MsoNormal">
+        <span lang="EN-US">Sic Bo, cũng thường được gọi là “Tai Sai &quot; hoặc &quot;Tài Sỉu&quot; là 
+        một trò chơi rất phổ biến ở hầu hết các casino Châu Á. <o:p></o:p></span>
+    </p>
+    <p class="MsoNormal">
+        <span lang="EN-US">Trò chơi chỉ đơn giản là dự đoán kết quả sau 
+        khi lắc 3 viên xí ngầu. Nhìn có vẻ tương tự như trò chơi Craps, nhưng Sic Bo dễ 
+        hiểu và dễ chơi hơn.<o:p></o:p></span></p>
+		
+	<span lang="EN-US" class="headline2">MÔ TẢ, GIẢI THÍCH TỪ NGỮ, HÌNH ẢNH, CHỈ DẪN CÁCH SỬ DỤNG, CÁCH CHƠI </span>
+	</br>
+	<p class="MsoNormal">
+		<img 
+			src="assets/images/sicbo.png"
+			width="661"
+			height="280"
+			style="display:block; margin:auto;" />
+	</p>
+
+    <table border="1" cellpadding="0" cellspacing="0" class="MsoTableGrid">
+        <tr>
+            <td valign="top" width="250" class="bg-header">
+                <p align="center" class="MsoNormal">
+                    <b><span lang="EN-US" >CƯỢC <span><o:p></o:p></span></span></b>
+                </p>
+            </td>
+            <td valign="top" width="600" class="bg-header">
+                <p align="center" class="MsoNormal">
+                    <b><span lang="EN-US">MIÊU TẢ<span><o:p></o:p></span></span></b></p>
+            </td>
+            <td valign="top" width="150" class="bg-header">
+                <p align="center" class="MsoNormal">
+                    <b><span lang="EN-US">TRẢ THƯỞNG<span><o:p></o:p></span></span></b></p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top" width="151">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US"><o:p>&nbsp;</o:p></span></p>
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">Specific Triple<o:p></o:p></span></p>
+            </td>
+            <td valign="top" width="416">
+                <span>Mua chính xác điểm của </span><span lang="EN-US">3 viên xí ngầu hoàn toàn giống nhau. Ví dụ: ba viên đều điểm 5<o:p></o:p></span>
+            </td>
+            <td valign="top" width="123">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US"><o:p>&nbsp;</o:p></span></p>
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">1 chung 150<span><o:p></o:p></span></span></p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top" width="151">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US"><o:p>&nbsp;</o:p></span></p>
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">Any Triple<o:p></o:p></span></p>
+            </td>
+            <td valign="top" width="416">
+                <span lang="EN-US"><o:p>&nbsp;</o:p></span>
+                <span lang="EN-US">Ba viên xí ngầu giống nhau, bất kì điểm nào<o:p></o:p></span>
+            </td>
+            <td valign="top" width="123">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US"><o:p>&nbsp;</o:p></span></p>
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">1 chung 24<span><o:p></o:p></span></span></p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top" width="151">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US"><o:p>&nbsp;</o:p></span></p>
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">Specific Double<o:p></o:p></span></p>
+            </td>
+            <td valign="top" width="416">
+                <span>Mua chính xác điểm của </span><span lang="EN-US">2 viên xí ngầu hoàn toàn giống nhau. Ví dụ: ba viên đều điểm 5<o:p></o:p></span>
+            </td>
+            <td valign="top" width="123">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US"><o:p>&nbsp;</o:p></span></p>
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">1 chung 8<span><o:p></o:p></span></span></p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top" width="151">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">Two-Dice Combination<o:p></o:p></span></p>
+            </td>
+            <td valign="top" width="416">
+                <p class="MsoNormal">
+                    <span lang="EN-US">Hai viên bất kì. Ví dụ 5 và 6<o:p></o:p></span></p>
+            </td>
+            <td valign="top" width="123">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">1 chung 5<span><o:p></o:p></span></span></p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top" width="151" class="bg-header">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">Specific Number<o:p></o:p></span></p>
+            </td>
+            <td colspan="2" valign="top" width="539" class="bg-header">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">Mua chính xác điểm của 1 viên xí ngầu nào đó<o:p></o:p></span></p>
+            </td>
+        </tr>
+        <tr>
+            <td rowspan="3" valign="top" width="151">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US"><o:p>&nbsp;</o:p></span></p>
+            </td>
+            <td valign="top" width="416">
+                <p class="MsoNormal">
+                    <span lang="EN-US">Một số xuất hiện trên 1 viên xí ngầu<span><o:p></o:p></span></span></p>
+            </td>
+            <td valign="top" width="123">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">1 chung 1<span><o:p></o:p></span></span></p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top" width="416">
+                <span lang="EN-US">Một số xuất hiện trên 2 viên</span><span> xí ngầu</span><span 
+                    lang="EN-US"><o:p></o:p></span>
+            </td>
+            <td valign="top" width="123">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">1 chung 2<span><o:p></o:p></span></span></p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top" width="416">
+                <p class="MsoNormal">
+                    <span lang="EN-US">Một số xuất hiện trên 3 viên xí ngầu<span><o:p></o:p></span></span></p>
+            </td>
+            <td valign="top" width="123">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">1 chung 3<span><o:p></o:p></span></span></p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top" width="151" class="bg-header">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">Three Dice Total<o:p></o:p></span></p>
+            </td>
+            <td colspan="2" valign="top" width="539" class="bg-header">
+                <p class="MsoNormal">
+                    <span lang="EN-US">Tổng điểm của cả ba viên xí ngầu<span><o:p></o:p></span></span></p>
+            </td>
+        </tr>
+        <tr>
+            <td rowspan="6" valign="top" width="151">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US"><o:p>&nbsp;</o:p></span></p>
+            </td>
+            <td valign="top" width="416">
+                <span>Tổng số </span><span lang="EN-US">là </span><span>4 hoặc 17<o:p></o:p></span>
+            </td>
+            <td valign="top" width="123">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">1 chung 50<span><o:p></o:p></span></span></p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top" width="416">
+                <p class="MsoNormal">
+                    <span lang="EN-US">Tổng số là 5 hoặc 16</span><span><o:p></o:p></span></p>
+            </td>
+            <td valign="top" width="123">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">1 chung 18<span><o:p></o:p></span></span></p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top" width="416">
+                <p class="MsoNormal">
+                    <span lang="EN-US">Tổng số là 6 hoặc 15<o:p></o:p></span></p>
+            </td>
+            <td valign="top" width="123">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">1 chung 14<span><o:p></o:p></span></span></p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top" width="416">
+                <span>Tổng số </span><span lang="EN-US">là</span><span> 7 hoặc 14<o:p></o:p></span>
+            </td>
+            <td valign="top" width="123">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">1 chung 12<span><o:p></o:p></span></span></p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top" width="416">
+                <span>Tổng số </span><span lang="EN-US">là</span><span> 8 hoặc 13<o:p></o:p></span>
+            </td>
+            <td valign="top" width="123">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">1 chung 8<span><o:p></o:p></span></span></p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top" width="416">
+                <span>Tổng số </span><span lang="EN-US">là</span><span> 9, 10 , 11 hoặc 12<o:p></o:p></span>
+            </td>
+            <td valign="top" width="123">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">1 chung 6<span><o:p></o:p></span></span></p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top" width="151">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US"><o:p>&nbsp;</o:p></span></p>
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">Small<o:p></o:p></span></p>
+            </td>
+            <td valign="top" width="416">
+                <span>Tổng của ba </span><span lang="EN-US">viên </span><span>xí ngầu <span 
+                    lang="EN-US">là </span>&nbsp;4 </span><span lang="EN-US">đến</span><span> 10. Cược này thua nếu 3 viên xí ngầu giống nhau xuất hiện<o:p></o:p></span>
+            </td>
+            <td valign="top" width="123">
+                <p align="center" class="MsoNormal">
+                    <span><o:p>&nbsp;</o:p></span></p>
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">1 chung 1<span><o:p></o:p></span></span></p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top" width="151">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US"><o:p>&nbsp;</o:p></span></p>
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">Big<o:p></o:p></span></p>
+            </td>
+            <td valign="top" width="416">
+                <p class="MsoNormal">
+                    <span lang="EN-US">Tổng của ba viên xí ngầu<span> là 11 đến 17. &nbsp;</span>Cược này 
+                    thua nếu 3 viên xí ngầu giống nhau xuất hiện<span><o:p></o:p></span></span></p>
+            </td>
+            <td valign="top" width="123">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US"><o:p>&nbsp;</o:p></span></p>
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">1 chung 1<span><o:p></o:p></span></span></p>
+            </td>
+        </tr>
+    </table>
+    <p class="MsoNormal">
+        <b><span lang="EN-US"><o:p>&nbsp;</o:p></span></b></p>
+	<span lang="EN-US" class="headline2">PHƯƠNG THỨC TRẢ THƯỞNG</span>
+	<br><br>
+	 <p class="MsoNormal"> <span lang="EN-US">Tất cả các trò chơi trên bàn sẽ được trả thưởng trực tiếp bằng phỉnh. </span></p>
+	<br>
+    <p class="MsoNormal headline2">
+        <b><span>XỬ LÝ CÁC VẤN ĐỀ BẤT THƯỜNG XẢY RA TRONG QUÁ TRÌNH CHƠI<o:p></o:p>
+        </span></b>
+    </p>
+    <p class="MsoNormal"> <span lang="EN-US">1.	Nếu viên xí ngầu bị nghiêng hay nằm chồng lên nhau, ván cược đó sẽ bị hủy.</span></p>
+	<p class="MsoNormal"> <span lang="EN-US">2.	Nếu viên xí ngầu bị bể, vỡ trong bình lắc, ván cược đó sẽ bị hủy.</span></p>
+	<p class="MsoNormal"> <span lang="EN-US">3.	Nếu bình che xí ngầu không được đậy trong quá trình lắc, ván cược đó sẽ bị hủy.</span></p>
+	<p class="MsoNormal"> <span lang="EN-US">4.	Nếu bình lắc bị hư, ván cược đó sẽ bị hủy.</span></p>
+	<p class="MsoNormal"> <span lang="EN-US">5.	Nếu đèn hiển thị kết quả trò chơi bị hư, kết quả vẫn có hiệu lực, tât cả cược sẽ được thu hoặc trả tương ứng với kết quả thực tế của ván cược.</span></p>
+	<p class="MsoNormal"> <span lang="EN-US">6.	Ban Quản Lý có quyền đưa ra quyết định cuối cùng nếu có bất kỳ tranh chấp liên quan đến các quy tắc nêu trên.</span></p>
+	
+	</br>
+	<span lang="EN-US" class="headline2">CƠ CHẾ XỬ LÝ TRANH CHẤP KHI CÓ SỰ KHÔNG THỐNG NHẤT GIỮA DOANH NGHIỆP VÀ NGƯỜI CHƠI</span>
+	</br></br>
+	<span>1.	Khi có tranh chấp phát sinh, một Giám Sát Viên hoặc cấp trên của bộ phận điều hành đánh bạc liên quan của Casino phải được thông báo ngay lập tức để tiến hành điều tra tranh chấp và đưa ra cách giải quyết tranh chấp.  </span>
+	</br></br><span>2.	Casino sẽ, thông qua việc điều tra dựa trên các thông tin đã có, thực hiện các công việc như ghi chép hệ thống, dữ liệu máy, phỏng vấn các bên có liên quan, xem lại ghi hình giám sát… để giải quyết tranh chấp của khách hàng theo các quy tắc đánh bạc và các quy định của luật và quy chế về đánh bạc. </span>
+	</br></br><span>3.	Tất cả các tranh chấp sẽ được xử lý dựa trên quy định cụ thể của từng trò chơi.</span>
+	</br></br><span>4.	Nếu tranh chấp được xác định do nguyên nhân từ một sự cố thiết bị đánh bạc hoặc lỗi quy trình không do khách hàng, ban điều hành Casino sẽ thực hiện những hành động như sau để giải quyết tranh chấp:</span>
+	</br></br><span>&nbsp;&nbsp;a.	Casino có thể giữ lại toàn bộ khoản tín dụng đặt cược và/hoặc khoản tín dụng thắng có liên quan và gắn liền với tranh chấp hoặc sự cố thiết bị một cách không hạn định và cho đến khi cuộc điều tra hoàn tất và tính hợp pháp của lần thắng được xác minh một cách hợp lý;</span>
+	</br></br><span>&nbsp;&nbsp;b.	Thiết bị đánh bạc liên quan được tắt trong khi điều tra; hoặc </span>
+	</br></br><span>&nbsp;&nbsp;c.	Nhân viên liên quan đến lỗi quy trình sẽ được hướng dẫn theo các quy trình và chính sách do Phòng Nhân Sự của Casino quy định.</span>
+	</br></br><span>5.	Ban quản lý có quyền đưa ra quyết định cuối cùng nếu có bất kỳ tranh chấp nào. </span>
+	</br></br><span>6.	Trường hợp người chơi không hài lòng với quyết định của Ban Điều Hành casino và toàn bộ quy trình nội bộ để giải quyết tranh chấp đều không đưa đến kết quả như mong muốn, người chơi luôn có thể đưa tranh chấp ra giải quyết bởi một cơ quan có thẩm quyền giải quyết tranh chấp có, nếu có, hoặc, đưa ra giải quyết chung cuộc bởi các tòa án hoặc trọng tài có thẩm quyền tại Việt Nam.</span>
+
+
+</div>
+</div>
+</body>
+</html>

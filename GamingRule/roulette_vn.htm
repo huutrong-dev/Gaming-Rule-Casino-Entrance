@@ -1,0 +1,558 @@
+﻿
+
+
+    <!DOCTYPE html>
+<html >
+
+<head>
+
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <!-- <meta name="viewport" content="width=device-width, initial-scale=1"> -->
+	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+    <meta name="description" content="">
+    <meta name="author" content="">
+
+    <title>Gaming Rule</title>
+
+    <!-- Bootstrap Core CSS -->
+    <link href="bootstrap/css/bootstrap.min.css" rel="stylesheet">
+
+   
+
+  
+
+    <!-- Custom Fonts -->
+    <link href="bootstrap/font-awesome/css/font-awesome.min.css" rel="stylesheet" type="text/css">
+<!-- <script src="Scripts/jquery-1.4.1.min.js" type="text/javascript"></script> -->
+  <script>
+      document.onselectstart = function () {
+          window.getSelection().removeAllRanges();
+      };
+</script>
+
+    <script>
+
+       var idleTime = 30000;
+	var idleTimer;
+
+	function startIdleTimer() {
+		idleTimer = setTimeout(goHome, idleTime);
+	}
+
+	function resetIdleTimer() {
+		clearTimeout(idleTimer);
+		startIdleTimer();
+	}
+
+	function goHome() {
+		window.location.href = "home.htm";
+	}
+
+	["touchstart","touchmove","click","scroll"].forEach(function(evt){
+		document.addEventListener(evt, resetIdleTimer, true);
+	});
+
+	startIdleTimer();
+            
+      
+    </script>
+ <script>
+	document.addEventListener('gesturestart', function (e) {
+		e.preventDefault();
+	});
+
+	document.addEventListener('touchmove', function (e) {
+    if (e.scale && e.scale !== 1) {
+        e.preventDefault();
+    }
+	}, { passive: false });
+
+	document.addEventListener('dblclick', function(e){
+		e.preventDefault();
+	}, { passive: false });
+</script>
+</head>
+
+<body style="overflow: -moz-scrollbars-vertical;overflow-x: hidden;">
+<div class=row>
+        <div class="col-sm-12" style="background-color:white">
+              <div class=row"> 
+                  <div class="col-sm-1" style="vertical-align:middle;text-align:left;padding-left:10px">
+                   <a href="Home_vn.htm">  <h1><img src="assets/images/btn_back.png" height=80 /></h1></a>
+                </div>
+                  <div class="col-sm-10" id="parent-element" style="height:120px;text-align:center">
+                    <h1 style="color:#6c000a;font-size:85px;font-weight:bold">LUẬT TRÒ CHƠI</h1>
+                </div>
+                  <div class=col-sm-1 style="text-align:right;vertical-align:middle">
+                 
+                </div>
+            </div>
+           
+
+        </div>
+    </div>
+    <link href="assets/main.css" rel="stylesheet" type="text/css" />
+    <style>
+html, body{
+			overflow-y: auto;   
+			overflow-x: hidden; 
+			touch-action: pan-y;
+		}
+table.MsoTableGrid{
+    margin-left:auto;
+    margin-right:auto;
+    border-collapse:collapse;
+}
+
+/* căn giữa toàn bộ nội dung trong ô */
+table.MsoTableGrid td,
+table.MsoTableGrid th{
+    text-align:center !important;
+    vertical-align:middle !important;
+}
+
+/* ép các thẻ bên trong td cũng căn giữa */
+table.MsoTableGrid td *{
+    text-align:center !important;
+}
+
+/* bỏ margin của p để không lệch */
+table.MsoTableGrid p{
+    margin:0;
+}
+ p.MsoNormal
+	{margin-top:0in;
+	margin-right:0in;
+	margin-bottom:10.0pt;
+	margin-left:0in;
+	line-height:115%;
+	font-size: 15.0pt;
+	
+	}
+	
+  
+        p.MsoListParagraphCxSpFirst
+	{margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.5in;
+	margin-bottom:.0001pt;
+	line-height:115%;
+	font-size: 15.0pt;
+	font-family:"Calibri","sans-serif";
+	}
+p.MsoListParagraphCxSpMiddle
+	{margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.5in;
+	margin-bottom:.0001pt;
+	line-height:115%;
+	font-size: 15.0pt;
+	font-family:"Calibri","sans-serif";
+	}
+p.MsoListParagraphCxSpLast
+	{margin-top:0in;
+	margin-right:0in;
+	margin-bottom:10.0pt;
+	margin-left:.5in;
+	line-height:115%;
+	font-size: 15.0pt;
+	font-family:"Calibri","sans-serif";
+	}
+
+      
+        .style1
+        {
+            width: 368px;
+        }
+
+      
+        .style3
+        {
+            width: 451px;
+        }
+
+      
+        .style4
+        {
+            width: 32px
+        }
+        .style5
+        {
+            width: 1371px
+        }
+        .style6
+        {
+            width: 655px;
+        }
+
+      
+        .style7
+        {
+            width: 108px;
+        }
+
+      
+    </style>
+<div style="padding:10px">
+
+<div class="game_title">ROULETTE</div>
+<div class="game_rule">
+	<span lang="EN-US" class="headline2">GIỚI THIỆU</span>
+	</br></br>
+    <p class="MsoNormal">
+        <span>Xuất hiện từ thế kỷ 17, Roulette luôn có một sự quyến rũ, bí ẩn, và gây 
+        phấn khích đối với người chơi. Trò chơi này rất phổ biến ở các casino trên toàn 
+        thế giới, một phần vì quy tắc của nó là tương đối đơn giản và dễ hiểu.<o:p></o:p></span></p>
+		
+	<span lang="EN-US" class="headline2">MÔ TẢ, GIẢI THÍCH TỪ NGỮ, HÌNH ẢNH, CHỈ DẪN CÁCH SỬ DỤNG, CÁCH CHƠI </span>
+	</br></br>
+	<p class="MsoNormal">
+		<img 
+			src="assets/images/content_roulette.png"
+			width="524"
+			height="280"
+			style="display:block; margin:auto;" />
+	</p>
+    <p class="MsoNormal">
+        <span lang="EN"><o:p>&nbsp;</o:p></span></p>
+
+    <span lang="EN-US">Có hai loại cược chính, là</span><span> &quot;</span><span 
+        lang="EN-US">cược </span><span>bên trong&quot; và &quot;</span><span lang="EN-US">cược </span><span>bên ngoài &quot;, </span><span 
+        lang="EN-US">được</span><span> thể hiện </span><span lang="EN-US">như</span><span> hình ảnh bên </span><span 
+        lang="EN-US">dưới</span><span>. Có những tỷ lệ đặt và thắng cược khác nhau cho từng loại. Nói chung, “cược bên ngoài &quot; cho phép người chơi đặt lớn hơn. Một trong số các lý do là tỷ lệ chung tiền thắng “cược bên trong&quot; sẽ cao hơn.<o:p></o:p></span>
+    </br></br>
+	
+	<p class="MsoNormal"><span lang="EN-US" class="headline2">TỶ LỆ TRẢ THƯỞNG</span></p>
+	<table border="1" cellpadding="0" cellspacing="0" class="MsoTableGrid" 
+        width="900">
+        <tr>
+            <td rowspan="6" valign="top" class="style6">
+                <p class="MsoNormal">
+                    
+                    <span>
+                    <img height="203" 
+                        src="assets/images/content_roulette_pic1.png"" 
+                        v:shapes="Picture_x0020_6" width="312" /></span><span lang="EN-US"><o:p></o:p></span></p>
+            </td>
+            <td valign="top" class="style3">
+                <p class="MsoNormal">
+                    <b><span lang="EN-US"></span></b></p>
+                <p class="MsoNormal">
+                    <b><span lang="EN-US">CƯỢC</span></b>
+                </p>
+            </td>
+            <td valign="top" class="style5">
+                <p class="MsoNormal">
+                    <b><span lang="EN-US"></span></b></p>
+                <p class="MsoNormal">
+                    <b><span lang="EN-US">MIÊU TẢ</span></b></p>
+            </td>
+            <td valign="top" class="style1">
+                <p class="MsoNormal">
+                    <b><span lang="EN-US"></span></b></p>
+                <p class="MsoNormal">
+                    <b><span lang="EN-US">TRẢ THƯỞNG</span></b></p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top" class="style3">
+                <p class="MsoNormal">
+                    <strong><span lang="EN-US">1 số</span></strong><span lang="EN-US"><o:p></o:p></span></p>
+            </td>
+            <td valign="top" class="style5">
+                <span lang="EN-US">M</span><span>ột số duy nhất: </span><span lang="EN-US">đ</span><span>ặt trực tiếp chip của bạn vào </span><span 
+                    lang="EN-US">ô của 1</span><span> số</span><span lang="EN-US"> muốn mua<o:p></o:p></span>
+            </td>
+            <td valign="top" class="style1">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">1 chung 35<o:p></o:p></span></p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top" class="style3">
+                <p class="MsoNormal">
+                    <strong><span lang="EN-US">2 số</span></strong><span lang="EN-US"><o:p></o:p></span></p>
+            </td>
+            <td valign="top" class="style5">
+                <p class="MsoNormal">
+                    <span lang="EN-US">Hai số: đặt chip của bạn trên vạch kẻ giữa hai số liền kề<o:p></o:p></span></p>
+            </td>
+            <td valign="top" class="style1">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">1 chung 17<o:p></o:p></span></p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top" class="style3">
+                <p class="MsoNormal">
+                    <strong><span lang="EN-US">3 số</span></strong><span lang="EN-US"><o:p></o:p></span></p>
+            </td>
+            <td valign="top" class="style5">
+                <p class="MsoNormal">
+                    <span lang="EN-US">Ba số : 3 con số:đặt chip của bạn vào vạch bên ngoài của hàng 
+                    nào có 3 con số<o:p></o:p></span></p>
+            </td>
+            <td valign="top" class="style1">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">1 chung 11<o:p></o:p></span></p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top" class="style3">
+                <p class="MsoNormal">
+                    <strong><span lang="EN-US">4 số</span></strong><b><span lang="EN-US"><o:p></o:p></span></b></p>
+            </td>
+            <td valign="top" class="style5">
+                <p class="MsoNormal">
+                    <span lang="EN-US">Bốn số: đặt chip của bạn trên mặt cắt bất kỳ của bốn số. Các 
+                    ngoại lệ này là 0 , 1, 2 , 3 con số đó là vị trí trên dòng của 0 và 1, 2 và 3<o:p></o:p></span></p>
+            </td>
+            <td valign="top" class="style1">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">1 chung 8<o:p></o:p></span></p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top" class="style3">
+                <p class="MsoNormal">
+                    <strong><span lang="EN-US">6 số</span></strong><span lang="EN-US"><o:p></o:p></span></p>
+            </td>
+            <td valign="top" class="style5">
+                <span>Sáu số : đặt chip của bạn trên </span><span lang="EN-US">vạch</span><span> bên ngoài của bất kỳ hai hàng<o:p></o:p></span>
+            </td>
+            <td valign="top" class="style1">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">1 chung 5<o:p></o:p></span></p>
+            </td>
+        </tr>
+    </table>
+    <p class="MsoNormal">
+        &nbsp;</p>
+    <table border="1" cellpadding="0" cellspacing="0" class="MsoTableGrid" 
+        width="900">
+        <tr>
+            <td rowspan="10" valign="top" class="style4">
+                <p class="MsoNormal">
+                  
+                    <span>
+                    <img height="271" 
+                        src="assets/images/content_roulette_pic2.png" 
+                        v:shapes="Picture_x0020_8" width="307" /></span><span lang="EN-US"><o:p></o:p></span></p>
+            </td>
+            <td valign="top" class="style7">
+                <p class="MsoNormal">
+                    <b><span lang="EN-US">CƯỢC </span></b>
+                </p>
+            </td>
+            <td valign="top" width="300">
+                <p class="MsoNormal">
+                    <b><span lang="EN-US">MIÊU TẢ</span></b></p>
+            </td>
+            <td valign="top" width="108">
+                <p class="MsoNormal">
+                    <b><span lang="EN-US">TRẢ THƯỞNG</span></b></p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top" class="style7">
+                <p class="MsoNormal">
+                    <span lang="EN-US">Cột <o:p></o:p></span>
+                </p>
+                <p class="MsoNormal">
+                    <span lang="EN-US">12 Số dọc<o:p></o:p></span></p>
+            </td>
+            <td valign="top" width="228">
+                <span>Mười hai số: </span><span lang="EN-US">đ</span><span>ặt chi</span><span 
+                    lang="EN-US">p của bạn vào các cột dọc bất kì,</span><span> tiếp giáp với các số 34 , 35 hoặc 36<o:p></o:p></span>
+            </td>
+            <td valign="top" width="108">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US"><o:p>&nbsp;</o:p></span></p>
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">1 chung 2<o:p></o:p></span></p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top" class="style7">
+                <p class="MsoNormal">
+                    <span lang="EN-US">Nhóm <o:p></o:p></span>
+                </p>
+                <p class="MsoNormal">
+                    <span lang="EN-US">12 Số<o:p></o:p></span></p>
+                <p class="MsoNormal">
+                    <span lang="EN-US">ngang<o:p></o:p></span></p>
+            </td>
+            <td valign="top" width="228">
+                <span>Mười hai số: </span><span lang="EN-US">đ</span><span>ặt chip của bạn</span><span 
+                    lang="EN-US"> vào các ô</span><span> đánh dấu <b>1<sup>st</sup> 12</b>, <b>2<sup>nd</sup> 12</b> or <b>3<sup>rd</sup> 12</b><o:p></o:p></span>
+            </td>
+            <td valign="top" width="108">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US"><o:p>&nbsp;</o:p></span></p>
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">1 chung 2<o:p></o:p></span></p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top" class="style7">
+                <p class="MsoNormal">
+                    <span lang="EN-US"><o:p>&nbsp;</o:p></span></p>
+                <p class="MsoNormal">
+                    <span lang="EN-US">1-18<o:p></o:p></span></p>
+            </td>
+            <td valign="top" width="228">
+                <span>Mười tám số</span><span lang="EN-US"> nhỏ</span><span>: </span><span 
+                    lang="EN-US">đ</span><span>ặt các chip của bạn vào hộp đánh dấu 1-18<o:p></o:p></span>
+            </td>
+            <td valign="top" width="108">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US"><o:p>&nbsp;</o:p></span></p>
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">1 chung 1<o:p></o:p></span></p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top" class="style7">
+                <p class="MsoNormal">
+                    <span lang="EN-US"><o:p>&nbsp;</o:p></span></p>
+                <p class="MsoNormal">
+                    <span lang="EN-US">19-36<o:p></o:p></span></p>
+            </td>
+            <td valign="top" width="228">
+                <span>Mười tám số</span><span lang="EN-US"> lớn</span><span>: </span><span 
+                    lang="EN-US">đ</span><span>ặt các chip của bạn vào </span><span 
+                    lang="EN-US">ô</span><span> đánh dấu 19-3</span><span lang="EN-US"><o:p></o:p></span>
+            </td>
+            <td valign="top" width="108">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US"><o:p>&nbsp;</o:p></span></p>
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">1 chung 1<o:p></o:p></span></p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top" class="style7">
+                <p class="MsoNormal">
+                    <span lang="EN-US"><o:p>&nbsp;</o:p></span></p>
+                <p class="MsoNormal">
+                    <span lang="EN-US">Số Lẻ<o:p></o:p></span></p>
+            </td>
+            <td valign="top" width="228">
+                <span lang="EN-US">S</span><span>ố lẻ: đặt chip của bạn vào </span><span 
+                    lang="EN-US">ô</span><span> đánh dấu &nbsp;<b>Odd</b><o:p></o:p></span>
+            </td>
+            <td valign="top" width="108">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US"><o:p>&nbsp;</o:p></span></p>
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">1 chung 1<o:p></o:p></span></p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top" class="style7">
+                <p class="MsoNormal">
+                    <span lang="EN-US"><o:p>&nbsp;</o:p></span></p>
+                <p class="MsoNormal">
+                    <span lang="EN-US">Số Chẵn<o:p></o:p></span></p>
+            </td>
+            <td valign="top" width="228">
+                <span lang="EN-US">Số chẵn</span><span>: đặt chip của bạn vào </span><span 
+                    lang="EN-US">ô</span><span> đánh dấu <b><span lang="EN-US">Even</span></b><span 
+                    lang="EN-US"><o:p></o:p></span></span>
+            </td>
+            <td valign="top" width="108">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US"><o:p>&nbsp;</o:p></span></p>
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">1 chung 1<o:p></o:p></span></p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top" class="style7">
+                <p class="MsoNormal">
+                    <span lang="EN-US">Số <o:p></o:p></span>
+                </p>
+                <p class="MsoNormal">
+                    <span lang="EN-US">Màu Đỏ<o:p></o:p></span></p>
+            </td>
+            <td valign="top" width="228">
+                <p class="MsoNormal">
+                    <span lang="EN-US">S<span>ố màu đỏ: đặt chip của bạn vào ô đánh dấu <b class="headline2">Red</b></span><o:p></o:p></span></p>
+            </td>
+            <td valign="top" width="108">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US"><o:p>&nbsp;</o:p></span></p>
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">1 chung 1<o:p></o:p></span></p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top" class="style7">
+                <p class="MsoNormal">
+                    <span lang="EN-US">Số <o:p></o:p></span>
+                </p>
+                <p class="MsoNormal">
+                    <span lang="EN-US">Màu Đen<o:p></o:p></span></p>
+            </td>
+            <td valign="top" width="228">
+                <p class="MsoNormal">
+                    <span lang="EN-US">Số màu đen: đặt chip của bạn vào ô đánh dấu <b>Black</b><o:p></o:p></span></p>
+            </td>
+            <td valign="top" width="108">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US"><o:p>&nbsp;</o:p></span></p>
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">1 chung 1<o:p></o:p></span></p>
+            </td>
+        </tr>
+        <tr>
+            <td colspan="3" valign="top" width="405">
+                <p class="MsoNormal">
+                    <span lang="EN-US">Nếu kết quả là số “<b><span style="color:green">0</span></b>” (màu xanh) tất cả 
+                    các cược bên ngoài đều thua<o:p></o:p></span></p>
+            </td>
+        </tr>
+    </table>
+    <p class="MsoNormal">
+        &nbsp;</p>
+    <p class="MsoNormal">
+        <span class="headline2">PHƯƠNG THỨC TRẢ THƯỞNG</span></p>
+	<p class="MsoNormal"><span lang="EN-US">Tất cả các trò chơi trên bàn sẽ được trả thưởng trực tiếp bằng phỉnh. </span></p>
+	
+	</br>
+	<p class="MsoNormal">
+        <span class="headline2">XỬ LÝ CÁC VẤN ĐỀ BẤT THƯỜNG XẢY RA TRONG QUÁ TRÌNH CHƠI</span></p>
+
+    <p class="MsoNormal"><span>Nhân viên sẽ thông báo trò chơi vô hiệu khi:<o:p></o:p></span></p>
+    <p class="MsoNormal"><span>&nbsp;1.	Vòng số đứng yên khi banh đang chạy, hoặc<o:p></o:p></span></p>
+	<p class="MsoNormal"><span>&nbsp;2.	Banh quay cùng chiều với vòng số, hoặc<o:p></o:p></span></p>
+	<p class="MsoNormal"><span>&nbsp;3.	Nhân viên ước lượng banh sẽ không chạy đủ 4 vòng của vòng số trước khi rơi xuống, hoặc<o:p></o:p></span></p>
+	<p class="MsoNormal"><span>&nbsp;4.	Vật thể lạ rơi vào vòng số trước khi banh dừng lại, hoặc<o:p></o:p></span></p>
+	<p class="MsoNormal"><span>&nbsp;5.	Banh bị văng ra ngoài khu vực vòng số, hoặc<o:p></o:p></span></p>
+	<p class="MsoNormal"><span>&nbsp;6.	Banh rơi trước khi người chơi két thúc đặt cược, hoặc<o:p></o:p></span></p>
+	<p class="MsoNormal"><span>&nbsp;7.	Có người chạm vào banh hay xoay vòng số, hoặc<o:p></o:p></span></p>
+	<p class="MsoNormal"><span>&nbsp;8.	Có sự gián đoạn hoặc việc tương tự đã/đang xảy ra, sẽ làm tổn hại đến tính toàn vẹn của trò chơi.<o:p></o:p></span></p>
+	<p class="MsoNormal"><span>&nbsp;9.	Nếu nhân viên thông báo ván cược vô hiệu, banh sẽ được ngăn cho không rơi vào vòng số<o:p></o:p></span></p>
+	<p class="MsoNormal"><span>&nbsp;10.	Khi đã có thông báo ván cược vô hiệu, thì ván đó coi như hủy, ngay cả khi banh sắp rơi vào bất cứ số nào trên vòng số<o:p></o:p></span></p>
+	<p class="MsoNormal"><span>&nbsp;11.	Ban Quản Lý có quyền thông báo ván cược vô hiệu vì bất kì lý do gì. <o:p></o:p></span></p>
+	
+		
+	</br>
+	<span lang="EN-US" class="headline2">CƠ CHẾ XỬ LÝ TRANH CHẤP KHI CÓ SỰ KHÔNG THỐNG NHẤT GIỮA DOANH NGHIỆP VÀ NGƯỜI CHƠI</span>
+	</br></br>
+	<span>1.	Khi có tranh chấp phát sinh, một Giám Sát Viên hoặc cấp trên của bộ phận điều hành đánh bạc liên quan của Casino phải được thông báo ngay lập tức để tiến hành điều tra tranh chấp và đưa ra cách giải quyết tranh chấp.  </span>
+	</br></br><span>2.	Casino sẽ, thông qua việc điều tra dựa trên các thông tin đã có, thực hiện các công việc như ghi chép hệ thống, dữ liệu máy, phỏng vấn các bên có liên quan, xem lại ghi hình giám sát… để giải quyết tranh chấp của khách hàng theo các quy tắc đánh bạc và các quy định của luật và quy chế về đánh bạc. </span>
+	</br></br><span>3.	Tất cả các tranh chấp sẽ được xử lý dựa trên quy định cụ thể của từng trò chơi.</span>
+	</br></br><span>4.	Nếu tranh chấp được xác định do nguyên nhân từ một sự cố thiết bị đánh bạc hoặc lỗi quy trình không do khách hàng, ban điều hành Casino sẽ thực hiện những hành động như sau để giải quyết tranh chấp:</span>
+	</br></br><span>&nbsp;&nbsp;a.	Casino có thể giữ lại toàn bộ khoản tín dụng đặt cược và/hoặc khoản tín dụng thắng có liên quan và gắn liền với tranh chấp hoặc sự cố thiết bị một cách không hạn định và cho đến khi cuộc điều tra hoàn tất và tính hợp pháp của lần thắng được xác minh một cách hợp lý;</span>
+	</br></br><span>&nbsp;&nbsp;b.	Thiết bị đánh bạc liên quan được tắt trong khi điều tra; hoặc </span>
+	</br></br><span>&nbsp;&nbsp;c.	Nhân viên liên quan đến lỗi quy trình sẽ được hướng dẫn theo các quy trình và chính sách do Phòng Nhân Sự của Casino quy định.</span>
+	</br></br><span>5.	Ban quản lý có quyền đưa ra quyết định cuối cùng nếu có bất kỳ tranh chấp nào. </span>
+	</br></br><span>6.	Trường hợp người chơi không hài lòng với quyết định của Ban Điều Hành casino và toàn bộ quy trình nội bộ để giải quyết tranh chấp đều không đưa đến kết quả như mong muốn, người chơi luôn có thể đưa tranh chấp ra giải quyết bởi một cơ quan có thẩm quyền giải quyết tranh chấp có, nếu có, hoặc, đưa ra giải quyết chung cuộc bởi các tòa án hoặc trọng tài có thẩm quyền tại Việt Nam.</span>
+
+</div>
+</body>
+</html>

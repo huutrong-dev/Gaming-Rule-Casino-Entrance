@@ -1,0 +1,448 @@
+﻿
+
+    <!DOCTYPE html>
+<html >
+
+<head>
+
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <!-- <meta name="viewport" content="width=device-width, initial-scale=1"> -->
+	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+    <meta name="description" content="">
+    <meta name="author" content="">
+
+    <title>Gaming Rule</title>
+
+    <!-- Bootstrap Core CSS -->
+    <link href="bootstrap/css/bootstrap.min.css" rel="stylesheet">
+
+   
+
+  
+
+    <!-- Custom Fonts -->
+    <link href="bootstrap/font-awesome/css/font-awesome.min.css" rel="stylesheet" type="text/css">
+
+  <!-- <script src="Scripts/jquery-1.4.1.min.js" type="text/javascript"></script> -->
+  <script>
+      document.onselectstart = function () {
+          window.getSelection().removeAllRanges();
+      };
+</script>
+
+   <script>
+
+       var idleTime = 30000;
+	var idleTimer;
+
+	function startIdleTimer() {
+		idleTimer = setTimeout(goHome, idleTime);
+	}
+
+	function resetIdleTimer() {
+		clearTimeout(idleTimer);
+		startIdleTimer();
+	}
+
+	function goHome() {
+		window.location.href = "home.htm";
+	}
+
+	["touchstart","touchmove","click","scroll"].forEach(function(evt){
+		document.addEventListener(evt, resetIdleTimer, true);
+	});
+
+	startIdleTimer();
+            
+      
+    </script>
+<script>
+	document.addEventListener('gesturestart', function (e) {
+		e.preventDefault();
+	});
+
+	document.addEventListener('touchmove', function (e) {
+    if (e.scale && e.scale !== 1) {
+        e.preventDefault();
+    }
+	}, { passive: false });
+
+	document.addEventListener('dblclick', function(e){
+		e.preventDefault();
+	}, { passive: false });
+</script>
+</head>
+
+<body style="overflow: -moz-scrollbars-vertical;overflow-x: hidden;">
+<div class=row>
+        <div class="col-sm-12" style="background-color:white">
+              <div class=row"> 
+                  <div class="col-sm-1" style="vertical-align:middle;text-align:left;padding-left:10px">
+                   <a href="Home.htm">  <h1><img src="assets/images/btn_back.png" height=80 /></h1></a>
+                </div>
+                  <div class="col-sm-10" id="parent-element" style="height:120px;text-align:center">
+                      <h1 style="color:#6c000a;font-size:100px;font-weight:bold">GAME RULES</h1>
+                </div>
+                  <div class=col-sm-1 style="text-align:right;vertical-align:middle">
+                 
+                </div>
+            </div>
+           
+
+        </div>
+    </div>
+ <link href="assets/main.css" rel="stylesheet" type="text/css" />
+	
+<style>
+	html, body{
+			overflow-y: auto;   
+			overflow-x: hidden; 
+			touch-action: pan-y;
+		}
+	<!-- table.MsoTableGrid -->
+		<!-- {border:solid windowtext 1.0pt; -->
+		<!-- } -->
+	table.MsoTableGrid{
+		margin-left:auto;
+		margin-right:auto;
+		border-collapse:collapse;
+	}
+
+	table.MsoTableGrid td,
+	table.MsoTableGrid th{
+		text-align:center !important;
+		vertical-align:middle !important;
+	}
+	table.MsoTableGrid p{
+		margin:0;
+	}
+	
+	 p.MsoNormal
+		{margin-top:0in;
+		margin-right:0in;
+		margin-bottom:10.0pt;
+		margin-left:0in;
+		line-height:115%;
+		font-size:20px;
+		
+		}
+		
+
+
+	p.MsoListParagraphCxSpFirst
+		{margin-top:0in;
+		margin-right:0in;
+		margin-bottom:0in;
+		margin-left:.5in;
+		margin-bottom:.0001pt;
+		line-height:115%;
+		
+		font-family:"Calibri","sans-serif";
+		}
+	p.MsoListParagraphCxSpMiddle
+		{margin-top:0in;
+		margin-right:0in;
+		margin-bottom:0in;
+		margin-left:.5in;
+		margin-bottom:.0001pt;
+		line-height:115%;
+		
+		font-family:"Calibri","sans-serif";
+		}
+	p.MsoListParagraphCxSpLast
+		{margin-top:0in;
+		margin-right:0in;
+		margin-bottom:10.0pt;
+		margin-left:.5in;
+		line-height:115%;
+
+		font-family:"Calibri","sans-serif";
+		}
+
+		.style1
+		{
+			color: #FF0000;
+		}
+		.bg-header{
+			background-color: #d1cccc
+	}
+</style>
+<div style="padding:10px">
+
+<div class="game_title">SICBO</div>
+<div class="game_rule">
+	<p class="MsoNormal"><span lang="EN-US" class="headline2">INTRODUCTION</span></p>
+    <p class="MsoNormal">
+        <b><span lang="EN-US">Sic Bo</span></b><span lang="EN-US">, also often known as 
+        ”Tai Sai” or ”Dai Siu” is a casino table game that is very popular in Asia and 
+        played across the majority of casinos.<span class="apple-converted-space">&nbsp;<o:p></o:p></span></span></p>
+    <p class="MsoNormal">
+        <span lang="EN-US">The whole game is a prediction of the outcome for a roll of 
+        three dice. The game uses a table layout and three dice. While it might seem 
+        similar to casino craps, Sic Bo is way easier to understand and play.<o:p></o:p></span></p>
+		
+	<p class="MsoNormal">
+        <span lang="EN-US" class="headline2">DESCRIPTION, INTERPRETATION OF GAME TERMS, IMAGES, HOW TO PLAY, PAYOUT</span>
+        <span lang="EN"><o:p></o:p></span>
+    </p>
+	
+	<p class="MsoNormal">
+		<img 
+			src="assets/images/sicbo.png"
+			width="661"
+			height="280"
+			style="display:block; margin:auto;" />
+	</p>
+	
+    <table border="1" cellpadding="0" cellspacing="0" class="MsoTableGrid">
+        <tr>
+            <td valign="top" width="250" class="bg-header">
+                <p align="center" class="MsoNormal">
+                    <b><span lang="EN-US">WAGER<o:p></o:p></span></b></p>
+            </td>
+            <td valign="top" width="600" class="bg-header">
+                <p align="center" class="MsoNormal">
+                    <b><span lang="EN-US">DESCRIPTION<o:p></o:p></span></b></p>
+            </td>
+            <td valign="top" width="123" class="bg-header">
+                <p align="right" class="MsoNormal">
+                    <b><span lang="EN-US">ODDS<o:p></o:p></span></b></p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top" width="151">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">Specific Triple<o:p></o:p></span></p>
+            </td>
+            <td valign="top" width="416">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">A specific “three off a kind”. E.g triple 5s.<o:p></o:p></span></p>
+            </td>
+            <td valign="top" width="123">
+                <p align="right" class="MsoNormal">
+                    <span lang="EN-US">150:1<o:p></o:p></span></p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top" width="151">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">Any Triple<o:p></o:p></span></p>
+            </td>
+            <td valign="top" width="416">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">Any “three off a kind”.<o:p></o:p></span></p>
+            </td>
+            <td valign="top" width="123">
+                <p align="right" class="MsoNormal">
+                    <span lang="EN-US">24:1<o:p></o:p></span></p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top" width="151">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">Specific Double<o:p></o:p></span></p>
+            </td>
+            <td valign="top" width="416">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">A specific double. E.g two 5s.<o:p></o:p></span></p>
+            </td>
+            <td valign="top" width="123">
+                <p align="right" class="MsoNormal">
+                    <span lang="EN-US">8:1<o:p></o:p></span></p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top" width="151">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">Two-Dice Combination<o:p></o:p></span></p>
+            </td>
+            <td valign="top" width="416">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">Specific combinations of two unmatched dice. E.g 5 and 6<o:p></o:p></span></p>
+            </td>
+            <td valign="top" width="123">
+                <p align="right" class="MsoNormal">
+                    <span lang="EN-US">5:1<o:p></o:p></span></p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top" width="151" class="bg-header">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">Specific Number<o:p></o:p></span></p>
+            </td>
+            <td colspan="2" valign="top" width="539" class="bg-header">
+                <p class="MsoNormal">
+                    <span lang="EN-US"><span>
+                    </span>One specific number. E.g 5<o:p></o:p></span></p>
+            </td>
+        </tr>
+        <tr>
+            <td rowspan="3" valign="top" width="151">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US"><o:p>&nbsp;</o:p></span></p>
+            </td>
+            <td valign="top" width="416">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">Specific number appears on one dice.<o:p></o:p></span></p>
+            </td>
+            <td valign="top" width="123">
+                <p align="right" class="MsoNormal">
+                    <span lang="EN-US">1:1<o:p></o:p></span></p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top" width="416">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">Specific number appears on two dice.<o:p></o:p></span></p>
+            </td>
+            <td valign="top" width="123">
+                <p align="right" class="MsoNormal">
+                    <span lang="EN-US">2:1<o:p></o:p></span></p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top" width="416">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">Specific number appears on three dice.<o:p></o:p></span></p>
+            </td>
+            <td valign="top" width="123">
+                <p align="right" class="MsoNormal">
+                    <span lang="EN-US">3:1<o:p></o:p></span></p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top" width="151" class="bg-header">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">Three Dice Total<o:p></o:p></span></p>
+            </td>
+            <td colspan="2" valign="top" width="539" class="bg-header">
+                <p class="MsoNormal">
+                    <span lang="EN-US"><span>
+                    </span>Sum of all three dice<o:p></o:p></span></p>
+            </td>
+        </tr>
+        <tr>
+            <td rowspan="6" valign="top" width="151">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US"><o:p>&nbsp;</o:p></span></p>
+            </td>
+            <td valign="top" width="416">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">Total of 4 or 17<o:p></o:p></span></p>
+            </td>
+            <td valign="top" width="123">
+                <p align="right" class="MsoNormal">
+                    <span lang="EN-US">50:1<o:p></o:p></span></p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top" width="416">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">Total of 5 or 16<o:p></o:p></span></p>
+            </td>
+            <td valign="top" width="123">
+                <p align="right" class="MsoNormal">
+                    <span lang="EN-US">18:1<o:p></o:p></span></p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top" width="416">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">Total of 6 or 15<o:p></o:p></span></p>
+            </td>
+            <td valign="top" width="123">
+                <p align="right" class="MsoNormal">
+                    <span lang="EN-US">14:1<o:p></o:p></span></p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top" width="416">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">Total of 7 or 14<o:p></o:p></span></p>
+            </td>
+            <td valign="top" width="123">
+                <p align="right" class="MsoNormal">
+                    <span lang="EN-US">12:1<o:p></o:p></span></p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top" width="416">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">Total of 8 or 13<o:p></o:p></span></p>
+            </td>
+            <td valign="top" width="123">
+                <p align="right" class="MsoNormal">
+                    <span lang="EN-US">8:1<o:p></o:p></span></p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top" width="416">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">Total of 9, 10, 11 or 12<o:p></o:p></span></p>
+            </td>
+            <td valign="top" width="123">
+                <p align="right" class="MsoNormal">
+                    <span lang="EN-US">6:1<o:p></o:p></span></p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top" width="151">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">Small<o:p></o:p></span></p>
+            </td>
+            <td valign="top" width="416">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">Sum of three dice totaling 4 – 10. This wager loses on all 
+                    triples.<o:p></o:p></span></p>
+            </td>
+            <td valign="top" width="123">
+                <p align="right" class="MsoNormal">
+                    <span lang="EN-US">1:1<o:p></o:p></span></p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top" width="151">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">Big<o:p></o:p></span></p>
+            </td>
+            <td valign="top" width="416">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">Sum of three dice totaling 11 – 17. This wager loses on all 
+                    triples.<o:p></o:p></span></p>
+            </td>
+            <td valign="top" width="123">
+                <p align="right" class="MsoNormal">
+                    <span lang="EN-US">1:1<o:p></o:p></span></p>
+            </td>
+        </tr>
+    </table>
+    <p class="MsoNormal"><b><span lang="EN-US"><o:p>&nbsp;</o:p></span></b></p>
+	<p class="MsoNormal"><span lang="EN-US" class="headline2">PAYMENT METHOD</span></p>
+	<p class="MsoNormal"><span>All winning bets are paid by chips.</span></p>
+	
+    <p class="MsoNormal">
+        <b><span lang="EN-US"><span class="style1">IRREGULARITIES</span><span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        </span><o:p></o:p></span></b>
+    </p>
+    <p class="MsoNormal"><span>1.	If “cocked dice” occurs or the dice end up “stacked” that round is voided.</span></p>
+	<p class="MsoNormal"><span>2.	If the dice shatters in the shaker, that round is voided.</span></p>
+	<p class="MsoNormal"><span>3.	If the cover had not been closed prior to shaking, that round is voided.</span></p>
+	<p class="MsoNormal"><span>4.	If the shaker is malfunctioning, that round is voided.</span></p>
+	<p class="MsoNormal"><span>5.	If the indicator lights are malfunctioning, the result is still valid, and the bets will be paid or take accordingly.</span></p>
+	<p class="MsoNormal"><span>6.	Table Games Management has the right to make a final decision if there is any dispute regarding all above stated Irregularities.</span></p>
+
+	<p class="MsoNormal"><span lang="EN-US" class="headline2">PROTOCOL FOR RESOLVING DISPUTES BETWEEN THE CASINO AND PLAYERS</span></p>
+	<p class="MsoNormal"><span>1.	When disputes arise, a supervisor or manager from the relevant gambling management department must be immediately notified for investigation and provide a resolution.</span></p>
+	<p class="MsoNormal"><span>2.	The Casino will investigate using available information such as system recordings, interviews, and surveillance footage …to resolve customer disputes according to gambling regulations. </span></p>
+	<p class="MsoNormal"><span>3.	All disputes will be handled based on specific game regulations. </span></p>
+	<p class="MsoNormal"><span>4.	If a dispute results from gambling equipment malfunction or process errors not caused by the customer, Casino management may: </span></p>
+	<p class="MsoNormal"><span>&nbsp;•	Retain related betting or winning credits until investigation completion.</span></p>
+	<p class="MsoNormal"><span>&nbsp;•	Turn off related gambling equipment during investigation.</span></p>
+	<p class="MsoNormal"><span>&nbsp;•	Guide employees involved in process errors according to Casino HR policies. </span></p>
+	<p class="MsoNormal"><span>5.	Management has the authority to make the final decision in any disputes.</span></p>
+	<p class="MsoNormal"><span>6.	Players dissatisfied with the Casino Management Board's decision or internal dispute resolution process can escalate disputes to competent authorities or seek resolution through courts or arbitrators in Vietnam.</span></p>
+    </div>
+</div>
+</body>
+</html>

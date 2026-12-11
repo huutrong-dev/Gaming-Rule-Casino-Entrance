@@ -1,0 +1,330 @@
+﻿<!DOCTYPE html>
+<html >
+
+<head>
+
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <!-- <meta name="viewport" content="width=device-width, initial-scale=1"> -->
+	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+    <meta name="description" content="">
+    <meta name="author" content="">
+
+    <title>Gaming Rule</title>
+
+    <!-- Bootstrap Core CSS -->
+    <link href="bootstrap/css/bootstrap.min.css" rel="stylesheet">
+
+   
+    <!-- <script src="Scripts/jquery-1.4.1.min.js" type="text/javascript"></script> -->
+	<script>
+		document.onselectstart = function()
+		{
+			window.getSelection().removeAllRanges();
+		};
+	</script>
+		<!-- Custom Fonts -->
+		<link href="bootstrap/font-awesome/css/font-awesome.min.css" rel="stylesheet" type="text/css">
+
+	   <script src="Scripts/jquery-1.4.1.min.js" type="text/javascript"></script>
+	  <script>
+		  document.onselectstart = function () {
+			  window.getSelection().removeAllRanges();
+		  };
+	</script>
+
+	<script>
+
+	  var idleTime = 30000;
+	var idleTimer;
+
+	function startIdleTimer() {
+		idleTimer = setTimeout(goHome, idleTime);
+	}
+
+	function resetIdleTimer() {
+		clearTimeout(idleTimer);
+		startIdleTimer();
+	}
+
+	function goHome() {
+		window.location.href = "home.htm";
+	}
+
+	["touchstart","touchmove","click","scroll"].forEach(function(evt){
+		document.addEventListener(evt, resetIdleTimer, true);
+	});
+
+	startIdleTimer();
+				
+		  
+	</script>
+	<script>
+	document.addEventListener('gesturestart', function (e) {
+		e.preventDefault();
+	});
+
+	document.addEventListener('touchmove', function (e) {
+    if (e.scale && e.scale !== 1) {
+        e.preventDefault();
+    }
+	}, { passive: false });
+
+
+	document.addEventListener('dblclick', function(e){
+		e.preventDefault();
+	}, { passive: false });
+</script>
+
+</head>
+
+<body style="overflow: -moz-scrollbars-vertical;overflow-x: hidden;">
+	<Table width=100%>
+		<tr>
+			<td width=10%><a href="home_cn.htm"><img border=0 width=69 height=80 id="Img1" src="assets/images/btn_back.png" alt=""></a></td>
+			<td width=80% style="text-align:center"> <span style="color:#6c000a;font-size:100px;font-weight:bold;font-family: 'Helvetica Neue',Helvetica,Arial,sans-serif;">游戏规则</span></td>
+			<td width=10%></td>
+		</tr>	   
+	</Table>
+    <link href="assets/main.css" rel="stylesheet" type="text/css" />
+    <style>
+	html, body{
+			overflow-y: auto;   
+			overflow-x: hidden; 
+			touch-action: pan-y;
+		}
+	table.MsoTableGrid
+		{border:solid windowtext 1.0pt;
+		
+		
+		}
+	 p.MsoNormal
+		{margin-top:0in;
+		margin-right:0in;
+		margin-bottom:10.0pt;
+		margin-left:0in;
+		line-height:115%;
+		
+		font-size:15.0pt;
+		padding:10px
+		}
+		ul.ul_cus     	     {
+			list-style: none;
+			 }
+
+	ul.ul_cus li:before {
+			content: "\2663";
+			 }
+			.style7
+			{
+				text-indent: -.25in;
+				line-height: 115%;
+				font-size: 11.0pt;
+				font-family: Calibri, sans-serif;
+				color: black;
+				margin-left: .5in;
+				margin-right: 0in;
+				margin-top: 0in;
+				margin-bottom: 10.0pt;
+			}
+		</style>
+	<div style="padding:10px">
+
+		<p class=MsoNormal align=center style='margin-bottom:0in;margin-bottom:.0001pt;
+		text-align:center;line-height:normal'><b><span style='font-size:45.0pt;
+		font-family:"Helvetica","sans-serif";mso-fareast-font-family:"Times New Roman";
+		color:#333333'>二十一点游戏规则</span></b></p>
+		<br><p class="MsoNormal" style = "margin-left: 20px"><span lang="ZH-TW"><b>简介</b></span></br>
+		<div class="game_rule" style = "margin-left: 20px">
+
+			<p class="MsoNormal">
+				<span lang="ZH-TW">黑杰克，或二十一点这个游戏一直以来被誉为赌场最受欢迎的游戏</span><span lang="ZH-CN">之一</span><span 
+					lang="ZH-TW">。这个游戏的宗旨就是拿到</span><span lang="ZH-CN">或尽最大可能接近二十一点</span><span 
+					lang="ZH-TW">但又不能超过二十一点。<o:p></o:p></span></p>
+			<p class="MsoNormal">
+				<span lang="ZH-TW">当客人的点数大于荷官的点数即为客人赢。所有花牌以</span><span lang="EN-US">10</span><span 
+					lang="ZH-TW">点计算，除</span><span lang="EN-US">Ace</span><span lang="ZH-TW">以外的其他牌以牌面本身点数计算，</span><span 
+					lang="EN-US">Ace</span><span lang="ZH-TW">可以计算为</span><span lang="EN-US">1</span><span 
+					lang="ZH-TW">或者</span><span lang="EN-US">11</span><span lang="ZH-TW">点。在总点数不超出</span><span 
+					lang="EN-US">21</span><span lang="ZH-TW">点的范围内博牌数量不做</span><span 
+					lang="ZH-CN">限制</span><span lang="ZH-TW">。</span><span lang="EN-US"><o:p></o:p></span></p>
+			<p class="MsoNormal">
+				<span lang="ZH-TW">最早的黑杰克游戏是来自法国版本被命名为二十和一。<o:p></o:p></span></p>
+				
+			
+			<p class="MsoNormal">
+				<span lang="ZH-TW">于</span><span lang="EN-US">1930</span><span lang="ZH-TW">年的美国内华达州随着赌场数量的上升黑杰克游戏来到美国后又有了一个独一无二的名字叫做二十一点。当客人手中的牌为一张</span><span 
+					lang="EN-US">Ace</span><span lang="ZH-TW">和一张</span><span lang="EN-US">J</span><span 
+					lang="ZH-TW">（同时必须为一张</span><span lang="EN-US">♠Ace</span><span 
+					lang="ZH-TW">和一张黑</span><span lang="EN-US">♠</span><span lang="ZH-TW">或</span><span 
+					lang="EN-US">♣J</span><span lang="ZH-TW">）这个全新的二十一点的赔率为</span><span 
+					lang="EN-US">1</span><span lang="ZH-TW">赔</span><span lang="EN-US">10.
+				</span><span lang="ZH-TW">而今天客人拿到二十一点的最高赔率则为</span><span lang="EN-US">2</span><span 
+					lang="ZH-TW">赔</span><span lang="ZH-CN">3。</span><span lang="ZH-TW">但现在的二十一点则放宽到任意花色的</span><span 
+					lang="EN-US">Ace</span><span lang="ZH-TW">加上任意一张</span><span lang="ZH-CN">被</span><span 
+					lang="ZH-TW">算作</span><span lang="EN-US">10</span><span lang="ZH-TW">点的牌。</span><span 
+					lang="EN-US"><o:p></o:p></span></p>
+			<p class="MsoNormal">
+				<span lang="ZH-TW">我们公司</span><span lang="ZH-CN">所带来</span><span lang="ZH-TW">越南的二十一点游戏版本将做如下介绍。 <o:p></o:p>
+				</span>
+			</p>
+		  
+			<p class="MsoNormal">
+				<b><span lang="ZH-TW">游戏说明、术语解释、图片及玩法</span></b></p>
+			<p style="text-align:center;">
+				<img height="247" 
+					src="assets/images/blackjack2.png" 
+					v:shapes="Picture_x0020_130" width="661" /></span><span lang="EN-US"><o:p></o:p></span></br></br>
+				
+				<img height="247" 
+					src="assets/images/blackjack3.png" 
+					v:shapes="Picture_x0020_130" width="661" /></span><span lang="EN-US"><o:p></o:p></span></br></br>
+				<img height="247" 
+					src="assets/images/blackjack4.png" 
+					v:shapes="Picture_x0020_130" width="661" /></span><span lang="EN-US"><o:p></o:p></span></br></br>
+			</p>
+			
+			<p class="MsoNormal"><b><span lang="ZH-TW">会员操作与下注规则</span></b></p>
+			<p class="MsoNormal"><span lang="ZH-TW">会员应将其赌注放在他们希望下注的手牌上。每位入座会员都有权控制与其座位对应的手牌。</span></p>
+			<p class="MsoNormal"><span lang="ZH-TW">会员可选择以下旁注（Side Bets）：</span></p>
+			<p class="MsoNormal" style = "margin-left: 40px"><b><span lang="ZH-TW">➤ 对子注（Pair Bets）</span></b></p>
+			<p class="MsoNormal" style = "margin-left: 40px"><span lang="ZH-TW">• 对子注必须在初始发牌前下注。若会员前两张牌为一对（花色不限），则视为中奖。赔率为 11 赔. 对子投注在分牌的情况下同样适用；对子投注必须在分牌后立即下注。</span></p>
+			
+			<p class="MsoNormal" style = "margin-left: 40px"><b><span lang="ZH-TW">➤ 大/小 13 注（Under/Over 13 Bets）</span></b></p>
+			<p class="MsoNormal" style = "margin-left: 40px"><span lang="ZH-TW">• 大/小 13 注必须在初始发牌前下注</span></p>
+			<p class="MsoNormal" style = "margin-left: 40px"><span lang="ZH-TW">• 若总点数大于或小于 13，则按 1 赔 1 派彩。</span></p>
+			<p class="MsoNormal" style = "margin-left: 40px"><span lang="ZH-TW">• 若前两张牌点数总和为 13 点，该注自动输。</span></p>
+			<p class="MsoNormal" style = "margin-left: 40px"><span lang="ZH-TW">• 点数大于或小于 13 则按结果结算。</span></p>
+			
+			<p class="MsoNormal" style = "margin-left: 40px"><b><span lang="ZH-TW">➤ 21 + 3 注（21 + 3）</span></b></p>
+			<p class="MsoNormal" style = "margin-left: 40px"><span lang="ZH-TW">• 必须在初始发牌前下注。</span></p>
+			<p class="MsoNormal" style = "margin-left: 40px"><span lang="ZH-TW">• 若会员前两张牌与庄家第一张明牌组合成顺子同花、顺子、同花或三条，则该注中奖。</span></p>
+			<p class="MsoNormal" style = "margin-left: 40px"><b><span lang="ZH-TW">“21 + 3”派彩表：</span></b></p>
+			<table cellpadding="4" cellspacing="0" style="border-collapse: collapse; width: 70%; text-align: center; border: 2px solid black; margin:auto;">
+			
+				<thead>
+					<th style="border: 2px solid black; text-align: center; width: auto; height: 50px">牌型</th>
+					<th style="border: 2px solid black; text-align: center; width: auto; height: 50px">派彩</th>
+				</thead>
+				<tbody>
+					<tr>
+					  <td style="border: 2px solid black;width="110" height="50">同花顺</td>
+					  <td style="border: 2px solid black;">30 赔 1</td>
+					</tr>
+					<tr>
+					  <td style="border: 2px solid black;width="110" height="50">三条</td>
+					  <td style="border: 2px solid black;">20 赔 1</td>
+					</tr>
+					<tr>
+					  <td style="border: 2px solid black;width="110" height="50">顺子</td>
+					  <td style="border: 2px solid black;">10 赔 1</td>
+					</tr>
+					<tr>
+					  <td style="border: 2px solid black;width="110" height="50">同花顺</td>
+					  <td style="border: 2px solid black;">5 赔 1</td>
+					</tr>
+				</tbody>
+			</table> <br>
+			
+			<p class="MsoNormal" style = "margin-left: 40px"><b><span lang="ZH-TW">➤ 幸运财富注（Lucky Fortune）</span></b></p>
+			<p class="MsoNormal" style = "margin-left: 40px"><span lang="ZH-TW">• 所有注码必须在庄家开始发牌前下注。</span></p>
+			<p class="MsoNormal" style = "margin-left: 40px"><span lang="ZH-TW">• 会员前两张牌与庄家第一张牌组合成以下任意三张牌型，即视为中奖：777、678、同花 21、非同花 21、任意 20 点、任意 19 点。</span></p>
+			<p class="MsoNormal" style = "margin-left: 40px"><span lang="ZH-TW">• A 可计为 1 或 11。</span></p>
+			<p class="MsoNormal" style = "margin-left: 40px"><b><span lang="ZH-TW">“Lucky Fortune” 派彩表：</span></b></p>
+			<table cellpadding="4" cellspacing="0" style="border-collapse: collapse; width: 70%; text-align: center; border: 2px solid black;margin:auto;">
+			
+				<thead>
+					<th style="border: 2px solid black; text-align: center; width: auto; height: 50px">牌型</th>
+					<th style="border: 2px solid black; text-align: center; width: auto; height: 50px">派彩</th>
+				</thead>
+				<tbody>
+					<tr>
+					  <td style="border: 2px solid black;width="110" height="50">777</td>
+					  <td style="border: 2px solid black;">50 赔 1</td>
+					</tr>
+					<tr>
+					  <td style="border: 2px solid black;width="110" height="50">678</td>
+					  <td style="border: 2px solid black;">25 赔 1</td>
+					</tr>
+					<tr>
+					  <td style="border: 2px solid black;width="110" height="50">同花 21</td>
+					  <td style="border: 2px solid black;">10 赔 1</td>
+					</tr>
+					<tr>
+					  <td style="border: 2px solid black;width="110" height="50">非同花 21</td>
+					  <td style="border: 2px solid black;">3 赔 1</td>
+					</tr>
+					<tr>
+					  <td style="border: 2px solid black;width="110" height="50">任意 20 点</td>
+					  <td style="border: 2px solid black;">2 赔 1</td>
+					</tr>
+					<tr>
+					  <td style="border: 2px solid black;width="110" height="50">任意 19 点</td>
+					  <td style="border: 2px solid black;">1 赔 1</td>
+					</tr>
+				</tbody>
+			</table> <br>
+			<p class="MsoNormal" style = "margin-left: 40px"><span lang="ZH-TW">• 幸运财富注自右向左结算，并在初始发牌后立即进行。</span></p>
+			
+			<p class="MsoNormal" style = "margin-left: 40px"><b><span lang="ZH-TW">游戏流程</span></b></p>
+			<p class="MsoNormal" style = "margin-left: 40px"><b><span lang="ZH-TW">庄家宣布 “停止下注（No More Bet）” 后，游戏继续进行。</span></b></p>
+				<p class="MsoNormal" style = "margin-left: 40px"><span lang="ZH-TW">• 庄家为每位会员发两张明牌（会员不得触碰牌），并为庄家手牌发一张明牌</span></p>
+				<p class="MsoNormal" style = "margin-left: 40px"><span lang="ZH-TW">• 如果庄家的明牌不是 A，荷官将提供投降选项。</span></p>
+				<p class="MsoNormal" style = "margin-left: 40px"><span lang="ZH-TW">• 若庄家第一张牌为 A，庄家提供买保险选项。</span></p>
+				<p class="MsoNormal" style = "margin-left: 40px"><span lang="ZH-TW">• 游戏由庄家的左侧会员开始，依次选择：要牌（Hit）、停牌（Stand）、加倍（Double Down）、 分牌（Split）。</span></p>
+			
+			<p class="MsoNormal" style = "margin-left: 20px"><b><span lang="ZH-TW">会员可执行的操作</span></b></p>
+				<p class="MsoNormal" style = "margin-left: 40px"><span lang="ZH-TW"><b>• 要牌（Hit）：</b> 拿一张牌，可不断要牌。</span></p>
+				<p class="MsoNormal" style = "margin-left: 40px"><span lang="ZH-TW"><b>• 停牌（Stand）： </b> 停止要牌，将操作权让给下一位会员</span></p>
+				<p class="MsoNormal" style = "margin-left: 40px"><span lang="ZH-TW"><b>• 加倍（Double Down）： </b>将原注加倍，仅再补一张牌，然后结束操作</span></p>
+				<p class="MsoNormal" style = "margin-left: 40px"><span lang="ZH-TW"><b>• 分牌（Split）： </b>若前两张牌点数相同，可拆分为两手牌并加注各打一手.</span></p>
+				<p class="MsoNormal" style = "margin-left: 40px"><span lang="ZH-TW"><b>•  投降（Surrender）：</b>大多数赌场已不再提供此选项。投降允许您放弃本局并损失一半的投注金额。  当您很可能会输掉全部赌注时，投降是一个不错的选择，例如在您持有 16 点且庄家明牌为 10 时。</span></p>
+				<p class="MsoNormal" style = "margin-left: 40px"><span lang="ZH-TW"><b>• 均注（Even Money）：  </b>若会员拿到 Blackjack 且庄家第一张牌为 Ace，可立即选择 1 赔 1 派彩，不论最终结果。</span></p>
+				
+			<p class="MsoNormal" style = "margin-left: 20px"><b><span lang="ZH-TW">庄家操作</span></b></p>
+				<p class="MsoNormal" style = "margin-left: 40px"><span lang="ZH-TW">所有会员完成操作后，庄家补牌至至少 17 点。</span></p>
+
+			<p class="MsoNormal" style = "margin-left: 20px"><b><span lang="ZH-TW">派彩、胜负判定与原则</span></b></p>
+				<p class="MsoNormal" style = "margin-left: 40px"><span lang="ZH-TW">• 若庄家爆牌（超过 21 点），除 Blackjack 外所有会员手牌 1 赔 1 派彩。</span></p>
+				<p class="MsoNormal" style = "margin-left: 40px"><span lang="ZH-TW">• 若庄家未爆牌：</span></p>
+				<p class="MsoNormal" style = "margin-left: 60px"><span lang="ZH-TW">– 会员点数高于庄家 → 赢</span></p>
+				<p class="MsoNormal" style = "margin-left: 60px"><span lang="ZH-TW">– 会员点数低于庄家 → 输</span></p>
+			
+			<p class="MsoNormal" style = "margin-left: 20px"><b><span lang="ZH-TW">奖金支付方式</span></b></p>
+			<p class="MsoNormal" style = "margin-left: 20px"><span lang="ZH-TW">所有中奖注码均以筹码支付。</span></p>
+			
+			<p class="MsoNormal" style = "margin-left: 20px"><b><span lang="ZH-TW">游戏中的不合规情况</span></b></p>
+			<p class="MsoNormal" style = "margin-left: 20px"><span lang="ZH-TW">1.	中途误发的牌视为下一张应发的牌继续使用。</span></p>
+			<p class="MsoNormal" style = "margin-left: 20px"><span lang="ZH-TW">2.	若庄家在完成手牌后误抽一张牌：</span></p>
+				<p class="MsoNormal" style = "margin-left: 40px"><span lang="ZH-TW">• 若已曝光 → 弃牌</span></p>
+				<p class="MsoNormal" style = "margin-left: 40px"><span lang="ZH-TW">• 若未曝光 → 置于牌靴边缘作为下一张牌使用</span></p>
+			<p class="MsoNormal" style = "margin-left: 20px"><span lang="ZH-TW">3.	若牌靴中发现明牌，按下一张牌使用；但若为新局第一张，则弃牌。</span></p>
+			<p class="MsoNormal" style = "margin-left: 20px"><span lang="ZH-TW">4.	若发现 Joker 或外来牌 → 本局无效，但之前游戏结果有效。应更换新牌或新牌靴。</span></p>
+			<p class="MsoNormal" style = "margin-left: 20px"><span lang="ZH-TW">5.	若初始发牌时出现发牌错误，应视需要重建手牌。</span></p>
+			<p class="MsoNormal" style = "margin-left: 20px"><span lang="ZH-TW">6.	若在后续发牌中发现某手牌区域没有下注但已发牌 → 弃牌。若属初始发牌，按规则 5 执行。</span></p>
+			<p class="MsoNormal" style = "margin-left: 20px"><span lang="ZH-TW">7.	若发现庄家未拿第一张牌：</span></p>
+				<p class="MsoNormal" style = "margin-left: 40px"><span lang="ZH-TW">• 正在操作的会员可选择先完成操作或要求庄家先补第一张牌。</span></p>
+				<p class="MsoNormal" style = "margin-left: 40px"><span lang="ZH-TW">• 若属初始发牌，按规则 5 执行。</span></p>
+			<p class="MsoNormal" style = "margin-left: 20px"><span lang="ZH-TW">8.	若某下注区域有注码但未发牌，该注视为无效。若属初始发牌，按规则 5 执行。</span></p>
+			<p class="MsoNormal" style = "margin-left: 20px"><span lang="ZH-TW">9.	若某下注区域仅发到一张牌且在后续发牌时被发现 → 会员可：</span></p>
+				<p class="MsoNormal" style = "margin-left: 40px"><span lang="ZH-TW">• 撤回下注，或</span></p>
+				<p class="MsoNormal" style = "margin-left: 40px"><span lang="ZH-TW">• 在其操作时补发第二张牌</span></p>
+			<p class="MsoNormal" style = "margin-left: 20px"><span lang="ZH-TW">10.	若发牌机在新局前或中途卡牌且需取出牌组 → 修复卡顿后继续游戏。</span></p>
+			<p class="MsoNormal" style = "margin-left: 20px"><span lang="ZH-TW">11.	若 One2Six 自动洗牌机游戏中发现破损牌 → 必须在新局前更换该牌。</span></p>
+			
+			<p class="MsoNormal" style = "margin-left: 20px"><b><span lang="ZH-TW">娱乐场与会员之间的争议解决程序</span></b></p>
+				<p class="MsoNormal" style = "margin-left: 20px"><span lang="ZH-TW">1.	当发生争议时，应立即通知相关博彩管理部门的主管或经理进行调查及处理。</span></p>
+				<p class="MsoNormal" style = "margin-left: 20px"><span lang="ZH-TW">2.	娱乐场将依据系统记录、访谈、监控录像等进行调查，并依博彩法规解决争议。</span></p>
+				<p class="MsoNormal" style = "margin-left: 20px"><span lang="ZH-TW">3.	所有争议将依照具体游戏规则处理。</span></p>
+				<p class="MsoNormal" style = "margin-left: 20px"><span lang="ZH-TW">4.	若争议因设备故障或非会员造成的流程错误引起，娱乐场管理层可：</span></p>
+					<p class="MsoNormal" style = "margin-left: 40px"><span lang="ZH-TW">• 保留相关赌注或彩金直至调查结束</span></p>
+					<p class="MsoNormal" style = "margin-left: 40px"><span lang="ZH-TW">• 调查期间关闭相关机器</span></p>
+					<p class="MsoNormal" style = "margin-left: 40px"><span lang="ZH-TW">• 根据人事政策对相关员工进行指导</span></p>
+				<p class="MsoNormal" style = "margin-left: 20px"><span lang="ZH-TW">5.	管理层拥有最终裁决权。</span></p>
+				<p class="MsoNormal" style = "margin-left: 20px"><span lang="ZH-TW">6.	若会员对娱乐场管理层的决定不满，可向相关主管机构申诉，或通过越南法院或仲裁机构寻求解决。</span></p>
+			
+	</div>
+</div>
+
+</body>
+</html>

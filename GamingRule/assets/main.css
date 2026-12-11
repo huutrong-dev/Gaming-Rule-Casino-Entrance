@@ -1,0 +1,75 @@
+﻿body {
+}
+.nav-tabs>li>a 
+{
+    background-color:#253549;
+    color:White;
+}
+.nav-tabs {
+    border-bottom: 1px solid #253549;
+    font-size:20px;
+    font-weight:bold;
+}
+.nav-tabs>li.active>a, .nav-tabs>li.active>a:focus, .nav-tabs>li.active>a:hover {
+    color: #253549;
+    cursor: default;
+    background-color: #fff;
+    border: 1px solid #253549;
+    border-bottom-color: transparent;
+}
+.game_title
+{
+    font-size:60px;
+    font-weight:bold;
+    text-align:center;
+    padding-top:20px;
+    padding-bottom:40px;
+}
+.game_rule
+{
+    text-align:justify;
+   font-size:20px;
+}
+.headline1
+{
+    color:Red;
+  
+    font-weight:bold;
+      font-size:30px;
+   
+}
+.headline2
+{
+    color:Red;
+ 
+    font-weight:bold;
+}
+table.MsoTableGrid td
+	{
+	    padding:3px;
+	}
+div
+{
+     -moz-user-select: -moz-none;
+    -khtml-user-select: none;
+    -webkit-user-select: none;
+    -o-user-select: none;
+    user-select: none;
+}
+table.MsoTableGrid
+	{ -moz-user-select: -moz-none;
+    -khtml-user-select: none;
+    -webkit-user-select: none;
+    -o-user-select: none;
+    user-select: none;
+	
+	
+	}
+ p.MsoNormal
+ {
+      -moz-user-select: -moz-none;
+    -khtml-user-select: none;
+    -webkit-user-select: none;
+    -o-user-select: none;
+    user-select: none;
+ }

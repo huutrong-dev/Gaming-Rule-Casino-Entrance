@@ -1,0 +1,438 @@
+﻿
+
+
+    <!DOCTYPE html>
+<html >
+
+<head>
+
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <!-- <meta name="viewport" content="width=device-width, initial-scale=1"> -->
+	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+    <meta name="description" content="">
+    <meta name="author" content="">
+
+    <title>Gaming Rule</title>
+
+    <!-- Bootstrap Core CSS -->
+    <link href="bootstrap/css/bootstrap.min.css" rel="stylesheet">
+
+   
+    <!-- <script src="Scripts/jquery-1.4.1.min.js" type="text/javascript"></script> -->
+  <script>
+  document.onselectstart = function()
+{
+    window.getSelection().removeAllRanges();
+};
+</script>
+    <!-- Custom Fonts -->
+    <link href="bootstrap/font-awesome/css/font-awesome.min.css" rel="stylesheet" type="text/css">
+
+   <script src="Scripts/jquery-1.4.1.min.js" type="text/javascript"></script>
+  <script>
+      document.onselectstart = function () {
+          window.getSelection().removeAllRanges();
+      };
+</script>
+
+  <script>
+
+      var idleTime = 30000;
+	var idleTimer;
+
+	function startIdleTimer() {
+		idleTimer = setTimeout(goHome, idleTime);
+	}
+
+	function resetIdleTimer() {
+		clearTimeout(idleTimer);
+		startIdleTimer();
+	}
+
+	function goHome() {
+		window.location.href = "home.htm";
+	}
+
+	["touchstart","touchmove","click","scroll"].forEach(function(evt){
+		document.addEventListener(evt, resetIdleTimer, true);
+	});
+
+	startIdleTimer();
+    </script>
+ <script>
+	document.addEventListener('gesturestart', function (e) {
+		e.preventDefault();
+	});
+
+	document.addEventListener('touchmove', function (e) {
+    if (e.scale && e.scale !== 1) {
+        e.preventDefault();
+    }
+	}, { passive: false });
+
+	document.addEventListener('dblclick', function(e){
+		e.preventDefault();
+	}, { passive: false });
+</script>
+    
+  
+</head>
+
+<body style="overflow: -moz-scrollbars-vertical;overflow-x: hidden;">
+<Table width=100%>
+<tr>
+    <td width=10%><a href="home.htm"><img border=0 width=69 height=80 id="Img1" src="assets/images/btn_back.png" alt=""></a></td>
+    <td width=80% style="text-align:center"> <span style="color:#6c000a;font-size:100px;font-weight:bold;font-family: 'Helvetica Neue',Helvetica,Arial,sans-serif;">GAME RULES</span></td>
+    <td width=10%></td>
+</tr>
+               
+           
+
+       
+    </Table>
+    <link href="assets/main.css" rel="stylesheet" type="text/css" />
+    <style>
+html, body{
+			overflow-y: auto;   
+			overflow-x: hidden; 
+			touch-action: pan-y;
+		}
+table.MsoTableGrid
+	{border:solid windowtext 1.0pt;
+	
+	
+	}
+ p.MsoNormal
+	{margin-top:0in;
+	margin-right:0in;
+	margin-bottom:10.0pt;
+	margin-left:0in;
+	line-height:115%;
+	
+	font-size:15.0pt;
+	padding:10px
+	}
+    ul.ul_cus     	     {
+		list-style: none;
+	     }
+
+ul.ul_cus li:before {
+		content: "\2663";
+	     }
+        .style6
+        {
+         
+            line-height: 115%;
+            vertical-align: baseline;
+         
+            font-family: Calibri, sans-serif;
+            margin-left: .5in;
+            margin-right: 0in;
+            margin-top: 0in;
+            margin-bottom: 10.0pt;
+        }
+        .style8
+        {
+         
+            line-height: 115%;
+            vertical-align: baseline;
+         
+            font-family: Calibri, sans-serif;
+            margin-left: .5in;
+            margin-right: 0in;
+            margin-top: 0in;
+            margin-bottom: .0001pt;
+        }
+        .style9
+        {
+         
+            line-height: 115%;
+            vertical-align: baseline;
+        
+            font-family: Calibri, sans-serif;
+            margin-left: .5in;
+            margin-right: 0in;
+            margin-top: 0in;
+            margin-bottom: .0001pt;
+        }
+        .style10
+        {
+            text-align: justify;
+        
+            line-height: 115%;
+         
+            font-family: Calibri, sans-serif;
+            margin-left: .5in;
+            margin-right: 0in;
+            margin-top: 0in;
+            margin-bottom: .0001pt;
+        }
+        .style11
+        {
+         
+            line-height: 115%;
+            vertical-align: baseline;
+         
+            font-family: Calibri, sans-serif;
+            margin-left: .5in;
+            margin-right: 0in;
+            margin-top: 0in;
+            margin-bottom: .0001pt;
+        }
+        .style12
+        {
+            color: #FF0000;
+        }
+		.fw{
+			font-weight: bold;
+		}
+    </style>
+<div style="padding:10px">
+
+<p class=MsoNormal align=center style='margin-bottom:0in;margin-bottom:.0001pt;
+text-align:center;line-height:normal'><b><span style='font-size:45.0pt;
+font-family:"Helvetica","sans-serif";mso-fareast-font-family:"Times New Roman";
+color:#333333'>BLACKJACK<o:p></o:p></span></b></p>
+<div class="game_rule">
+	<p class="MsoNormal"><b><span class="style12">INTRODUCTION</span></b></p>
+    <p class="MsoNormal">
+        <span lang="EN-US">Blackjack, or the game of 21, is considered to be the most 
+        popular casino game of all time. The object of this game is to get as close to 
+        21 points as possible without going over.<o:p></o:p></span></p>
+    <p class="MsoNormal">
+        <span lang="EN-US">The Player wins if his/her points are higher than the 
+        Dealer’s. All picture cards shall carry the value of ten (10), other cards shall 
+        carry their denoted numerical value except Aces, which may be counted as One (1) 
+        or Eleven (11). There is no limit to the number of cards drawn as long as the 
+        total point count does not exceed 21.<o:p></o:p></span></p>
+    <p class="MsoNormal">
+        <span lang="EN-US">Blackjack’s earliest European predecessor is the French 
+        version of game of 21 call “Vingt-Et-Un” (20 and 1)<o:p></o:p></span></p>
+    <p class="MsoNormal">
+        <span lang="EN-US">Blackjack was then called Twenty-One when it arrived in the 
+        United States and only owes its new name to a unique bet created by the growing 
+        number of casinos in Nevada in the 1930’s. This new bet paid out 10 to 1 odds to 
+        a Player, who had an Ace and a Jack. At the time, the Player had to have an Ace 
+        of Spade and any Blackjack (Spade or Clubs). Today, the best payout you get for 
+        a Blackjack is 3:2. But they have widened the winning hands to include any Ace 
+        and any card worth 10 points.<o:p></o:p></span></p>
+    <p class="MsoNormal">
+        <span lang="EN-US">The Grand Ho Tram brings our exiting version of the game of blackjack to the shores of Vietnam.<o:p></o:p></span></p>
+		
+	<p class="MsoNormal"><span lang="EN-US" style="text-align: left" class="headline2">DESCRIPTION, INTERPRETATION OF GAME TERMS, IMAGES, HOW TO PLAY</span></p>
+	
+	<!-- <img src="assets/images/blackjack2.png" width="661" height="247" style="display:block; margin:auto;"><br><br> -->
+
+	<img src="assets/images/blackjack3.png" width="661" height="247" style="display:block; margin:auto;"><br><br>
+
+	<!-- <img src="assets/images/blackjack4.png" width="661" height="247" style="display:block; margin:auto;"> -->
+	
+    <p class="MsoNormal">
+        <span lang="EN-US">Player shall place their bet/s on the hand/s they wish to bet 
+        on. Each seated Player has the privilege to control the hand corresponding to 
+        their seat.<o:p></o:p></span></p>
+	<p class="MsoNormal"><span>A Player may opt to place the following side bets:</br></span></p>
+	
+	<p style="margin:0; margin-left: 20px;"><b>• Pair Bets:</b></p>
+	<p style="margin:2px 0 0 0; margin-left: 40px;">Pair bets must be placed prior to the initial deal. In order for the bet to win, the first two cards must be a pair, regardless of the suits. The payout is 11 to 1 for any pairs.</p><br>
+	
+	<!-- <p style="margin:0; margin-left: 20px;"><b>• Under/Over 13 Bets:</b></p> -->
+	<!-- <p style="margin:2px 0 0 0; margin-left: 40px;">Under/Over 13 bets must be placed only prior to the initial deal. Winning Over or Under 13 bets are paid 1 to 1. If the total of 2 initial cards is equal to 13, the bet loses. In the event the point is over or under 13, the bet is settled accordingly.</p><br> -->
+	
+	<p style="margin:0; margin-left: 20px;"><b>• 21 + 3:</b></p>
+	<p style="margin:2px 0 0 0; margin-left: 40px;">- Bets must be placed prior to the initial deal. If the player’s first two cards and the dealer’s first card form a straight flush, straight, flush or three of a kind, the bet is win.</p><br>
+	<p style="margin:2px 0 0 0; margin-left: 40px;">- The “21+3” pay table:</p>
+	
+	
+	<table border="1" cellpadding="0" cellspacing="0" class="MsoTableGrid" style="margin: auto;">
+	  <tr>
+            <td colspan="2" valign="top" width="449">
+                <p align="center" class="MsoNormal fw">
+                    <span lang="EN-US">Winning Hand<o:p></o:p></span></p>
+            </td>
+            <td valign="top" width="267">
+                <p align="center" class="MsoNormal fw">
+                    <span lang="EN-US">Pays<o:p></o:p></span></p>
+            </td>
+        </tr>
+		<tr>
+            <td colspan="2" valign="top" width="449">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">Straight Flush<o:p></o:p></span></p>
+            </td>
+            <td valign="top" width="267">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">30 to 1<o:p></o:p></span></p>
+            </td>
+        </tr>
+		<tr>
+            <td colspan="2" valign="top" width="449">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">3 Of a Kind<o:p></o:p></span></p>
+            </td>
+            <td valign="top" width="267">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">20 to 1<o:p></o:p></span></p>
+            </td>
+        </tr>
+		<tr>
+            <td colspan="2" valign="top" width="449">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">Straight<o:p></o:p></span></p>
+            </td>
+            <td valign="top" width="267">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">10 to 1<o:p></o:p></span></p>
+            </td>
+        </tr>
+		<tr>
+            <td colspan="2" valign="top" width="449">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">Flush<o:p></o:p></span></p>
+            </td>
+            <td valign="top" width="267">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">5 to 1<o:p></o:p></span></p>
+            </td>
+        </tr>
+	 </table>
+	  
+	<!-- <p style="margin:0; margin-left: 20px;"><b>• Lucky Fortune:</b></p> -->
+	<!-- <p style="margin:2px 0 0 0; margin-left: 40px;">- All bets must be placed before the dealer starts a round of play.</p> -->
+	<!-- <p style="margin:2px 0 0 0; margin-left: 40px;">- For the bet to win, the first player’s first two cards and the dealer’s first card combine must form one of the following three-card hands: 777, 678, suited 21, unsuited 21, any 20 and any 19.</p> -->
+	<!-- <p style="margin:2px 0 0 0; margin-left: 40px;">- Aces may be counted as one or eleven.</p> -->
+	<!-- <p style="margin:2px 0 0 0; margin-left: 40px;">- The “Lucky Fortune” pay table:</p><br> -->
+	
+	<!-- <table border="1" cellpadding="0" cellspacing="0" class="MsoTableGrid" style="margin: auto"> -->
+	  <!-- <tr> -->
+            <!-- <td colspan="2" valign="top" width="449"> -->
+                <!-- <p align="center" class="MsoNormal fw"> -->
+                    <!-- <span lang="EN-US">Winning Hand<o:p></o:p></span></p> -->
+            <!-- </td> -->
+            <!-- <td valign="top" width="267"> -->
+                <!-- <p align="center" class="MsoNormal fw"> -->
+                    <!-- <span lang="EN-US">Pays<o:p></o:p></span></p> -->
+            <!-- </td> -->
+        <!-- </tr> -->
+		<!-- <tr> -->
+            <!-- <td colspan="2" valign="top" width="449"> -->
+                <!-- <p align="center" class="MsoNormal"> -->
+                    <!-- <span lang="EN-US">777<o:p></o:p></span></p> -->
+            <!-- </td> -->
+            <!-- <td valign="top" width="267"> -->
+                <!-- <p align="center" class="MsoNormal"> -->
+                    <!-- <span lang="EN-US">50 to 1<o:p></o:p></span></p> -->
+            <!-- </td> -->
+        <!-- </tr> -->
+		<!-- <tr> -->
+            <!-- <td colspan="2" valign="top" width="449"> -->
+                <!-- <p align="center" class="MsoNormal"> -->
+                    <!-- <span lang="EN-US">678<o:p></o:p></span></p> -->
+            <!-- </td> -->
+            <!-- <td valign="top" width="267"> -->
+                <!-- <p align="center" class="MsoNormal"> -->
+                    <!-- <span lang="EN-US">25 to 1<o:p></o:p></span></p> -->
+            <!-- </td> -->
+        <!-- </tr> -->
+		<!-- <tr> -->
+            <!-- <td colspan="2" valign="top" width="449"> -->
+                <!-- <p align="center" class="MsoNormal"> -->
+                    <!-- <span lang="EN-US">Suited 21<o:p></o:p></span></p> -->
+            <!-- </td> -->
+            <!-- <td valign="top" width="267"> -->
+                <!-- <p align="center" class="MsoNormal"> -->
+                    <!-- <span lang="EN-US">10 to 1<o:p></o:p></span></p> -->
+            <!-- </td> -->
+        <!-- </tr> -->
+		<!-- <tr> -->
+            <!-- <td colspan="2" valign="top" width="449"> -->
+                <!-- <p align="center" class="MsoNormal"> -->
+                    <!-- <span lang="EN-US">Unsuited 21<o:p></o:p></span></p> -->
+            <!-- </td> -->
+            <!-- <td valign="top" width="267"> -->
+                <!-- <p align="center" class="MsoNormal"> -->
+                    <!-- <span lang="EN-US">3 to 1<o:p></o:p></span></p> -->
+            <!-- </td> -->
+        <!-- </tr> -->
+		<!-- <tr> -->
+            <!-- <td colspan="2" valign="top" width="449"> -->
+                <!-- <p align="center" class="MsoNormal"> -->
+                    <!-- <span lang="EN-US">Any 20<o:p></o:p></span></p> -->
+            <!-- </td> -->
+            <!-- <td valign="top" width="267"> -->
+                <!-- <p align="center" class="MsoNormal"> -->
+                    <!-- <span lang="EN-US">2 to 1<o:p></o:p></span></p> -->
+            <!-- </td> -->
+        <!-- </tr> -->
+		<!-- <tr> -->
+            <!-- <td colspan="2" valign="top" width="449"> -->
+                <!-- <p align="center" class="MsoNormal"> -->
+                    <!-- <span lang="EN-US">Any 19<o:p></o:p></span></p> -->
+            <!-- </td> -->
+            <!-- <td valign="top" width="267"> -->
+                <!-- <p align="center" class="MsoNormal"> -->
+                    <!-- <span lang="EN-US">1 to 1<o:p></o:p></span></p> -->
+            <!-- </td> -->
+        <!-- </tr> -->
+	<!-- </table> -->
+	<!-- <p style="margin:2px 0 0 0; margin-left: 40px;">- Lucky fortune bets shall be settled from right to left and right after the initial deal.</p> -->
+	
+	<p class="MsoNormal"><span>The Dealer shall then announce “No More Bet” and the game proceeds.</br></span></p>
+	<p class="MsoNormal"><span>The Dealer draws 2 initial cards for each Player (the Players' cards dealt face up on the condition that no player may touch any card) and deals 1 card for House’s hand.</br></span></p>
+	<p class="MsoNormal"><span>The Dealer offers Insurance (if they have an Ace showing).</br></span></p>
+	<p class="MsoNormal"><span>The game proceeds from the Left to the Right of the Dealer, with each Player deciding on their hand to Hit or to Stand; to Double Down or Split.</br></span></p>
+	<p class="MsoNormal"><span>When it's your turn, you have the following choices:</br></span></p>
+		<p style="margin:0; margin-left: 20px;"><b>• Hit:</b>  Take a card. You can hit as many times as you want.</p>
+		<p style="margin:0; margin-left: 20px;"><b>• Stand:</b>  End your turn and pass to the next player.</p>
+		<p style="margin:0; margin-left: 20px;"><b>• Double Down:</b>  Double your bet, take exactly one more card, and then end your turn.</p>
+		<p style="margin:0; margin-left: 20px;"><b>• Split: </b> If you have two of the same cards (like two 8's), you can split them and play each as a separate hand. You'll get one more card for each, and then you hit or stand on each hand. You have to put up another bet since now you're playing two hands.</p>
+		<p style="margin:0; margin-left: 20px;"><b>• Even Money:</b> If the Player has Blackjack and Dealer’s 1st card is an Ace, then they may opt to get paid immediately 1 to 1, regardless of the game’s outcome by requesting even money.</p>
+	<p class="MsoNormal"><span>After all Players have decided on their hands the Dealer proceeds to draw card/s for themselves until they reach at least 17.</br></span></p>
+    
+	
+	<p class="MsoNormal">
+        <b><span lang="EN-US"><o:p>&nbsp;</o:p><span class="style12">PAYOUTS<span></b></p>
+	<p class="MsoNormal">
+        <span lang="EN-US">If the Dealer goes over 21 points, all hands will be paid 1 to 1, except for “Blackjack”. If the Dealer doesn’t go over 21 points, then the Player gets paid if they have higher points than the Dealer and loses if he has less points.<o:p></o:p></span></p>
+	
+	<p class="MsoNormal">
+        <b><span lang="EN-US"><o:p>&nbsp;</o:p><span class="style12">PAYMENT METHOD<span>
+        </span></span><o:p></o:p></span></b></p>
+    <p class="MsoNormal">
+        <span lang="EN-US">If the Dealer goes over 21 points, all hands will be paid 1 
+        to 1, except for “Blackjack”. If the Dealer doesn’t go over 21 points, then the 
+        Player gets paid if they have higher points than the Dealer and loses if he has 
+        less points.<o:p></o:p></span></p>
+    <p class="MsoNormal">
+        <b><span lang="EN-US"><o:p>&nbsp;</o:p><span class="style12">IRREGULARITIES<span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        </span></span><o:p></o:p></span></b></p>
+    <p class="MsoNormal"><span>1.	A card dealt in error mid-game shall be used as though it were the next card in the shoe.</br></span></p>
+	<p class="MsoNormal"><span>2.	A card drawn in error to a Dealer’s completed hand shall be discarded if the card has been exposed. If the card has not been exposed, the card shall be placed under the lip of the shoe and used as the next card.</br></span></p>
+	<p class="MsoNormal"><span>3.	A card found face up in the shoe shall be used as though it were the next card in the shoe, unless it is the first card of a new game, in this case the card shall be discarded.</br></span></p>
+	<p class="MsoNormal"><span>4.	If due to any circumstances a Joker card or any foreign card is found in the progress of a game, that game shall be void, outcome of all previous games will stand. The cards shall be removed from the table and a new set of cards or a new shoe shall be put into play.</br></span></p>
+	<p class="MsoNormal"><span>5.	If during the initial deal, an error of card placement has occurred, the hand shall be reconstructed if necessary.</br></span></p>
+	<p class="MsoNormal"><span>6.	If during the subsequent deal it is noticed that a hand has been dealt to a playing area without a bet, the cards for that box shall be discarded. If during the initial deal, No.5 shall apply</br></span></p>
+	<p class="MsoNormal"><span>7.	If during the subsequent deal it is noticed that the Dealer has not taken a first card, the player with the hand being decided on at the time may complete his/her hand prior to the Dealer taking a first card, OR, instruct the Dealer to take a first card prior to making further decision. If during the initial deal No.5 shall apply.</br></span></p>
+	<p class="MsoNormal"><span>8.	If during the subsequent deal it is noticed that cards have not been dealt to a playing area with a bet, that bet shall be declared void. If during the initial deal No.5 shall apply.</br></span></p>
+	<p class="MsoNormal"><span>9.	If only one card is dealt to a playing area containing a bet and is detected during the subsequent deal, the player shall have the option of retracting the bet, OR, receiving a second card when called upon to make a decision on that playing area.</br></span></p>
+	<p class="MsoNormal"><span>10.	If a card jam occurs immediately prior to a new hand, or in the middle of the hand, which necessitates the removal of the cards from the machine, the game will continue upon correcting the jam.</br></span></p>
+	<p class="MsoNormal"><span>11.	In the event of a damaged card on a game with a One 2 Six machine present, the card must be replaced prior to dealing a new game.</br></span></p>
+	
+	<p class="MsoNormal"><b><span class="style12">PROTOCOL FOR RESOLVING DISPUTES BETWEEN THE CASINO AND PLAYERS</span></b></p>
+	<p class="MsoNormal"><span>1.	When disputes arise, a supervisor or manager from the relevant gambling management department must be immediately notified for investigation and provide a resolution.</br></span></p>
+	<p class="MsoNormal"><span>2.	The Casino will investigate using available information such as system recordings, interviews, and surveillance footage …to resolve customer disputes according to gambling regulations. </br></span></p>
+	<p class="MsoNormal"><span>3.	All disputes will be handled based on specific game regulations. </br></span></p>
+	<p class="MsoNormal"><span>4.	If a dispute results from gambling equipment malfunction or process errors not caused by the customer, Casino management may: </br></span></p>
+	<p class="MsoNormal"><span>&nbsp;•	Retain related betting or winning credits until investigation completion.</br></span></p>
+	<p class="MsoNormal"><span>&nbsp;•	Turn off related gambling equipment during investigation.</br></span></p>
+	<p class="MsoNormal"><span>&nbsp;•	Guide employees involved in process errors according to Casino HR policies. </br></span></p>
+	<p class="MsoNormal"><span>5.	Management has the authority to make the final decision in any disputes.</br></span></p>
+	<p class="MsoNormal"><span>6.	Players dissatisfied with the Casino Management Board's decision or internal dispute resolution process can escalate disputes to competent authorities or seek resolution through courts or arbitrators in Vietnam.</br></span></p>
+	<p class="MsoNormal"><span></br></span></p>
+ 
+</div>
+</div>
+
+</body>
+</html>

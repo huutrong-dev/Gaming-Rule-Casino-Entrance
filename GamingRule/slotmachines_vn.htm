@@ -1,0 +1,567 @@
+﻿
+
+
+    <!DOCTYPE html>
+<html >
+
+<head>
+
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <!-- <meta name="viewport" content="width=device-width, initial-scale=1"> -->
+	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+    <meta name="description" content="">
+    <meta name="author" content="">
+
+    <title>Gaming Rule</title>
+
+    <!-- Bootstrap Core CSS -->
+    <!-- <link href="bootstrap/css/bootstrap.min.css" rel="stylesheet"> -->
+	<link href="bootstrap/bootstrap.min.css" rel="stylesheet">
+	<link href="bootstrap/fontawesome-free/css/all.min.css" rel="stylesheet" type="text/css">
+
+   
+
+  
+
+    <!-- Custom Fonts -->
+    <link href="bootstrap/font-awesome/css/font-awesome.min.css" rel="stylesheet" type="text/css">
+<!-- <script src="Scripts/jquery-1.4.1.min.js" type="text/javascript"></script> -->
+  <script>
+      document.onselectstart = function () {
+          window.getSelection().removeAllRanges();
+      };
+</script>
+
+    <script>
+
+       var idleTime = 30000;
+	var idleTimer;
+
+	function startIdleTimer() {
+		idleTimer = setTimeout(goHome, idleTime);
+	}
+
+	function resetIdleTimer() {
+		clearTimeout(idleTimer);
+		startIdleTimer();
+	}
+
+	function goHome() {
+		window.location.href = "home.htm";
+	}
+
+	["touchstart","touchmove","click","scroll"].forEach(function(evt){
+		document.addEventListener(evt, resetIdleTimer, true);
+	});
+
+	startIdleTimer();
+            
+      
+    </script>
+ <script>
+	document.addEventListener('gesturestart', function (e) {
+		e.preventDefault();
+	});
+
+	document.addEventListener('touchmove', function (e) {
+    if (e.scale && e.scale !== 1) {
+        e.preventDefault();
+    }
+	}, { passive: false });
+
+	document.addEventListener('dblclick', function(e){
+		e.preventDefault();
+	}, { passive: false });
+</script> 
+</head>
+
+<body style="overflow: -moz-scrollbars-vertical;overflow-x: hidden;">
+<div class="row">
+        <div class="col-sm-12" style="background-color:white">
+              <div class="row"> 
+                  <div class="col-sm-1" style="vertical-align:middle;text-align:left;padding-left:10px">
+                   <a href="Home_vn.htm">  <h1><img src="assets/images/btn_back.png" height=80 /></h1></a>
+                </div>
+                  <div class="col-sm-10 text-center" id="parent-element" style="height:120px;text-align:center; padding-top: 15px;">
+                        <h1 style="color:#6c000a;font-size:80px;font-weight:bold">LUẬT TRÒ CHƠI</h1>
+                </div>
+				
+                  <div class=col-sm-1 style="text-align:right;vertical-align:middle">
+                 
+                </div>
+            </div>
+           
+
+        </div>
+    </div>
+    <link href="assets/main.css" rel="stylesheet" type="text/css" />
+    <style>
+html, body{
+			overflow-y: auto;   
+			overflow-x: hidden; 
+			touch-action: pan-y;
+		}
+table.MsoTableGrid
+	{border:solid windowtext 1.0pt;
+	
+	
+	}
+ p.MsoNormal
+	{margin-top:0in;
+	margin-right:0in;
+	margin-bottom:10.0pt;
+	margin-left:0in;
+	line-height:115%;
+	font-size:20px;
+	
+	}
+	
+  
+        p.MsoListParagraphCxSpFirst
+	{margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.5in;
+	margin-bottom:.0001pt;
+	line-height:115%;
+	font-size:20px;
+	font-family:"Calibri","sans-serif";
+	}
+p.MsoListParagraphCxSpMiddle
+	{margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.5in;
+	margin-bottom:.0001pt;
+	line-height:115%;
+	font-size:20px;
+	font-family:"Calibri","sans-serif";
+	}
+p.MsoListParagraphCxSpLast
+	{margin-top:0in;
+	margin-right:0in;
+	margin-bottom:10.0pt;
+	margin-left:.5in;
+	line-height:115%;
+	font-size:20px;
+	font-family:"Calibri","sans-serif";
+	}
+
+      
+	.style1
+	{
+		color: #FF0000;
+	}
+	
+	.bg-header{
+		background-color: #d1cccc
+	}
+
+      
+    </style>
+<div style="padding:10px">
+
+<div class="game_title">MÁY SLOT</div>
+<div class="game_rule">
+    <p class="MsoNormal">
+        <span class="headline2">CÁCH CHƠI.</span></p>
+    <p class="MsoNormal">
+        <b><span lang="EN-US">
+        <o:p>
+        &nbsp;</o:p></span></b></p>
+    <p class="MsoNormal">
+        <span>C</span><span lang="EN-US">ó vô số biến thể của máy chơi bạc</span><span>,</span><span 
+            lang="EN-US"> nhưng </span><span>cách chơi thì luôn</span><span 
+            lang="EN-US"> tương tự nhau. Một khi bạn biết công dụng của các nút 
+        bấm và cách đọc bảng trả thưởng, bạn sẽ không gặp bất kì rắc rối 
+        nào trong việc chơi các loại máy khác nhau</span><span>.<o:p></o:p></span></p>
+    <p class="MsoNormal">
+        <span>Luôn tự nhớ rằng, cách bạn chơi không tạo ra kết quả hay tỉ lệ 
+        trả thưởng. Nếu bạn thấy một máy chơi bạc khó hiểu, vui lòng hỏi nhân 
+        viên trong khu vực casino, họ sẽ luôn sẵn lòng phục vụ bạn.<o:p></o:p></span></p>
+    <p class="MsoNormal">
+        <b><span lang="EN-US">Các loại nút bấm<o:p></o:p></span></b></p>
+    <p class="MsoNormal">
+        <!--[if gte vml 1]>
+        <v:shapetype id="_x0000_t76" coordsize="21600,21600"
+ o:spt="75" o:preferrelative="t" path="m@4@5l@4@11@9@11@9@5xe" filled="f"
+ stroked="f">
+        <v:stroke joinstyle="miter" xmlns:v="urn:schemas-microsoft-com:vml"/>
+        <v:formulas>
+        <v:f eqn="if lineDrawn pixelLineWidth 0" 
+            xmlns:v="urn:schemas-microsoft-com:vml"/>
+        <v:f eqn="sum @0 1 0" xmlns:v="urn:schemas-microsoft-com:vml"/>
+        <v:f eqn="sum 0 0 @1" xmlns:v="urn:schemas-microsoft-com:vml"/>
+        <v:f eqn="prod @2 1 2" xmlns:v="urn:schemas-microsoft-com:vml"/>
+        <v:f eqn="prod @3 21600 pixelWidth" xmlns:v="urn:schemas-microsoft-com:vml"/>
+        <v:f eqn="prod @3 21600 pixelHeight" xmlns:v="urn:schemas-microsoft-com:vml"/>
+        <v:f eqn="sum @0 0 1" xmlns:v="urn:schemas-microsoft-com:vml"/>
+        <v:f eqn="prod @6 1 2" xmlns:v="urn:schemas-microsoft-com:vml"/>
+        <v:f eqn="prod @7 21600 pixelWidth" xmlns:v="urn:schemas-microsoft-com:vml"/>
+        <v:f eqn="sum @8 21600 0" xmlns:v="urn:schemas-microsoft-com:vml"/>
+        <v:f eqn="prod @7 21600 pixelHeight" xmlns:v="urn:schemas-microsoft-com:vml"/>
+        <v:f eqn="sum @10 21600 0" xmlns:v="urn:schemas-microsoft-com:vml"/>
+        </v:formulas>
+        <v:path o:extrusionok="f" gradientshapeok="t" o:connecttype="rect" 
+            xmlns:v="urn:schemas-microsoft-com:vml"/>
+        <o:lock v:ext="edit" aspectratio="t" 
+            xmlns:o="urn:schemas-microsoft-com:office:office"/>
+        </v:shapetype>
+        <v:shape id="Picture_x0020_18" o:spid="_x0000_s1026" type="#_x0000_t75"
+ alt="Description: Video Slot Diagram" style='position:absolute;margin-left:334.8pt;
+ margin-top:10.75pt;width:192.25pt;height:167.75pt;z-index:251666944;
+ visibility:visible;mso-wrap-style:square;mso-width-percent:0;
+ mso-height-percent:0;mso-wrap-distance-left:9pt;mso-wrap-distance-top:0;
+ mso-wrap-distance-right:9pt;mso-wrap-distance-bottom:0;
+ mso-position-horizontal:absolute;mso-position-horizontal-relative:text;
+ mso-position-vertical:absolute;mso-position-vertical-relative:text;
+ mso-width-percent:0;mso-height-percent:0;mso-width-relative:page;
+ mso-height-relative:page'>
+        <v:imagedata src="file:///C:\Users\TUAN~1.TRA\AppData\Local\Temp\msohtmlclip1\01\clip_image001.gif"
+  o:title="Video Slot Diagram" xmlns:v="urn:schemas-microsoft-com:vml"/>
+        <w:wrap type="square" xmlns:w="urn:schemas-microsoft-com:office:word"/>
+        </v:shape>
+        <![endif]-->
+        </p>
+    <p class="MsoNormal">
+        <span lang="EN-US">Tất cả các máy chơi bài đều có với một loạt các nút bấm khác 
+        nhau</span><span> ở mặt trước</span><span lang="EN-US">. Tất cả các nút bấm này 
+        có cách sử dụng hay tính năng khác nhau. Nhìn chung, chúng được chia thành hai 
+        hàng với ít nhất năm nút bấm ở mỗi hàng, mặc dù số lượng nút bấm thường dao 
+        động trong khoảng năm tới bảy nút</span><span>.</span><span lang="EN-US"><o:p></o:p></span></p>
+    <p class="MsoNormal">
+        <span lang="EN-US">Hàng nút bấm phía sau có xu hướng liên quan tới số <b>credit</b> 
+        bạn muốn cược ở mỗi dòng. Những nút bấm này có số <b>credit</b> nhỏ nhất ở bên 
+        trái tới lớn nhất về bên phải. Ví dụ 1, 2, 5, 10, 20 <b>credit</b> mỗi dòng. 
+        Hàng nút bấm phía sau cũng thường để điều chỉnh tính năng của máy chơi bạc<o:p></o:p></span></p>
+    <p class="MsoNormal">
+        <span lang="EN-US">Hàng nút bấm phía trước bao gồm những nút: số dòng mỗi lượt 
+        quay, mức cược tối đa, nút trả tiền, trong vài trường hợp có nút trợ giúp. 
+        Tính năng của những nút này được giải thích chi tiết như sau:<o:p></o:p></span></p>
+    <div class="card-deck">
+		  <div class="card col-md-4">
+			
+			<img align="left" alt="Description: Video Slot Diagram" 
+            hspace="12" 
+            src="assets/images/all_button_press.png" 
+            v:shapes="Picture_x0020_17" width="100%"/><span lang="EN-US"><o:p></o:p></span>
+			  
+			
+		  </div>
+		  <div class="card col-md-8">
+			<div class="card-body">
+			  <h5 class="card-title text-danger font-weight-bold"><img src="assets/images/1_circle.png" width="20px" class="mr-2"/>CHƠI/QUAY</h5>
+			  <p class="card-text font-weight-normal">Bấm nút này để bắt đầu chơi</p>
+			  
+			  <h5 class="card-title text-danger font-weight-bold"><img src="assets/images/2_circle.png" width="20px" class="mr-2"/>CƯỢC TỐI ĐA</h5>
+			  <p class="card-text font-weight-normal">Chỉ cần bấm nút này, bạn sẽ đặt cược tối đa mỗi lượt chơi</p>
+			  
+			  <h5 class="card-title text-danger font-weight-bold"><img src="assets/images/3_circle.png" width="20px" class="mr-2"/>DÒNG/TUYẾN CHƠI</h5>
+			  <p class="card-text font-weight-normal">Những nút bấm này kiểm soát bao nhiêu dòng/hàng bạn muốn cược mỗi ván</p>
+			  
+			  <h5 class="card-title text-danger font-weight-bold"><img src="assets/images/4_circle.png" width="20px" class="mr-2"/>CHƠI TỰ ĐỘNG</h5>
+			  <p class="card-text font-weight-normal">Bấm nút này hoặc sử dụng miếng Slots pick để máy chạy tự động</p>
+			  
+			  <h5 class="card-title text-danger font-weight-bold"><img src="assets/images/5_circle.png" width="20px" class="mr-2"/>CỘNG DỒN</h5>
+			  <p class="card-text font-weight-normal">Khi ngừng chơi, bấm nút này để cộng dồn tiền thắng cược của lượt chơi cuối vào tổng số tiền bạn có trên máy.</p>
+			  
+			  <h5 class="card-title text-danger font-weight-bold"><img src="assets/images/6_circle.png" width="20px" class="mr-2"/>THÔNG TIN/GIÚP ĐỠ</h5>
+			  <p class="card-text font-weight-normal">Nút bấm này cung cấp them thông tin về luật và các lợi tức khác</p>
+			  
+			  <h5 class="card-title text-danger font-weight-bold"><img src="assets/images/7_circle.png" width="20px" class="mr-2"/>NGỪNG CHƠI</h5>
+			  <p class="card-text font-weight-normal">Bấm nút này để rút tổng số tiền của bạn ra khỏi máy</p>
+			  
+			  <h5 class="card-title text-danger font-weight-bold"><img src="assets/images/8_circle.png" width="20px" class="mr-2"/>CHỌN LỰA KHÁC</h5>
+			  <p class="card-text font-weight-normal">Thay đổi âm thanh, biểu tượng hoặc ngôn ngữ</p>
+		  </div>
+		 </div>
+	</div>
+		 
+    <p class="MsoNormal mt-5">
+        <b><span>Đọc Bảng Trả Thưởng<o:p></o:p></span></b></p>
+    <p class="MsoNormal">
+        <span lang="EN-US">Phần lớn bảng trả thưởng có thể ở một trong ba nơi 
+        sau: ở mặt trước của máy phía trên màn hình, ở tấm bảng phía dưới 
+        màn hình hoặc </span><span>nằm</span><span lang="EN-US"> ngay trên màn 
+        hình. Vui lòng nhấn nút View Payout hoặc nút Help để xem.<o:p></o:p></span></p>
+    <p class="MsoNormal">
+        <span lang="EN-US">Trước khi bắt đầu chơi, bạn nên dành 1-2 phút đọc qua 
+        các thông tin về bảng trả thưởng vì nó sẽ chứa đựng thông tin về 
+        cách trả thưởng của máy, các tính năng thưởng thêm, và các yêu cầu 
+        về việc đặt cược. Nhìn chung bảng trả thưởng tương đối dễ hiểu, nếu 
+        việc thắng Jackpot yêu cầu phải đặt cược tối đa thì bảng trả thưởng 
+        sẽ luôn hiển thị điều này.
+        <o:p>
+        </o:p>
+        </span>
+    </p>
+    <p class="MsoNormal">
+        <b><span>Hướng Dẫn Từng Bước<o:p></o:p></span></b></p>
+    <p class="MsoNormal">
+        <span lang="EN-US">Bước 1: Đọc bảng trả thưởng trước khi làm bất kì 
+        điều gì khác<o:p></o:p></span></p>
+    <p class="MsoNormal">
+        <span lang="EN-US">Bước 2: Cho xu hoặc tiền</span><span> mặt</span><span 
+            lang="EN-US"> vào máy và xác nhận số credit là đúng<o:p></o:p></span></p>
+    <p class="MsoNormal">
+        <span lang="EN-US">Bước 3: Chọn số credit muốn chơi ở mỗi dòng<o:p></o:p></span></p>
+    <p class="MsoNormal">
+        <span lang="EN-US">Bước 4: Chọn số dòng cho mỗi lượt quay<o:p></o:p></span></p>
+    <p class="MsoNormal">
+        <span lang="EN-US">Bước 5: Bắt đâu quay<o:p></o:p></span></p>
+    <p class="MsoNormal">
+        <span lang="EN-US">Bước 6: Bạn sẽ thấy hiển thị rằng bạn thắng hay thua 
+        cược<o:p></o:p></span></p>
+    <p class="MsoNormal">
+        <span lang="EN-US">Bước 7: Quay lại bước 5 và tiếp tục chơi<o:p></o:p></span></p>
+    <p class="MsoNormal">
+        <span lang="EN-US">Bước 8: Nhấn Collect để nhận tiền<o:p></o:p></span></p>
+    <p class="MsoNormal">
+        <span lang="EN-US">Như bạn thấy, chơi máy chơi bạc là một cách rất đễ 
+        để đánh cược vui trong </span><span>casino </span><span lang="EN-US">và có 
+        cơ hội để bước ra như là người chiến thắng chỉ với một chút kĩ năng. 
+        Theo ý kiến của chúng tôi, bước quan trong trọng nhất là bước 1, đọc 
+        kĩ bảng trả thưởng là cần thiết cho mỗi người chơi máy chơi bạc.</span><b><span 
+            lang="EN-US"> </span></b><span lang="EN-US">
+        <o:p>
+        </o:p>
+        </span>
+    </p>
+    <p class="MsoNormal">
+        <span class="headline2" lang="EN-US">TỶ LỆ TRẢ THƯỞNG.</span></p>
+	<p class="MsoNormal">
+        <b><span>Máy Baccarat tự động</span></b></p>
+		&nbsp;&nbsp;&nbsp;&nbsp;☛	Máy Baccarat có thuế:
+		</br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- Người chơi: 1 trả 1
+		</br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- Nhà cái: 20 trả 19
+		</br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- Đôi ở người chơi hoặc nhà cái: 1 trả 11
+		</br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- Hòa: 1 trả 8
+		</br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- Super 6: nếu Nhà cái thắng với 6 điểm: 1 trả 12
+	
+
+		</br></br>&nbsp;&nbsp;&nbsp;&nbsp;☛	Máy Baccrat không thuế::
+		</br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- Người chơi: 1 trả 1
+		</br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- Nhà cái: 1 trả 1, trừ trường hợp nếu nhà cái thắng với 6 điểm, tiền thưởng sẽ bằng 1 nửa số tiền cược.
+		</br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- Đôi ở người chơi hoặc nhà cái: 1 trả 11
+		</br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- Hòa: 1 trả 8
+		</br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- Super 6: nếu Nhà cái thắng với 6 điểm: 1 trả 12
+	
+	</br></br>
+	<p class="MsoNormal">
+        <b><span>Máy Roullete tự động:</span></b></p>
+	   <table border="1" cellpadding="0" cellspacing="0" class="MsoTableGrid">
+        <tr>
+            <td valign="top" width="358" class="bg-header">
+                <p class="MsoNormal">
+                    <b><span lang="EN">Cách cược<o:p></o:p></span></b></p>
+            </td>
+            <td valign="top" width="358" class="bg-header">
+                <p align="right" class="MsoNormal">
+                    <b><span lang="EN">Tỉ lệ trả cược</span></b><span lang="EN"><o:p></o:p></span></p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top" width="358">
+                <p class="MsoNormal">
+                    <span lang="EN">1 số<o:p></o:p></span></p>
+            </td>
+            <td valign="top" width="358">
+                <p align="right" class="MsoNormal">
+                    <span lang="EN">1 trả 35<o:p></o:p></span></p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top" width="358">
+                <p class="MsoNormal">
+                    <span lang="EN">2 số<o:p></o:p></span></p>
+            </td>
+            <td valign="top" width="358">
+                <p align="right" class="MsoNormal">
+                    <span lang="EN">1 trả 17<o:p></o:p></span></p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top" width="358">
+                <p class="MsoNormal">
+                    <span lang="EN">3 số<o:p></o:p></span></p>
+            </td>
+            <td valign="top" width="358">
+                <p align="right" class="MsoNormal">
+                    <span lang="EN">1 trả 11<o:p></o:p></span></p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top" width="358">
+                <p class="MsoNormal">
+                    <span lang="EN">4 số<o:p></o:p></span></p>
+            </td>
+            <td valign="top" width="358">
+                <p align="right" class="MsoNormal">
+                    <span lang="EN">1 trả 8<o:p></o:p></span></p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top" width="358">
+                <p class="MsoNormal">
+                    <span lang="EN">6 số<o:p></o:p></span></p>
+            </td>
+            <td valign="top" width="358">
+                <p align="right" class="MsoNormal">
+                    <span lang="EN">1 trả 5<o:p></o:p></span></p>
+            </td>
+        </tr>
+		<tr>
+            <td valign="top" width="358">
+                <p class="MsoNormal">
+                    <span lang="EN">Cột (cột 12 số)<o:p></o:p></span></p>
+            </td>
+            <td valign="top" width="358">
+                <p align="right" class="MsoNormal">
+                    <span lang="EN">1 trả 2<o:p></o:p></span></p>
+            </td>
+        </tr>
+		<tr>
+            <td valign="top" width="358">
+                <p class="MsoNormal">
+                    <span lang="EN">Tá (nhóm 12 số)<o:p></o:p></span></p>
+            </td>
+            <td valign="top" width="358">
+                <p align="right" class="MsoNormal">
+                    <span lang="EN">1 trả 2<o:p></o:p></span></p>
+            </td>
+        </tr>
+		<tr>
+            <td valign="top" width="358">
+                <p class="MsoNormal">
+                    <span lang="EN">Đỏ<o:p></o:p></span></p>
+            </td>
+            <td valign="top" width="358">
+                <p align="right" class="MsoNormal">
+                    <span lang="EN">1 trả 1<o:p></o:p></span></p>
+            </td>
+        </tr>
+		<tr>
+            <td valign="top" width="358">
+                <p class="MsoNormal">
+                    <span lang="EN">Đen<o:p></o:p></span></p>
+            </td>
+            <td valign="top" width="358">
+                <p align="right" class="MsoNormal">
+                    <span lang="EN">1 trả 1<o:p></o:p></span></p>
+            </td>
+        </tr>
+		<tr>
+            <td valign="top" width="358">
+                <p class="MsoNormal">
+                    <span lang="EN">Lẻ<o:p></o:p></span></p>
+            </td>
+            <td valign="top" width="358">
+                <p align="right" class="MsoNormal">
+                    <span lang="EN">1 trả 1<o:p></o:p></span></p>
+            </td>
+        </tr>
+		<tr>
+            <td valign="top" width="358">
+                <p class="MsoNormal">
+                    <span lang="EN">Chẵn<o:p></o:p></span></p>
+            </td>
+            <td valign="top" width="358">
+                <p align="right" class="MsoNormal">
+                    <span lang="EN">1 trả 1<o:p></o:p></span></p>
+            </td>
+        </tr>
+		<tr>
+            <td valign="top" width="358">
+                <p class="MsoNormal">
+                    <span lang="EN">Lớn 19-36<o:p></o:p></span></p>
+            </td>
+            <td valign="top" width="358">
+                <p align="right" class="MsoNormal">
+                    <span lang="EN">1 trả 1<o:p></o:p></span></p>
+            </td>
+        </tr>
+		<tr>
+            <td valign="top" width="358">
+                <p class="MsoNormal">
+                    <span lang="EN">Nhỏ 1-18<o:p></o:p></span></p>
+            </td>
+            <td valign="top" width="358">
+                <p align="right" class="MsoNormal">
+                    <span lang="EN">1 trả 1<o:p></o:p></span></p>
+            </td>
+        </tr>
+    </table>
+	
+	</br></br>
+	<p class="MsoNormal">
+        <b><span>Những máy trò chơi tự động có thưởng khác: :</span></b></p>
+	<p class="MsoNormal">
+        <span lang="EN-US">-	Có rất nhiều loại máy chơi tự động có thưởng (EGM), nhưng hầu hết cách chơi và cách thức trả thưởng đều tương đồng. <o:p></o:p></span></p>
+	<p class="MsoNormal">
+        <span lang="EN-US">-	Máy trò chơi tự động có thưởng sẽ quy ước bằng điểm, điểm thưởng sẽ được tính tự động trên máy dựa vào những sự kết hợp của các biểu tượng xuất hiện trên hàng trúng thưởng. Sau khi vòng quay dừng lại, nếu người chơi đạt được các điều kiện tương ứng với bảng trả thưởng được quy định trên máy thì sẽ nhận được phần thưởng tương ứng. <o:p></o:p></span></p>
+	</br>
+	• 	Ví dụ về bảng trả thưởng trên máy trò chơi tự động có thưởng:  
+	  <p class="MsoNormal">
+        <img height="350" 
+            src="assets/images/slot_auto_win.png" 
+            width="661" style="text-align: center" />
+			<p>
+	</br>
+	<span>(nếu sau khi kết thúc vòng quay, người chơi đạt được 5 con bọ thì số điểm nhận được là 750)</span>
+	
+	<p class="MsoNormal">
+        <span class="headline2">PHƯƠNG THỨC TRẢ THƯỞNG</span></p>
+    <p class="MsoNormal">
+        <span lang="EN-US">- Người chơi sẽ trực tiếp lấy vé được in ra từ máy trò chơi tự động và đổi ra tiền mặt tại quầy thu ngân của Casino.<o:p></o:p></span></p>
+
+	
+	<p class="MsoNormal">
+        <span class="headline2">XỬ LÝ CÁC VẤN ĐỀ BẤT THƯỜNG KHI KHÁCH CHƠI SLOTS </span></p>
+    <p class="MsoNormal"><span lang="EN-US">&nbsp;&nbsp;1.	Chỉ có khách mang hộ chiếu nước ngoài (là người nước ngoài hoặc Việt kiều) có độ tuổi từ 18 trở lên mới được phép tham gia giải trí tại khu vực trò chơi có thưởng theo quy định.<o:p></o:p></span></p>
+    <p class="MsoNormal"><span lang="EN-US">&nbsp;&nbsp;2.	Ban Quản Lý có quyền từ chối cho khách vào khu vực trò chơi có thưởng của Casino mà không cần phải giải thích lý do.<o:p></o:p></span></p>
+	<p class="MsoNormal"><span lang="EN-US">&nbsp;&nbsp;3.	Nhằm đảm bảo một không gian an toàn, riêng tư và thoải mái cho tất cả khách hàng trong khu vực trò chơi có thưởng, Ban Quản Lý có quyền mời ra hoặc từ chối cho vào khu vực trò chơi có thưởng đối với những khách có hành vi như  sau:<o:p></o:p></span></p>
+	<p class="MsoNormal"><span lang="EN-US">&nbsp;&nbsp;&nbsp;a)	Có hành vi mất kiểm soát và gây mất trật tự tại khu vực trò chơi điện tử có thưởng.<o:p></o:p></span></p>
+	<p class="MsoNormal"><span lang="EN-US">&nbsp;&nbsp;&nbsp;b)	Mang theo vũ khí các loại, các đồ vật gây nguy hiểm, ma tuý hay các loại chất kích thích mà nhà nước cấm sử dụng.<o:p></o:p></span></p>
+	<p class="MsoNormal"><span lang="EN-US">&nbsp;&nbsp;&nbsp;c)	Sử dụng các loại thiết bị ghi hình hay bất kỳ thiết bị nào có chức năng tương tự trong khu vực trò chơi điện tử có thưởng.<o:p></o:p></span></p>
+	<p class="MsoNormal"><span lang="EN-US">&nbsp;&nbsp;4.	Nhân viên bảo vệ có quyền yêu cầu kiểm tra túi xách của khách hàng.<o:p></o:p></span></p>
+	<p class="MsoNormal"><span lang="EN-US">&nbsp;&nbsp;5.	Ban Quản Lý không chịu trách nhiệm về mọi sự mất mát hay hư hỏng vật dụng cá nhân của quý khách.<o:p></o:p></span></p>
+	<p class="MsoNormal"><span lang="EN-US">&nbsp;&nbsp;6.	Ban Quản Lý có quyền tạm ngưng hoạt động bất kỳ máy trò chơi nào tại bất kỳ thời điểm nào cho mục đích sửa chữa hay do sự cố kỹ thuật. Trước khi việc sửa chữa và bảo trì hoàn tất, các máy này sẽ không được đưa vào hoạt động kinh doanh.<o:p></o:p></span></p>
+	<p class="MsoNormal"><span lang="EN-US">&nbsp;&nbsp;7.	Trường hợp lỗi do kỹ thuật của máy trò chơi, hoặc do sự nhầm lẫn của nhân viên giao dịch của Casino dẫn đến việc trả thưởng nhiều hơn mức trả thưởng ấn định trong máy, khách sẽ phải hoàn trả lại số tiền thưởng vượt mức đó cho Casino khi được Ban Quản Lý yêu cầu.<o:p></o:p></span></p>
+	<p class="MsoNormal"><span lang="EN-US">&nbsp;&nbsp;8.	Casino không có trách nhiệm chi trả tiền thưởng cho các trường hợp trúng thưởng do máy trò chơi bị lỗi kỹ thuật. Trường hợp máy trò chơi bị lỗi thì toàn bộ số tiền trứng thưởng sẽ được huỷ bỏ và không được chi trả.<o:p></o:p></span></p>
+	<p class="MsoNormal"><span lang="EN-US">&nbsp;&nbsp;9.	Ban Quản Lý không có trách nhiện bồi hoàn trong trường hợp máy trò chơi bị mất điểm do các nguyên nhân như bị treo máy do cúp điện, lỗi do bản thân khách, hay bất cứ nguyên nhân nào khác ngoài tầm kiểm soát.<o:p></o:p></span></p>
+	<p class="MsoNormal"><span lang="EN-US">&nbsp;&nbsp;10.	Trong trường hợp máy đã được giữ chỗ, nhưng nếu khách đã rời máy và không quay lại từ một tiếng đồng hồ trở lên (dù đã báo trước với nhân viên), Ban Quản Lý vẫn có quyền xuất toàn bộ số điểm còn lại trong máy (nếu có) và quy đổi thành tiền mặt. Số tiền này sẽ được giữ tại quầy Thu ngân để hoàn lại cho khách khi quay lại, sau đó khách hàng khác sẽ được quyền sử dụng máy đó.<o:p></o:p></span></p>
+	<p class="MsoNormal"><span lang="EN-US">&nbsp;&nbsp;11.	Ban Quản Lý có quyền sở hữu các khoản tiền mặt hay điểm thưởng tại bất kỳ máy trò chơi nào không có khác đang chơi. Trường hợp có khách đến đòi nhận lại các điểm thưởng này, Ban Quản Lý có toàn quyền xác nhận và quyết định ai là chủ sở hữu của số điểm thưởng đó.<o:p></o:p></span></p>
+	<p class="MsoNormal"><span lang="EN-US">&nbsp;&nbsp;12.	Mọi hoạt động gian lận đều được xem là vi phạm pháp luật và người vi phạm sẽ bị xử lý theo pháp luật Việt Nam.<o:p></o:p></span></p>
+	<p class="MsoNormal"><span lang="EN-US">&nbsp;&nbsp;13.	Ban Quản Lý có quyền thay đổi giờ hoạt động của Casino tại bất kỳ thời điểm nào.<o:p></o:p></span></p>
+	<p class="MsoNormal"><span lang="EN-US">&nbsp;&nbsp;14.	Ban Quản Lý có quyền sửa đổi, thêm vào hoặc huỷ bỏ bất kỳ điều khoản nào trong bản nội quy này mà không cần thông báo trước.<o:p></o:p></span></p>
+	<p class="MsoNormal"><span lang="EN-US">&nbsp;&nbsp;15.	Mọi trường hợp phát sinh có liên quan đến hoạt động của máy trò chơi điện tử có thưởng mà chưa được đề cập trong bản nội quy này, Ban Quản Lý sẽ là người đưa ra quyết định.<o:p></o:p></span></p>
+	<p class="MsoNormal"><span lang="EN-US">&nbsp;&nbsp;16.	Tất cả khách tham gia tại khu vực trò chơi điện tử có thưởng Hồ Tràm Casino phải tuân thủ tất cả điều khoản của bản nội quy này.<o:p></o:p></span></p>
+	<p class="MsoNormal"><span lang="EN-US">&nbsp;&nbsp;17.	Bảng giá từng phần máy Slots sau khi cố tình phá hủy như sau:<o:p></o:p></span></p>
+		
+		<div style="margin-top: 10; width: 100%; float: right; padding-left: 10%">
+			<img align="left" alt="Description: Video Slot Diagram" height="700" 
+            hspace="12" 
+            src="assets/images/destruction.png" 
+            v:shapes="Picture_x0020_17" width="80%" />
+		</div>
+		
+	</br></br>	
+	<span lang="EN-US" class="headline2">CƠ CHẾ XỬ LÝ TRANH CHẤP KHI CÓ SỰ KHÔNG THỐNG NHẤT GIỮA DOANH NGHIỆP VÀ NGƯỜI CHƠI</span>
+	</br></br>
+	<span>1.	Khi có tranh chấp phát sinh, một Giám Sát Viên hoặc cấp trên của bộ phận điều hành đánh bạc liên quan của Casino phải được thông báo ngay lập tức để tiến hành điều tra tranh chấp và đưa ra cách giải quyết tranh chấp.  </span>
+	</br></br><span>2.	Casino sẽ, thông qua việc điều tra dựa trên các thông tin đã có, thực hiện các công việc như ghi chép hệ thống, dữ liệu máy, phỏng vấn các bên có liên quan, xem lại ghi hình giám sát… để giải quyết tranh chấp của khách hàng theo các quy tắc đánh bạc và các quy định của luật và quy chế về đánh bạc. </span>
+	</br></br><span>3.	Tất cả các tranh chấp sẽ được xử lý dựa trên quy định cụ thể của từng trò chơi.</span>
+	</br></br><span>4.	Nếu tranh chấp được xác định do nguyên nhân từ một sự cố thiết bị đánh bạc hoặc lỗi quy trình không do khách hàng, ban điều hành Casino sẽ thực hiện những hành động như sau để giải quyết tranh chấp:</span>
+	</br></br><span>&nbsp;&nbsp;a.	Casino có thể giữ lại toàn bộ khoản tín dụng đặt cược và/hoặc khoản tín dụng thắng có liên quan và gắn liền với tranh chấp hoặc sự cố thiết bị một cách không hạn định và cho đến khi cuộc điều tra hoàn tất và tính hợp pháp của lần thắng được xác minh một cách hợp lý;</span>
+	</br></br><span>&nbsp;&nbsp;b.	Thiết bị đánh bạc liên quan được tắt trong khi điều tra; hoặc </span>
+	</br></br><span>&nbsp;&nbsp;c.	Nhân viên liên quan đến lỗi quy trình sẽ được hướng dẫn theo các quy trình và chính sách do Phòng Nhân Sự của Casino quy định.</span>
+	</br></br><span>5.	Ban quản lý có quyền đưa ra quyết định cuối cùng nếu có bất kỳ tranh chấp nào. </span>
+	</br></br><span>6.	Trường hợp người chơi không hài lòng với quyết định của Ban Điều Hành casino và toàn bộ quy trình nội bộ để giải quyết tranh chấp đều không đưa đến kết quả như mong muốn, người chơi luôn có thể đưa tranh chấp ra giải quyết bởi một cơ quan có thẩm quyền giải quyết tranh chấp có, nếu có, hoặc, đưa ra giải quyết chung cuộc bởi các tòa án hoặc trọng tài có thẩm quyền tại Việt Nam.</span>
+
+	
+		</div>
+</div>
+</div>
+</body>
+</html>

@@ -1,0 +1,56 @@
+<html>
+<head>
+    <title></title>
+   
+
+</head>
+<body>
+
+   <div id="adsda" style="position:fixed;top:0px;left:0px;right:0px;height:607px;overflow:hidden">
+
+
+   <OBJECT classid="clsid:9BE31822-FDAD-461B-AD51-BE1D1C159921"
+     codebase="http://downloads.videolan.org/pub/videolan/vlc/latest/win32/axvlc.cab"
+     width="1080" height="607" id="vlcplayer" events="True">
+ 
+   <param name="windowless" value="True" />
+   <param name="ShowDisplay" value="True" />
+   <param name="AutoLoop" value="True" />
+   <param name="AutoPlay" value="True" />
+   <param name="allowfullscreen" value="false" />
+   <param name="controls" value="false" />
+     <param name="toolbar" value="false" />
+   <param name="aspectRatio" value="16:9" />
+   <embed id="vlcplayer" windowless="true" aspectRatio="16:9" allowfullscreen="false" toolbar="false" controls="false" type="application/x-google-vlc-plugin" version="VideoLAN.VLCPlugin.2" autoplay="yes" loop="yes" width="1080" height="607"></embed>
+     
+</OBJECT>
+
+</div>
+ <div style="position:fixed;top:607px;left:0px;right:0px;bottom:0px;">
+<iframe src="Home.htm" frameborder=0 scrolling=auto width=100% height=100%>
+</iframe>
+</div>
+
+<script type="text/javascript" language="javascript">
+    var vlc = document.getElementById("vlcplayer");
+    alert("Page load successful!");
+    player("udp://@236.1.1.0:1234");
+    function player(vid) {
+        try {
+            var options = new Array(":aspect-ratio=16:10,:no-mouse-events");
+            var id = vlc.playlist.add(vid, 'Video', options);
+            vlc.video.aspectRatio = "16:9";
+            vlc.playlist.playItem(id);
+            vlc.video.fullscreen = false;
+
+        }
+        catch (ex) {
+            alert(ex);
+        }
+    }
+    function mute() {
+        vlc.audio.toggleMute();
+    }
+  </script>
+</body>
+</html>

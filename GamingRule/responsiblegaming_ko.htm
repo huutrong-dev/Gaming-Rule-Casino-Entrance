@@ -1,0 +1,339 @@
+﻿
+
+
+    <!DOCTYPE html>
+<html >
+
+<head>
+
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <!-- <meta name="viewport" content="width=device-width, initial-scale=1"> -->
+	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+    <meta name="description" content="">
+    <meta name="author" content="">
+
+    <title>게임 규칙</title>
+
+    <!-- Bootstrap Core CSS -->
+    <link href="bootstrap/css/bootstrap.min.css" rel="stylesheet">
+
+   
+
+  
+
+    <!-- Custom Fonts -->
+    <link href="bootstrap/font-awesome/css/font-awesome.min.css" rel="stylesheet" type="text/css">
+<!-- <script src="Scripts/jquery-1.4.1.min.js" type="text/javascript"></script> -->
+  <script>
+      document.onselectstart = function () {
+          window.getSelection().removeAllRanges();
+      };
+</script>
+
+    <script>
+
+        var idleTime = 30000;
+	var idleTimer;
+
+	function startIdleTimer() {
+		idleTimer = setTimeout(goHome, idleTime);
+	}
+
+	function resetIdleTimer() {
+		clearTimeout(idleTimer);
+		startIdleTimer();
+	}
+
+	function goHome() {
+		window.location.href = "home.htm";
+	}
+
+	["touchstart","touchmove","click","scroll"].forEach(function(evt){
+		document.addEventListener(evt, resetIdleTimer, true);
+	});
+
+	startIdleTimer();
+            
+      
+    </script>
+<script>
+	document.addEventListener('gesturestart', function (e) {
+		e.preventDefault();
+	});
+
+	document.addEventListener('touchmove', function (e) {
+		if (e.scale !== 1) { e.preventDefault(); }
+	}, { passive: false });
+
+	document.addEventListener('dblclick', function(e){
+		e.preventDefault();
+	}, { passive: false });
+</script>
+  
+</head>
+
+<body style="overflow: -moz-scrollbars-vertical;overflow-x: hidden;">
+<div class=row>
+        <div class="col-sm-12" style="background-color:white">
+              <div class=row"> 
+                  <div class="col-sm-1" style="vertical-align:middle;text-align:left;padding-left:10px">
+                   <a href="Home_ko.htm">  <h1><img src="assets/images/btn_back.png" height=80 /></h1></a>
+                </div>
+                  <div class="col-sm-10" id="parent-element" style="height:120px;text-align:center">
+                      <h1 style="color:#6c000a;font-size:85px;font-weight:bold">게임 규칙</h1>
+                </div>
+                  <div class=col-sm-1 style="text-align:right;vertical-align:middle">
+                 
+                </div>
+            </div>
+           
+
+        </div>
+    </div>
+    <link href="assets/main.css" rel="stylesheet" type="text/css" />
+    <style>
+html, body{
+			overflow:hidden;
+			touch-action: manipulation;
+		}
+.game_rule{
+			width:100%;
+			margin-top:-80px;
+			display:flex;
+			justify-content:center;
+			align-items:center;
+			padding:20px;
+			box-sizing:border-box;
+		}
+
+		.game_rule img{
+			max-width:100%;
+			max-height:auto;
+			object-fit:contain;
+		}
+table.MsoTableGrid
+	{border:solid windowtext 1.0pt;
+	
+	
+	}
+ p.MsoNormal
+	{margin-top:0in;
+	margin-right:0in;
+	margin-bottom:10.0pt;
+	margin-left:0in;
+
+	font-size:20px;
+	
+	}
+	
+  
+        p.MsoListParagraphCxSpFirst
+	{margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.5in;
+	margin-bottom:.0001pt;
+	line-height:115%;
+	font-size:20px;
+	font-family:"Calibri","sans-serif";
+	}
+p.MsoListParagraphCxSpMiddle
+	{margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.5in;
+	margin-bottom:.0001pt;
+	line-height:115%;
+	font-size:20px;
+	font-family:"Calibri","sans-serif";
+	}
+p.MsoListParagraphCxSpLast
+	{margin-top:0in;
+	margin-right:0in;
+	margin-bottom:10.0pt;
+	margin-left:.5in;
+	line-height:115%;
+	font-size:20px;
+	font-family:"Calibri","sans-serif";
+	}
+
+      
+        .style3
+        {
+            text-indent: -9.0pt;
+            line-height: 115%;
+            font-size: 20px;
+            font-family: Calibri, sans-serif;
+            margin-left: .5in;
+            margin-right: 0in;
+            margin-top: 0in;
+            margin-bottom: 10.0pt;
+        }
+        .style4
+        {
+            color: #FF0000;
+        }
+
+      
+    </style>
+<div style="padding:10px">
+
+<div class="game_title">책임도박</div>
+<div class="game_rule">
+	<img src="assets/images/RG_ko.jpg" alt="responsible gaming">
+<!-- <table width=100%> -->
+    <!-- <tr> -->
+        <!-- <td style="width:30%; border:3px solid black;padding:10px;vertical-align:top"> -->
+            <!-- <p class="MsoNormal"> -->
+                <!-- <span class="headline2" lang="EN-US">Grand Ho Tram이 책임도박을 지지하는 이유는?</span><span lang="EN-US"><o:p></o:p></span></p> -->
+            <!-- <p class="MsoNormal"> -->
+                <!-- <b><span lang="EN-US"><o:p>&nbsp;</o:p></span></b></p> -->
+                <!-- <![if !supportLists]><span>•&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><![endif]> -->
+                <!-- <span>기업의 사회적 책임<o:p></o:p></span></p> -->
+            <!-- <p class="MsoNormal"> -->
+                <!-- <![if !supportLists]><span lang="EN-US">•<span>&nbsp;&nbsp;&nbsp;&nbsp; </span> -->
+                <!-- </span><![endif]><span>&nbsp;</span><span lang="EN-US">신의성실 의무<span lang="EN-US"><o:p></o:p></span></p> -->
+            <!-- <p class="MsoNormal"> -->
+                <!-- <![if !supportLists]><span lang="EN-US">•<span>&nbsp;&nbsp;&nbsp;&nbsp; </span> -->
+                <!-- </span><![endif]><span lang="EN-US"><span>&nbsp;</span>고객 서비스 개선<o:p></o:p></span></p> -->
+            <!-- <p class="MsoNormal"> -->
+                <!-- <span lang="EN-US"><o:p>&nbsp;</o:p></span></p> -->
+				
+            <!-- <p class="MsoNormal"> -->
+                <!-- <span class="headline2" lang="EN-US">Grand Ho Tram은 어떤 방식으로 책임도박을 지지하는가?<o:p></o:p></span></p> -->
+			<!-- <p class="MsoNormal"> -->
+                <!-- <b><span lang="EN-US"><o:p>&nbsp;</o:p></span></b></p> -->
+            <!-- <p class="MsoNormal"> -->
+                <!-- <span lang="EN-US">고객 안내문: 카지노 모든 출입구에 고객 안내문 게시.<o:p></o:p></span></p> -->
+				<!-- <span lang="EN-US">고객 담보: 카지노 입구에 포스터 게시 및 안내책자 비치.<o:p></o:p></span></p> -->
+				<!-- <span lang="EN-US">미성년자 보호: 모든 카지노 이용객에게 안전한 환경을 제공하고 고객들이 레조트 안팎에서 미성년자를 혼자 있게 하지 않도록 한다.<o:p></o:p></span></p> -->
+				<!-- <span lang="EN-US">미성년자 게임 및 음주 금지: 18세 미만 미성년자는 카지노에 출입하거나 술을 구매하거나 마시는 것이 엄격히 금지된다.<o:p></o:p></span></p> -->
+				<!-- <span lang="EN-US">자발적 출입제한: 자발적 출입제한이란 고객이 문제도박으로 인해 카지노에게 일정 기간 동안 자신의 출입을 제한해 달라고 요청하는 것을 말한다.<o:p></o:p></span></p> -->
+
+        <!-- </td> -->
+		
+        <!-- <td style="width:30%; border:3px solid black;padding:10px;vertical-align:top"> -->
+            <!-- <p class="MsoNormal"> -->
+                <!-- <span class="headline2" lang="EN-US">책임도박이란 무엇인가?<o:p></o:p></span> -->
+            <!-- </p> -->
+            <!-- <p class="MsoNormal"> -->
+                <!-- <b><u><span lang="EN-US">개인적 차원</span></u></b><span lang="EN-US"><o:p></o:p></span></p> -->
+            <!-- <p class="MsoNormal"> -->
+                <!-- <span lang="EN-US">책임도박이란 각 개인이 각자의 개인적 상황에 기초하여 합리적이고 이성적인 선택을 행사하는 것을 말한다.</span><span>.<o:p></o:p></span></p> -->
+            <!-- <p class="MsoNormal"> -->
+                <!-- <b><u><span>업계의 관점</span></u></b><span><o:p></o:p></span></p> -->
+            <!-- <p class="MsoNormal"> -->
+                <!-- <span>책임도박이란 도박으로 발생할 수 있는 피해를 예방하고 경감할 수 있는 방침과 관행을 수립하는 것을 말한다.<o:p></o:p></span></p> -->
+            <!-- <p class="MsoNormal"> -->
+                <!-- <span><o:p>&nbsp;</o:p></span></p> -->
+            <!-- <p class="MsoNormal"> -->
+                <!-- <span class="headline2">책임도박을 위한 주요 요소<o:p></o:p></span></p> -->
+            <!-- <p class="MsoNormal"> -->
+                <!-- <span><o:p>&nbsp;</o:p></span></p> -->
+            <!-- <p class="style3" style="mso-add-space: auto; mso-list: l0 level1 lfo1"> -->
+                <!-- <![if !supportLists]><span lang="EN-US">·<span>&nbsp;&nbsp; </span></span><![endif]> -->
+                <!-- <span lang="EN-US">게임은 여타의 형태의 유흥과 마찬가지로 일정 기간에 일정 금액만 지출하는 것에 국한해야 한다.</span><span>.</span><span  -->
+                    <!-- lang="EN-US"><o:p></o:p></span></p> -->
+            <!-- <p class="MsoNormal"> -->
+                <!-- <span lang="EN-US"><o:p>&nbsp;</o:p></span></p> -->
+            <!-- <p class="style3" style="mso-add-space: auto; mso-list: l0 level1 lfo1"> -->
+                <!-- <![if !supportLists]><span lang="EN-US">·<span>&nbsp;&nbsp; </span></span><![endif]> -->
+                <!-- <span lang="EN-US">플레이하기 전에 자신이 쓸 수 있는 시간과 돈을 정한다.</span><span>.</span><span lang="EN-US"><o:p></o:p></span></p> -->
+            <!-- <p class="MsoNormal"> -->
+                <!-- <span lang="EN-US"><o:p>&nbsp;</o:p></span></p> -->
+            <!-- <p class="style3" style="mso-add-space: auto; mso-list: l0 level1 lfo1"> -->
+                <!-- <![if !supportLists]><span lang="EN-US">·<span>&nbsp;&nbsp; </span></span><![endif]> -->
+                <!-- <span lang="EN-US">예산을 설정하고 이를 엄수한다. 정해진 한도 내에서만 플레이한다. “베팅은 감정이 아닌 이성으로 해야 한다.(Bet with your head, not over it!)”</span><span lang="EN-US"><o:p></o:p></span></p> -->
+            <!-- <p class="MsoNormal"> -->
+                <!-- <span lang="EN-US"><o:p>&nbsp;</o:p></span></p> -->
+            <!-- <p class="style3" style="mso-add-space: auto; mso-list: l0 level1 lfo1"> -->
+                <!-- <![if !supportLists]><span lang="EN-US">·<span>&nbsp;&nbsp; </span></span><![endif]> -->
+                <!-- <span lang="EN-US">손실에 집착하지 말아야 한다. 손실은 유흥을 위한 비용으로 인정해야 한다.</span><span>.</span><span lang="EN-US"><o:p></o:p></span></p> -->
+            <!-- <p class="MsoNormal"> -->
+                <!-- <span lang="EN-US"><o:p>&nbsp;</o:p></span></p> -->
+            <!-- <p class="style3" style="mso-add-space: auto; mso-list: l0 level1 lfo1"> -->
+                <!-- <![if !supportLists]><span lang="EN-US">·<span>&nbsp;&nbsp; </span></span><![endif]> -->
+                <!-- <span lang="EN-US">생활비를 게임에 사용하거나 돈을 빌려 게임해서는 안된다. 잃어도 버틸 수 있는 범위 내에서만 지출해야 한다.</span><span>.</span><span  -->
+                    <!-- lang="EN-US"><o:p></o:p></span></p> -->
+            <!-- <p class="MsoNormal"> -->
+                <!-- <span lang="EN-US"><o:p>&nbsp;</o:p></span></p> -->
+            <!-- <p class="style3" style="mso-add-space: auto; mso-list: l0 level1 lfo1"> -->
+                <!-- <![if !supportLists]><span lang="EN-US">·<span>&nbsp;&nbsp; </span></span><![endif]> -->
+                <!-- <span lang="EN-US">플레이 할 때는 되도록 자주 휴식시간을 갖는다.<o:p></o:p></span></p> -->
+        <!-- </td> -->
+        <!-- <td style="width:30%; border:3px solid black;padding:10px;vertical-align:top"> -->
+            <!-- <p class="MsoNormal"> -->
+                <!-- <b><span class="style4" lang="EN-US">문제도박의 징후<o:p></o:p></span></b></p> -->
+            <!-- <p class="MsoListParagraphCxSpFirst"> -->
+                <!-- <![if !supportLists]><span>·&nbsp;&nbsp; </span><![endif]><span>다른 사람들에게 자신의 도박행위 은폐<o:p></o:p></span></p> -->
+            <!-- <p class="MsoListParagraphCxSpMiddle"> -->
+                <!-- <span><o:p>&nbsp;</o:p></span></p> -->
+            <!-- <p class="MsoListParagraphCxSpLast"> -->
+                <!-- <![if !supportLists]><span>·&nbsp;&nbsp; </span><![endif]><span>도박으로 인한 관계 단절이나 약속의 파기 위험<o:p></o:p></span></p> -->
+            <!-- <p class="MsoNormal"> -->
+                <!-- <span><o:p>&nbsp;</o:p></span></p> -->
+            <!-- <p class="style3" style="mso-add-space: auto; mso-list: l0 level1 lfo1"> -->
+                <!-- <![if !supportLists]><span>·&nbsp;&nbsp; </span><![endif]><span>자신이 감당할 수 있는 범위보다 더 많은 시간과 돈을 사용<o:p></o:p></span></p> -->
+            <!-- <p class="MsoNormal"> -->
+                <!-- <span><o:p>&nbsp;</o:p></span></p> -->
+            <!-- <p class="style3" style="mso-add-space: auto; mso-list: l0 level1 lfo1"> -->
+                <!-- <![if !supportLists]><span>·&nbsp;&nbsp; </span><![endif]><span>도박 빚 차용<o:p></o:p></span></p> -->
+            <!-- <p class="MsoNormal"> -->
+                <!-- <span><o:p>&nbsp;</o:p></span></p> -->
+            <!-- <p class="style3" style="mso-add-space: auto; mso-list: l0 level1 lfo1"> -->
+                <!-- <![if !supportLists]><span>·&nbsp;&nbsp; </span><![endif]><span>손실 만회 시도<o:p></o:p></span></p> -->
+            <!-- <p class="MsoNormal"> -->
+                <!-- <span><o:p>&nbsp;</o:p></span></p> -->
+            <!-- <p class="style3" style="mso-add-space: auto; mso-list: l0 level1 lfo1"> -->
+                <!-- <![if !supportLists]><span>·&nbsp;&nbsp; </span><![endif]><span>도박 자금 마련을 위한 불법적 행위 (위조, 사기, 절도)를 생각하거나 자행<o:p></o:p></span></p> -->
+            <!-- <p class="MsoNormal"> -->
+                <!-- <span><o:p>&nbsp;</o:p></span></p> -->
+            <!-- <p class="style3" style="mso-add-space: auto; mso-list: l0 level1 lfo1"> -->
+                <!-- <![if !supportLists]><span lang="EN-US">·<span>&nbsp;&nbsp; </span></span><![endif]> -->
+                <!-- <span lang="EN-US">도박으로 인한 불면증<o:p></o:p></span></p> -->
+            <!-- <p class="MsoNormal"> -->
+                <!-- <span lang="EN-US"><o:p>&nbsp;</o:p></span></p> -->
+            <!-- <p class="style3" style="mso-add-space: auto; mso-list: l0 level1 lfo1"> -->
+                <!-- <![if !supportLists]><span lang="EN-US">·<span>&nbsp;&nbsp; </span></span><![endif]> -->
+                <!-- <span lang="EN-US">도박으로 인한 자해나 자살 충동</span><span>.</span><span lang="EN-US"><o:p></o:p></span></p> -->
+            <!-- <p class="MsoNormal"> -->
+                <!-- <span lang="EN-US"><o:p>&nbsp;</o:p></span></p> -->
+            <!-- <p class="style3" style="mso-add-space: auto; mso-list: l0 level1 lfo1"> -->
+                <!-- <![if !supportLists]><span lang="EN-US">·<span>&nbsp;&nbsp; </span></span><![endif]> -->
+                <!-- <span lang="EN-US">채무 변재를 위한 자금 마련을 위한 도박</span><span>.</span><span lang="EN-US"><o:p></o:p></span></p> -->
+            <!-- <p class="MsoNormal"> -->
+                <!-- <span lang="EN-US"><o:p>&nbsp;</o:p></span></p> -->
+            <!-- <p class="style3" style="mso-add-space: auto; mso-list: l0 level1 lfo1"> -->
+                <!-- <![if !supportLists]><span lang="EN-US">·<span>&nbsp;&nbsp; </span></span><![endif]> -->
+                <!-- <span>도박을 줄이거나 끊으려고 여러 번 시도했으나 실패<o:p></o:p></span></p> -->
+            <!-- <p class="MsoNormal"> -->
+                <!-- <span lang="EN-US"><o:p>&nbsp;</o:p></span></p> -->
+            <!-- <p class="MsoNormal"> -->
+                <!-- <b><span class="style4" lang="EN-US">문제도박의 부작용<o:p></o:p></span></b></p> -->
+            <!-- <p class="MsoListParagraphCxSpFirst"> -->
+                <!-- <![if !supportLists]><span lang="EN-US">·<span>&nbsp;&nbsp; </span></span><![endif]> -->
+                <!-- <span lang="EN-US">감정적 분노/스트레스<o:p></o:p></span></p> -->
+            <!-- <p class="MsoListParagraphCxSpMiddle"> -->
+                <!-- <![if !supportLists]><span lang="EN-US">·<span>&nbsp;&nbsp; </span></span><![endif]> -->
+                <!-- <span lang="EN-US">가족/관계 단절<o:p></o:p></span></p> -->
+            <!-- <p class="MsoListParagraphCxSpMiddle"> -->
+                <!-- <![if !supportLists]><span lang="EN-US">·<span>&nbsp;&nbsp; </span></span><![endif]> -->
+                <!-- <span lang="EN-US">자해 가능성<o:p></o:p></span></p> -->
+            <!-- <p class="MsoListParagraphCxSpMiddle"> -->
+                <!-- <![if !supportLists]><span lang="EN-US">·<span>&nbsp;&nbsp; </span></span><![endif]> -->
+                <!-- <span lang="EN-US">경제적 손실<o:p></o:p></span></p> -->
+            <!-- <p class="MsoListParagraphCxSpMiddle"> -->
+                <!-- <![if !supportLists]><span lang="EN-US">·<span>&nbsp;&nbsp; </span></span><![endif]> -->
+                <!-- <span>파산</span><span lang="EN-US"><o:p></o:p></span></p> -->
+            <!-- <p class="MsoListParagraphCxSpLast"> -->
+                <!-- <![if !supportLists]><span lang="EN-US">·<span>&nbsp;&nbsp; </span></span><![endif]> -->
+                <!-- <span lang="EN-US">범죄<o:p></o:p></span></p> -->
+        <!-- </td> -->
+
+    <!-- </tr> -->
+<!-- </table>    -->
+</div>
+</div>
+</body>
+</html>

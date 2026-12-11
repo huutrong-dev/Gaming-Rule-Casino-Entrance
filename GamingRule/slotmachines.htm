@@ -1,0 +1,433 @@
+﻿<!DOCTYPE html>
+<html >
+
+<head>
+
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <!-- <meta name="viewport" content="width=device-width, initial-scale=1"> -->
+	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+    <meta name="description" content="">
+    <meta name="author" content="">
+
+    <title>Gaming Rule</title>
+
+    <!-- Bootstrap Core CSS -->
+    <!-- <link href="bootstrap/css/bootstrap.min.css" rel="stylesheet"> -->
+	<link href="bootstrap/bootstrap.min.css" rel="stylesheet">
+	<link href="bootstrap/fontawesome-free/css/all.min.css" rel="stylesheet" type="text/css">
+
+   
+
+  
+
+    <!-- Custom Fonts -->
+    <link href="bootstrap/font-awesome/css/font-awesome.min.css" rel="stylesheet" type="text/css">
+<!-- <script src="Scripts/jquery-1.4.1.min.js" type="text/javascript"></script> -->
+  <script>
+      document.onselectstart = function () {
+          window.getSelection().removeAllRanges();
+      };
+</script>
+
+    <script>
+
+        var idleTime = 30000;
+	var idleTimer;
+
+	function startIdleTimer() {
+		idleTimer = setTimeout(goHome, idleTime);
+	}
+
+	function resetIdleTimer() {
+		clearTimeout(idleTimer);
+		startIdleTimer();
+	}
+
+	function goHome() {
+		window.location.href = "home.htm";
+	}
+
+	["touchstart","touchmove","click","scroll"].forEach(function(evt){
+		document.addEventListener(evt, resetIdleTimer, true);
+	});
+
+	startIdleTimer();
+            
+      
+    </script>
+ <script>
+	document.addEventListener('gesturestart', function (e) {
+		e.preventDefault();
+	});
+
+	document.addEventListener('touchmove', function (e) {
+    if (e.scale && e.scale !== 1) {
+        e.preventDefault();
+    }
+	}, { passive: false });
+
+	document.addEventListener('dblclick', function(e){
+		e.preventDefault();
+	}, { passive: false });
+</script>
+</head>
+
+<body style="overflow: -moz-scrollbars-vertical;overflow-x: hidden;">
+<div class=row>
+        <div class="col-sm-12" style="background-color:white">
+              <div class=row"> 
+                  <div class="col-sm-1" style="vertical-align:middle;text-align:left;padding-left:10px">
+                   <a href="Home.htm">  <h1><img src="assets/images/btn_back.png" height=80 /></h1></a>
+                </div>
+                  <div class="col-sm-12" id="parent-element" style="height:120px;text-align:center">
+                      <h1 style="color:#6c000a;font-size:100px;font-weight:bold">GAME RULES</h1>
+                </div>
+                  <div class=col-sm-1 style="text-align:right;vertical-align:middle">
+                 
+                </div>
+            </div>
+           
+
+        </div>
+    </div>
+    <link href="assets/main.css" rel="stylesheet" type="text/css" />
+    <style>
+html, body{
+			overflow-y: auto;   
+			overflow-x: hidden; 
+			touch-action: pan-y;
+		}
+table.MsoTableGrid
+	{border:solid windowtext 1.0pt;
+	
+	
+	}
+ p.MsoNormal
+	{margin-top:0in;
+	margin-right:0in;
+	margin-bottom:10.0pt;
+	margin-left:0in;
+	line-height:115%;
+	font-size:20px;
+	
+	}
+	
+  
+        p.MsoListParagraphCxSpFirst
+	{margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.5in;
+	margin-bottom:.0001pt;
+	line-height:115%;
+	font-size:20px;
+	font-family:"Calibri","sans-serif";
+	}
+p.MsoListParagraphCxSpMiddle
+	{margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.5in;
+	margin-bottom:.0001pt;
+	line-height:115%;
+	font-size:20px;
+	font-family:"Calibri","sans-serif";
+	}
+p.MsoListParagraphCxSpLast
+	{margin-top:0in;
+	margin-right:0in;
+	margin-bottom:10.0pt;
+	margin-left:.5in;
+	line-height:115%;
+	font-size:20px;
+	font-family:"Calibri","sans-serif";
+	}
+
+      
+        .style1
+        {
+            color: #FF0000;
+        }
+
+    .bg-header{
+		background-color: #d1cccc
+	}
+    </style>
+<div style="padding:10px">
+
+<div class="game_title">SLOT MACHINES</div>
+<div class="game_rule">
+    <p class="MsoNormal">
+        <b><span lang="EN-US"><span class="style1">HOW TO PLAY</span><span>
+       </span>.<o:p></o:p></span></b></p>
+    <p class="MsoNormal">
+        <span lang="EN-US">While there are countless variations of video slot machines they are all played in a very similar way. Once you learn what all the buttons do and how to read the payout tables you should be able to play any game without any trouble.<o:p></o:p></span></p>
+    <p class="MsoNormal">
+        <span lang="EN-US">Always remember though that the way you play has no outcome 
+        on the reels or the payout percentage. If you ever find a machine that you 
+        cannot figure out then ask the casino staff as they will always be happy to 
+        assist you. <o:p></o:p></span>
+    </p>
+ 
+	<p class="MsoNormal">
+        <b><span lang="EN-US"><span class="style1">The Buttons </span></span></b></p>
+    <p class="MsoNormal">
+        <span lang="EN-US">In general the pay table of a video slot machine can be in 
+        one of three places. On the top front of the game above the screen, on the lower 
+        panel below the screen or on the screen itself accessible via a view payouts or 
+        help button.<o:p></o:p></span></p>
+    <p class="MsoNormal">
+        <span lang="EN-US">Before you play you should take a minute or two to read all 
+        of the information on the payout table as it will contain information on the 
+        games payouts, the bonus features and betting requirements. If max bet is 
+        required for a jackpot the pay table will always indicate this so it is 
+        relatively easy to find out. <o:p></o:p></span>
+    </p>
+	
+    <p class="MsoNormal">
+        <b><span lang="EN-US">Step by Step Guide<o:p></o:p></span></b></p>
+	
+	  <div class="card-deck">
+		  <div class="card col-md-4">
+			
+			<img align="left" alt="Description: Video Slot Diagram" 
+            hspace="12" 
+            src="assets/images/all_button_press.png" 
+            v:shapes="Picture_x0020_17" width="100%" /><span lang="EN-US"><o:p></o:p></span>
+			  
+			
+		  </div>
+		  <div class="card col-md-8">
+			<div class="card-body">
+			   <p class="MsoNormal"><b><span lang="EN-US"><span class="style1">1. Play/Spin: </span></span></b><span lang="EN-US">Press this button to start playing</span></p>
+			   <p class="MsoNormal"><b><span lang="EN-US"><span class="style1">2. Max bet: </span></span></b><span lang="EN-US">Just press this button, you will place the maximum bet each round of play.</span></p>
+			   <p class="MsoNormal"><b><span lang="EN-US"><span class="style1">3. Lines/play lines:</span></span></b><span lang="EN-US">these button control how many lines/rows you want to bet on each round.</span></p>
+			   <p class="MsoNormal"><b><span lang="EN-US"><span class="style1">4. Auto Play: </span></span></b><span lang="EN-US">Press this button or use the Slots pick to make the machine run automatically.</span></p>
+			   <p class="MsoNormal"><b><span lang="EN-US"><span class="style1">5. Accumulate: </span></span></b><span lang="EN-US">When you stop playing, press this button to accumulate the winnings from the last round of play into the total amount of money you have on the machine.</span></p>
+			   <p class="MsoNormal"><b><span lang="EN-US"><span class="style1">6. Information/Help: </span></span></b><span lang="EN-US">This button provides additional information about rules and other benefits.</span></p>
+			   <p class="MsoNormal"><b><span lang="EN-US"><span class="style1">7. Stop Playing: </span></span></b><span lang="EN-US">Press this button to withdraw your total amount of money from the machine.</span></p>
+			   <p class="MsoNormal"><b><span lang="EN-US"><span class="style1">8. Other Options: </span></span></b><span lang="EN-US">Change sound, icons, or language.</span></p>
+		  </div>
+		 </div>
+	</div>
+	
+    <p class="MsoNormal"><span lang="EN-US" class="headline2">Read Payout Table</span></p>
+	<p class="MsoNormal"><span lang="EN-US">Most of payout tables can be found in one of three places: on the front of the machine above the screen, on the panel below the screen, or right on the screen. Please press the View Payout button or the Help button to see.</br></span></p>
+	<p class="MsoNormal"><span lang="EN-US">Before starting to play, you should spend 1-2 minutes to read through the information about the payout table because it contains details about how the machine pays out, additional bonus features, and betting requirements.</br></span></p>
+	<p class="MsoNormal"><span lang="EN-US">Overall, the payout table is easy to understand, if winning the jackpot requires placing a maximum bet, the payout table will always show this.</br></span></p>
+    
+    <p class="MsoNormal"><span lang="EN-US" class="headline2">Step by Step Guide</span></p>
+	<p class="MsoNormal"><span lang="EN-US">Step 1: Read the payout table before you do anything else</br></span></p>
+	<p class="MsoNormal"><span lang="EN-US">Step 2: Insert coins or bills and confirm that you have the correct amount of credits</br></span></p>
+	<p class="MsoNormal"><span lang="EN-US">Step 3: Choose your credits per line</br></span></p>
+	<p class="MsoNormal"><span lang="EN-US">Step 4: Choose your lines per spin</br></span></p>
+	<p class="MsoNormal"><span lang="EN-US">Step 5: Start the reels spinning</br></span></p>
+	<p class="MsoNormal"><span lang="EN-US">Step 6: Win or lose</br></span></p>
+	<p class="MsoNormal"><span lang="EN-US">Step 7: Go back to step 5</br></span></p>
+	<p class="MsoNormal"><span lang="EN-US">Step 8: Press Collect to take out your cash</br></span></p>
+	<p class="MsoNormal"><span lang="EN-US">Playing Slots is a very simple way of having some fun gambling at a casino and to have the chance at coming out a winner with little need for skill. In our opinion the most important step is the first one as reading the payout table is a MUST for every Slot player. </br></span></p>
+	
+	<p class="MsoNormal"><span lang="EN-US" class="headline2">PAYOUTS </span></p>
+	<p class="MsoNormal"><b><span lang="EN-US">Automatic Baccarat Machine:</b></br></span></p>
+	<p class="MsoNormal"><span lang="EN-US">☛	Baccarat machine with tax:</br></span></p>
+	<p class="MsoNormal"><span lang="EN-US">&nbsp;&nbsp;•	Player: 1 to 1</br></span></p>
+	<p class="MsoNormal"><span lang="EN-US">&nbsp;&nbsp;•	Banker: 20 to 19</br></span></p>
+	<p class="MsoNormal"><span lang="EN-US">&nbsp;&nbsp;•	Player Pair or Banker Pair: 1 to 11</br></span></p>
+	<p class="MsoNormal"><span lang="EN-US">&nbsp;&nbsp;•	Tie: 1 to 8</br></span></p>
+	<p class="MsoNormal"><span lang="EN-US">&nbsp;&nbsp;•	Super 6: if Banker wins with 6 points: 1 to 12</br></span></p>
+	<p class="MsoNormal"><span lang="EN-US">☛	No-Tax Baccarat Machine:</br></span></p>
+	<p class="MsoNormal"><span lang="EN-US">&nbsp;&nbsp;•	Player: 1 to 1</br></span></p>
+	<p class="MsoNormal"><span lang="EN-US">&nbsp;&nbsp;•	Banker: 1 to 1, except when the banker wins with 6 points, the payout will be half of the bet.</br></span></p>
+	<p class="MsoNormal"><span lang="EN-US">&nbsp;&nbsp;•	Player Pair/Banker Pair: 1 to 11</br></span></p>
+	<p class="MsoNormal"><span lang="EN-US">&nbsp;&nbsp;•	Tie: 1 to 8</br></span></p>
+	<p class="MsoNormal"><span lang="EN-US">&nbsp;&nbsp;•	Super 6: if Banker wins with 6 points: 1 to 12</br></span></p>
+	
+	<p class="MsoNormal"><b><span lang="EN-US">Automatic Roulette Machine:</b></br></span></p>
+	<table border="1" cellpadding="0" cellspacing="0" class="MsoTableGrid">
+		<tr>
+			<td valign="top" width="300" class="bg-header">
+				<p class="MsoNormal">
+					<b><span lang="EN">Bet Type</span></b></p>
+			</td>
+			<td valign="top" width="200" class="style7 bg-header" >
+				<p class="MsoNormal">
+					<b><span lang="EN">Payout</span></b>
+				</p>
+			</td>
+		</tr>
+		<tr>
+			<td valign="top" width="300">
+				<p class="MsoNormal"><span lang="EN">Single number</span></p>
+			</td>
+			<td valign="top" width="200" class="style7">
+				<p class="MsoNormal"><span lang="EN">1 to 35</span></p>
+			</td>
+		</tr>
+		<tr>
+			<td valign="top" width="300">
+				<p class="MsoNormal"><span lang="EN">Two numbers</span></p>
+			</td>
+			<td valign="top" width="200" class="style7">
+				<p class="MsoNormal"><span lang="EN">1 to 17</span></p>
+			</td>
+		</tr>
+		<tr>
+			<td valign="top" width="300">
+				<p class="MsoNormal"><span lang="EN">Three numbers</span></p>
+			</td>
+			<td valign="top" width="200" class="style7">
+				<p class="MsoNormal"><span lang="EN">1 to 11</span></p>
+			</td>
+		</tr>
+		<tr>
+			<td valign="top" width="300">
+				<p class="MsoNormal"><span lang="EN">Four numbers</span></p>
+			</td>
+			<td valign="top" width="200" class="style7">
+				<p class="MsoNormal"><span lang="EN">1 to 8</span></p>
+			</td>
+		</tr>
+		<tr>
+			<td valign="top" width="300">
+				<p class="MsoNormal"><span lang="EN">Six numbers</span></p>
+			</td>
+			<td valign="top" width="200" class="style7">
+				<p class="MsoNormal"><span lang="EN">1 to 5</span></p>
+			</td>
+		</tr>
+		<tr>
+			<td valign="top" width="300">
+				<p class="MsoNormal"><span lang="EN">Column (12 numbers)</span></p>
+			</td>
+			<td valign="top" width="200" class="style7">
+				<p class="MsoNormal"><span lang="EN">1 to 2</span></p>
+			</td>
+		</tr>
+		<tr>
+			<td valign="top" width="300">
+				<p class="MsoNormal"><span lang="EN">Dozen (12 numbers)</span></p>
+			</td>
+			<td valign="top" width="200" class="style7">
+				<p class="MsoNormal"><span lang="EN">1 to 2</span></p>
+			</td>
+		</tr>
+		<tr>
+			<td valign="top" width="300">
+				<p class="MsoNormal"><span lang="EN">Red</span></p>
+			</td>
+			<td valign="top" width="200" class="style7">
+				<p class="MsoNormal"><span lang="EN">1 to 1</span></p>
+			</td>
+		</tr>
+		<tr>
+			<td valign="top" width="300">
+				<p class="MsoNormal"><span lang="EN">Black</span></p>
+			</td>
+			<td valign="top" width="200" class="style7">
+				<p class="MsoNormal"><span lang="EN">1 to 1</span></p>
+			</td>
+		</tr>
+		<tr>
+			<td valign="top" width="300">
+				<p class="MsoNormal"><span lang="EN">Odd</span></p>
+			</td>
+			<td valign="top" width="200" class="style7">
+				<p class="MsoNormal"><span lang="EN">1 to 1</span></p>
+			</td>
+		</tr>
+		<tr>
+			<td valign="top" width="300">
+				<p class="MsoNormal"><span lang="EN">Even</span></p>
+			</td>
+			<td valign="top" width="200" class="style7">
+				<p class="MsoNormal"><span lang="EN">1 to 1</span></p>
+			</td>
+		</tr>
+		<tr>
+			<td valign="top" width="300">
+				<p class="MsoNormal"><span lang="EN">High 19-36</span></p>
+			</td>
+			<td valign="top" width="200" class="style7">
+				<p class="MsoNormal"><span lang="EN">1 to 1</span></p>
+			</td>
+		</tr>
+		<tr>
+			<td valign="top" width="300">
+				<p class="MsoNormal"><span lang="EN">Low 1-18</span></p>
+			</td>
+			<td valign="top" width="200" class="style7">
+				<p class="MsoNormal"><span lang="EN">1 to 1</span></p>
+			</td>
+		</tr>
+	</table>
+	
+	<p class="MsoNormal"><b><span lang="EN-US">Other Automatic Gaming Machines:</b></br></span></p>
+	<p class="MsoNormal"><span lang="EN-US">-	There are many types of Electronic Gaming Machines (EGM), but most of them operate the same way.</br></span></p>
+	<p class="MsoNormal"><span lang="EN-US">-	Payouts in automatic gaming machines are usually in points, calculated based on the combinations of symbols appearing on winning lines. After the spin stops, if the player meets the conditions in the payout table of the machine, they will receive the rewards.</br></span></p>
+	<!-- <img align="left" alt="Description: Video Slot Diagram"  -->
+            <!-- hspace="12"  -->
+            <!-- src="assets/images/CleoPatra.png"  -->
+            <!-- v:shapes="Picture_x0020_17" width="80%" /><span lang="EN-US"><o:p></o:p></span> -->
+	<p class="MsoNormal">
+        <span>
+        <img height="500" 
+            src="assets/images/CleoPatra.png" 
+            v:shapes="Picture_x0020_130" width="80%" style="padding-left:10%" /></span><span lang="EN-US"><o:p></o:p></span></br></br>
+	</p>
+	
+	<p class="MsoNormal"><span lang="EN-US">Example of a payout table on an automatic gaming machine:</br></span></p>
+	<p class="MsoNormal"><i><span lang="EN-US">(if after the spin ends, the player gets 5 beetles, they receive 750 points)</span></i></br></p>
+	
+	<p class="MsoNormal"><span lang="EN-US" class="headline2">PAYOUT METHOD</span></p>
+	<p class="MsoNormal"><span lang="EN-US">-	Players can print Tito from the automatic gaming machine and exchange them for cash at the cashier.</br></span></p>
+	
+    <p class="MsoNormal">
+        <span lang="EN-US"><o:p>&nbsp;</o:p></span></p>
+    <p class="MsoNormal">
+        <span lang="EN-US" class="headline2">SLOT RULES &amp; REGULATION FOR PLAYERS</span></p>
+    <p class="MsoNormal"><span lang="EN-US">&nbsp;&nbsp;1.	By the law of Vietnam government, only foreign passport holders at the age of 18 and above are allowed to enter the Casino.</br></span></p>
+	<p class="MsoNormal"><span lang="EN-US">&nbsp;&nbsp;2.	The Management may in its absolute discretion, refuse entry to anyone without explanation.</br></span></p>
+	<p class="MsoNormal"><span lang="EN-US">&nbsp;&nbsp;3.	In order to provide a safety, privacy and comfortable environment to all patronage, the Management may request to leave or deny the entry of any guest who:</br></span></p>
+	<p class="MsoNormal"><span lang="EN-US">&nbsp;&nbsp;&nbsp;a)	Behaving in disorderly / incontrollable manner.<o:p></o:p></span></p>
+	<p class="MsoNormal"><span lang="EN-US">&nbsp;&nbsp;&nbsp;b)	In possession of any weapons of any kind, dangerous items or illegal drugs.<o:p></o:p></span></p>
+	<p class="MsoNormal"><span lang="EN-US">&nbsp;&nbsp;&nbsp;c)	In possession and used of any video recording device / similar electronic items.o:p></o:p></span></p>
+	<p class="MsoNormal"><span lang="EN-US">&nbsp;&nbsp;4.	All bags might be check by our security officers upon request.</br></span></p>
+	<p class="MsoNormal"><span lang="EN-US">&nbsp;&nbsp;5.	The Management will not be responsible for any loss or damage of any guest valuable belongings.</br></span></p>
+	<p class="MsoNormal"><span lang="EN-US">&nbsp;&nbsp;6.	The house reserves the right at its absolute discretion and at any time, to suspend the operations of any gaming machines for the purpose of maintenance, repair and / or service or due to technical malfunction and such machines shall not be operated or played on until such maintenance or repair work has been completed. </br></span></p>
+	<p class="MsoNormal"><span lang="EN-US">&nbsp;&nbsp;7.	Player shall refund on demand by the house if any excess payment of prizes or winning occurring as a result of any technical malfunction in any gaming machines or mistakes from the staff.</br></span></p>
+	<p class="MsoNormal"><span lang="EN-US">&nbsp;&nbsp;8.	The House shall not be liable to pay any prizes or winnings occurred as a result of any technical malfunction of gaming machines, Malfunction voids all wins & pays.</br></span></p>
+	<p class="MsoNormal"><span lang="EN-US">&nbsp;&nbsp;9.	In the event of any gaming machine being interrupted by any technical malfunction, power failure, human error or any other occurrence whatsoever, the house shall not be liable to refund to any player / any credit lost as result thereof.</br></span></p>
+	<p class="MsoNormal"><span lang="EN-US">&nbsp;&nbsp;10.	Inconsideration for all player’s, any player who leaves any reserved machine for more than 01 hour (even before you have notified the staff at Ho Tram Casino). All remaining credits (if any) will be cash out and converted into cash and retained in the cashier counter for the said player to collect while he/she returned to Casino HO TRAM. The said reserved machine therefore will be release for other player enjoyment. </br></span></p>
+	<p class="MsoNormal"><span lang="EN-US">&nbsp;&nbsp;11.	The House shall be absolutely entitled to any unclaimed cash or credits in any gaming machines. In the event of any claim being made on such unclaimed credits, the house reserve it absolute right to decide the rightful owner(s) thereof (if any).</br></span></p>
+	<p class="MsoNormal"><span lang="EN-US">&nbsp;&nbsp;12.	Any cheating activity is against the law of Vietnam and offenders will be reported for prosecution.</br></span></p>
+	<p class="MsoNormal"><span lang="EN-US">&nbsp;&nbsp;13.	The house reserves the right at its absolute discretion at any time to alter the Casino operation hour.</br></span></p>
+	<p class="MsoNormal"><span lang="EN-US">&nbsp;&nbsp;14.	Casino Management reserves the right to amend, add or revoke any above rules and regulations at any time without prior notice.</br></span></p>
+	<p class="MsoNormal"><span lang="EN-US">&nbsp;&nbsp;15.	In any circumstances, event, occurrences or situations arising during operations or playing of any gaming machine, which it not covered by these Rules & Regulations, the decision of Casino Management shall be final and conclusive.</br></span></p>
+	<p class="MsoNormal"><span lang="EN-US">&nbsp;&nbsp;16.	All entry guest’s or player shall be deemed to have read and understood and be subjected to all above House Rules & Regulations. </br></span></p>
+	<p class="MsoNormal"><span lang="EN-US">&nbsp;&nbsp;17.	Price table of Slot parts upon intentional destruction</br></span></p>
+	
+	<div style="margin-top: 10; width: 100%; float: right; padding-left: 10%">
+		<img align="left" alt="Description: Video Slot Diagram" height="700" 
+		hspace="12" 
+		src="assets/images/destruction.png" 
+		v:shapes="Picture_x0020_17" width="80%" />
+	</div>
+	
+	<p class="MsoNormal"><span lang="EN-US" class="headline2">PROTOCOL FOR RESOLVING DISPUTES BETWEEN THE CASINO AND PLAYERS</span></p>
+	<p class="MsoNormal"><span lang="EN-US">&nbsp;1.	When disputes arise, a supervisor or manager from the relevant gambling management department must be immediately notified for investigation and provide a resolution.</span></p>
+	<p class="MsoNormal"><span lang="EN-US">&nbsp;2.	The Casino will investigate using available information such as system recordings, interviews, and surveillance footage …to resolve customer disputes according to gambling regulations. </span></p>
+	<p class="MsoNormal"><span lang="EN-US">&nbsp;3.	All disputes will be handled based on specific game regulations. </span></p>
+	<p class="MsoNormal"><span lang="EN-US">&nbsp;4.	If a dispute results from gambling equipment malfunction or process errors not caused by the customer, Casino management may: </span></p>
+	<p class="MsoNormal"><span lang="EN-US">&nbsp;&nbsp;•	Retain related betting or winning credits until investigation completion.</span></p>
+	<p class="MsoNormal"><span lang="EN-US">&nbsp;&nbsp;•	Turn off related gambling equipment during investigation.</span></p>
+	<p class="MsoNormal"><span lang="EN-US">&nbsp;&nbsp;•	Guide employees involved in process errors according to Casino HR policies. </span></p>
+	<p class="MsoNormal"><span lang="EN-US">&nbsp;5.	Management has the authority to make the final decision in any disputes.</span></p>
+	<p class="MsoNormal"><span lang="EN-US">&nbsp;6.	Players dissatisfied with the Casino Management Board's decision or internal dispute resolution process can escalate disputes to competent authorities or seek resolution through courts or arbitrators in Vietnam.</span></p>
+		
+	</div>
+	
+</div>
+</div>
+</body>
+</html>

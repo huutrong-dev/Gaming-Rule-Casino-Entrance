@@ -1,0 +1,385 @@
+﻿
+
+
+    <!DOCTYPE html>
+<html >
+
+<head>
+
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <!-- <meta name="viewport" content="width=device-width, initial-scale=1"> -->
+	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+    <meta name="description" content="">
+    <meta name="author" content="">
+
+    <title>Gaming Rule</title>
+
+    <!-- Bootstrap Core CSS -->
+    <link href="bootstrap/css/bootstrap.min.css" rel="stylesheet">
+
+   
+
+  
+
+    <!-- Custom Fonts -->
+    <link href="bootstrap/font-awesome/css/font-awesome.min.css" rel="stylesheet" type="text/css">
+<!-- <script src="Scripts/jquery-1.4.1.min.js" type="text/javascript"></script> -->
+  <script>
+      document.onselectstart = function () {
+          window.getSelection().removeAllRanges();
+      };
+</script>
+
+    <script>
+
+        var idleTime = 30000;
+	var idleTimer;
+
+	function startIdleTimer() {
+		idleTimer = setTimeout(goHome, idleTime);
+	}
+
+	function resetIdleTimer() {
+		clearTimeout(idleTimer);
+		startIdleTimer();
+	}
+
+	function goHome() {
+		window.location.href = "home.htm";
+	}
+
+	["touchstart","touchmove","click","scroll"].forEach(function(evt){
+		document.addEventListener(evt, resetIdleTimer, true);
+	});
+
+	startIdleTimer();
+            
+      
+    </script>
+<script>
+	document.addEventListener('gesturestart', function (e) {
+		e.preventDefault();
+	});
+
+	document.addEventListener('touchmove', function (e) {
+		if (e.scale !== 1) { e.preventDefault(); }
+	}, { passive: false });
+
+	document.addEventListener('dblclick', function(e){
+		e.preventDefault();
+	}, { passive: false });
+</script>
+  
+</head>
+
+<body style="overflow: -moz-scrollbars-vertical;overflow-x: hidden;">
+<div class=row>
+        <div class="col-sm-12" style="background-color:white">
+              <div class=row"> 
+                  <div class="col-sm-1" style="vertical-align:middle;text-align:left;padding-left:10px">
+                   <a href="Home_vn.htm">  <h1><img src="assets/images/btn_back.png" height=80 /></h1></a>
+                </div>
+                  <div class="col-sm-10" id="parent-element" style="height:120px;text-align:center">
+                      <h1 style="color:#6c000a;font-size:85px;font-weight:bold">LUẬT TRÒ CHƠI</h1>
+                </div>
+                  <div class=col-sm-1 style="text-align:right;vertical-align:middle">
+                 
+                </div>
+            </div>
+           
+
+        </div>
+    </div>
+    <link href="assets/main.css" rel="stylesheet" type="text/css" />
+    <style>
+html, body{
+			overflow:hidden;
+			touch-action: manipulation;
+		}
+table.MsoTableGrid
+	{border:solid windowtext 1.0pt;
+	
+	
+	}
+ p.MsoNormal
+	{margin-top:0in;
+	margin-right:0in;
+	margin-bottom:10.0pt;
+	margin-left:0in;
+
+	font-size:20px;
+	
+	}
+	
+  
+        p.MsoListParagraphCxSpFirst
+	{margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.5in;
+	margin-bottom:.0001pt;
+	line-height:115%;
+	font-size:20px;
+	font-family:"Calibri","sans-serif";
+	}
+p.MsoListParagraphCxSpMiddle
+	{margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.5in;
+	margin-bottom:.0001pt;
+	line-height:115%;
+	font-size:20px;
+	font-family:"Calibri","sans-serif";
+	}
+p.MsoListParagraphCxSpLast
+	{margin-top:0in;
+	margin-right:0in;
+	margin-bottom:10.0pt;
+	margin-left:.5in;
+	line-height:115%;
+	font-size:20px;
+	font-family:"Calibri","sans-serif";
+	}
+
+      
+        .style3
+        {
+            text-indent: -9.0pt;
+            line-height: 115%;
+            font-size: 20px;
+            font-family: Calibri, sans-serif;
+            margin-left: .5in;
+            margin-right: 0in;
+            margin-top: 0in;
+            margin-bottom: 10.0pt;
+        }
+        .style4
+        {
+            color: #FF0000;
+        }
+	.game_rule{
+			width:100%;
+			margin-top:-80px;
+			display:flex;
+			justify-content:center;
+			align-items:center;
+			padding:20px;
+			box-sizing:border-box;
+		}
+
+		.game_rule img{
+			max-width:100%;
+			max-height:auto;
+			object-fit:contain;
+		}
+      
+    </style>
+<div class="game_title" style="margin:-10px 0 10px 0;">CHƠI BẠC CÓ TRÁCH NHIỆM</div>
+<div class="game_rule">
+	<img src="assets/images/RG_vn.jpg" alt="responsible gaming">
+<!-- <table width=100%> -->
+    <!-- <tr> -->
+        <!-- <td style="width:30%; border:3px solid black;padding:10px;vertical-align:top"> -->
+            <!-- <p class="MsoNormal"> -->
+                <!-- <span class="headline2" lang="EN-US">TẠI SAO THE GRAND HO TRAM KHUYẾN KHÍCH  -->
+                <!-- VIỆC CHƠI BẠC CÓ TRÁCH NHIỆM?</span><span lang="EN-US"><o:p></o:p></span></p> -->
+            <!-- <p class="MsoNormal"> -->
+                <!-- <b><span lang="EN-US"><o:p>&nbsp;</o:p></span></b></p> -->
+            <!-- <p class="MsoNormal"> -->
+                <!-- <b><span lang="EN-US">The Grand Hồ Tràm khuyến khích việc chơi bạc có  -->
+                <!-- trách nhiệm</span><span> vì:</span></b><span><o:p></o:p></span></p> -->
+            <!-- <p class="MsoNormal"> -->
+                <!-- <![if !supportLists]><span>•&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><![endif]> -->
+                <!-- <span>Trách nhiệm của tập thể và xã hội<o:p></o:p></span></p> -->
+            <!-- <p class="MsoNormal"> -->
+                <!-- <![if !supportLists]><span lang="EN-US">•<span>&nbsp;&nbsp;&nbsp;&nbsp; </span> -->
+                <!-- </span><![endif]><span>&nbsp;</span><span lang="EN-US">Trách </span><span>nhiệm</span><span  -->
+                    <!-- lang="EN-US"> chăm sóc</span><span> khách</span><span lang="EN-US"><o:p></o:p></span></p> -->
+            <!-- <p class="MsoNormal"> -->
+                <!-- <![if !supportLists]><span lang="EN-US">•<span>&nbsp;&nbsp;&nbsp;&nbsp; </span> -->
+                <!-- </span><![endif]><span lang="EN-US"><span>&nbsp;</span>Dịch vụ khách hàng tốt<o:p></o:p></span></p> -->
+            <!-- <p class="MsoNormal"> -->
+                <!-- <span lang="EN-US"><o:p>&nbsp;</o:p></span></p> -->
+            <!-- <p class="MsoNormal"> -->
+                <!-- <span class="headline2" lang="EN-US">THE GRAND HO TRAM KHUYÊN KHÍCH VIỆC CHƠI  -->
+                <!-- BẠC CÓ TRÁCH NHIỆM NHƯ THẾ NÀO?<o:p></o:p></span></p> -->
+            <!-- <p class="MsoNormal"> -->
+                <!-- <b><span lang="EN-US">&nbsp;<o:p></o:p></span></b></p> -->
+            <!-- <p class="MsoNormal"> -->
+                <!-- <b><u><span>Thông tin hỗ trợ</span><span lang="EN-US"> khác</span><span>h</span><span  -->
+                    <!-- lang="EN-US"> hàng</span></u></b><span lang="EN-US"><o:p></o:p></span></p> -->
+            <!-- <p class="MsoListParagraphCxSpFirst"> -->
+                <!-- <![if !supportLists]><span>·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><![endif]> -->
+                <!-- <span lang="EN-US">Bảng hướng dẫn cho khách hàng được đặt ở tất cả  -->
+                <!-- các lối chính vào khu </span><span>Casino.<o:p></o:p></span></p> -->
+            <!-- <p class="MsoListParagraphCxSpLast"> -->
+                <!-- <![if !supportLists]><span>·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><![endif]> -->
+                <!-- <span>Các áp phích và sổ tay được đặt ở các lối chính vào khu casino<o:p></o:p></span></p> -->
+            <!-- <p class="MsoNormal"> -->
+                <!-- <b><u><span lang="EN-US">Mối quan tâm đến trẻ em<o:p></o:p></span></u></b></p> -->
+            <!-- <p class="MsoNormal"> -->
+                <!-- <span>Cam kết cung cấp một môi trường an toàn tất cả khách </span> -->
+                <!-- <span lang="EN-US">hang </span><span>và đảm bảo rằng khách hàng của chúng tôi -->
+                <!-- </span><span lang="EN-US">luôn giám sát trẻ</span><span> vị thành niên </span> -->
+                <!-- <span lang="EN-US">cả</span><span> bên </span><span lang="EN-US">trong lẫn</span><span>  -->
+                <!-- bên ngoài của khu </span><span lang="EN-US">resort</span><span> .</span><span  -->
+                    <!-- lang="EN-US"><o:p></o:p></span></p> -->
+            <!-- <p class="MsoNormal"> -->
+                <!-- <span lang="EN-US"><o:p>&nbsp;</o:p></span></p> -->
+            <!-- <p class="MsoNormal"> -->
+                <!-- <b><u><span>Phòng ngừa chơi bạc</span><span lang="EN-US">/tiêu thụ rượu bia ở  -->
+                <!-- độ</span><span> tuổi vị thành niên</span></u></b><span><o:p></o:p></span></p> -->
+            <!-- <p class="MsoNormal"> -->
+                <!-- <span>Người chưa thành niên dưới 18 tuổi đều bị nghiêm cấm đi vào khu Casino</span><span  -->
+                    <!-- lang="EN-US">, hoặc giao dịch/tiêu thụ các loại thức uống có cồn.<o:p></o:p></span></p> -->
+            <!-- <p class="MsoNormal"> -->
+                <!-- <b><u><span>Tự loại trừ</span></u></b><span><o:p></o:p></span></p> -->
+            <!-- <p class="MsoNormal"> -->
+                <!-- <span>Tự loại trừ được định nghĩa là khách hàng tự yêu cầu để ngăn chặn họ  -->
+                <!-- vào casino trong một khoảng thời gian, do những vấn đề của việc chơi bạc.<o:p></o:p></span></p> -->
+        <!-- </td> -->
+        <!-- <td style="width:30%; border:3px solid black;padding:10px;vertical-align:top"> -->
+            <!-- <p class="MsoNormal"> -->
+                <!-- <span class="headline2" lang="EN-US">KHUYẾN KHÍCH VIỆC CHƠI BÀI CÓ TRÁCH  -->
+                <!-- NHIỆM LÀ GÌ? <o:p></o:p></span> -->
+            <!-- </p> -->
+            <!-- <p class="MsoNormal"> -->
+                <!-- <b><u><span lang="EN-US">Ở cấp độ cá nhân</span></u></b><span lang="EN-US"><o:p></o:p></span></p> -->
+            <!-- <p class="MsoNormal"> -->
+                <!-- <span lang="EN-US">Chơi bài có trách nhiệm là mỗi cá nhân thực hiện sự lựa chọn  -->
+                <!-- lý trí và hợp lý dựa vào hoàn cảnh cá nhân của họ</span><span>.<o:p></o:p></span></p> -->
+            <!-- <p class="MsoNormal"> -->
+                <!-- <b><u><span>Ở quan điểm kinh doanh</span></u></b><span><o:p></o:p></span></p> -->
+            <!-- <p class="MsoNormal"> -->
+                <!-- <span>Chơi bạc có trách nhiệm là thiết lập các chính sách và thực tiễn để ngăn  -->
+                <!-- chặn và giảm thiểu tác hại liên quan đến việc chơi bạc.<o:p></o:p></span></p> -->
+            <!-- <p class="MsoNormal"> -->
+                <!-- <span><o:p>&nbsp;</o:p></span></p> -->
+            <!-- <p class="MsoNormal"> -->
+                <!-- <span class="headline2">CHÌA KHÓA CHO VIỆC CHƠI BÀI CÓ TRÁCH NHIỆM<o:p></o:p></span></p> -->
+            <!-- <p class="MsoNormal"> -->
+                <!-- <span><o:p>&nbsp;</o:p></span></p> -->
+            <!-- <p class="style3" style="mso-add-space: auto; mso-list: l0 level1 lfo1"> -->
+                <!-- <![if !supportLists]><span lang="EN-US">·<span>&nbsp;&nbsp; </span></span><![endif]> -->
+                <!-- <span lang="EN-US">Hiểu rằng chơi bạc liên quan đến việc chi tiêu tiền  -->
+                <!-- theo thời gian giống như bất kỳ các hình thức giải trí khác</span><span>.</span><span  -->
+                    <!-- lang="EN-US"><o:p></o:p></span></p> -->
+            <!-- <p class="MsoNormal"> -->
+                <!-- <span lang="EN-US"><o:p>&nbsp;</o:p></span></p> -->
+            <!-- <p class="style3" style="mso-add-space: auto; mso-list: l0 level1 lfo1"> -->
+                <!-- <![if !supportLists]><span lang="EN-US">·<span>&nbsp;&nbsp; </span></span><![endif]> -->
+                <!-- <span lang="EN-US">Trước khi chơi, xác định khoảng thời gian và số tiền  -->
+                <!-- thích hợp mà bạn muốn sử dụng</span><span>.</span><span lang="EN-US"><o:p></o:p></span></p> -->
+            <!-- <p class="MsoNormal"> -->
+                <!-- <span lang="EN-US"><o:p>&nbsp;</o:p></span></p> -->
+            <!-- <p class="style3" style="mso-add-space: auto; mso-list: l0 level1 lfo1"> -->
+                <!-- <![if !supportLists]><span lang="EN-US">·<span>&nbsp;&nbsp; </span></span><![endif]> -->
+                <!-- <span lang="EN-US">Luôn chơi trong giới hạn của bạn. Đặt cược với cái  -->
+                <!-- đầu của bạn, </span><span>đừng để lý trí bị lấn át!</span><span lang="EN-US"><o:p></o:p></span></p> -->
+            <!-- <p class="MsoNormal"> -->
+                <!-- <span lang="EN-US"><o:p>&nbsp;</o:p></span></p> -->
+            <!-- <p class="style3" style="mso-add-space: auto; mso-list: l0 level1 lfo1"> -->
+                <!-- <![if !supportLists]><span lang="EN-US">·<span>&nbsp;&nbsp; </span></span><![endif]> -->
+                <!-- <span lang="EN-US">Đừng đuổi theo tổn thất. Chấp nhận chúng như là chi  -->
+                <!-- phí vui chơi giải trí</span><span>.</span><span lang="EN-US"><o:p></o:p></span></p> -->
+            <!-- <p class="MsoNormal"> -->
+                <!-- <span lang="EN-US"><o:p>&nbsp;</o:p></span></p> -->
+            <!-- <p class="style3" style="mso-add-space: auto; mso-list: l0 level1 lfo1"> -->
+                <!-- <![if !supportLists]><span lang="EN-US">·<span>&nbsp;&nbsp; </span></span><![endif]> -->
+                <!-- <span lang="EN-US">. Không sử dụng tiền dành cho chi phí hàng ngày hoặc  -->
+                <!-- muợn tiền để chơi bạc</span><span>,</span><span lang="EN-US"> hay tìm  -->
+                <!-- những cơ hội. Chỉ tiêu những gì bạn có đủ khả năng để mất</span><span>.</span><span  -->
+                    <!-- lang="EN-US"><o:p></o:p></span></p> -->
+            <!-- <p class="MsoNormal"> -->
+                <!-- <span lang="EN-US"><o:p>&nbsp;</o:p></span></p> -->
+            <!-- <p class="style3" style="mso-add-space: auto; mso-list: l0 level1 lfo1"> -->
+                <!-- <![if !supportLists]><span lang="EN-US">·<span>&nbsp;&nbsp; </span></span><![endif]> -->
+                <!-- <span lang="EN-US">Thường xuyên nghỉ giải lao trong khi chơi<o:p></o:p></span></p> -->
+        <!-- </td> -->
+        <!-- <td style="width:30%; border:3px solid black;padding:10px;vertical-align:top"> -->
+            <!-- <p class="MsoNormal"> -->
+                <!-- <b><span class="style4" lang="EN-US">NHỮNG DẤU HIỆU CÓ THỂ LÀ CHƠI BẠC</span><span  -->
+                    <!-- class="style4"> CÓ VẤN ĐỀ<o:p></o:p></span></b></p> -->
+            <!-- <p class="MsoListParagraphCxSpFirst"> -->
+                <!-- <![if !supportLists]><span>·&nbsp;&nbsp; </span><![endif]><span>Che dấu việc  -->
+                <!-- chơi bạc với những người khác.<o:p></o:p></span></p> -->
+            <!-- <p class="MsoListParagraphCxSpMiddle"> -->
+                <!-- <span><o:p>&nbsp;</o:p></span></p> -->
+            <!-- <p class="MsoListParagraphCxSpLast"> -->
+                <!-- <![if !supportLists]><span>·&nbsp;&nbsp; </span><![endif]><span>Liều lĩnh các  -->
+                <!-- mối quan hệ và cam kết khác do chơi bạc.<o:p></o:p></span></p> -->
+            <!-- <p class="MsoNormal"> -->
+                <!-- <span><o:p>&nbsp;</o:p></span></p> -->
+            <!-- <p class="style3" style="mso-add-space: auto; mso-list: l0 level1 lfo1"> -->
+                <!-- <![if !supportLists]><span>·&nbsp;&nbsp; </span><![endif]><span>Tiêu tốn nhiều  -->
+                <!-- thời gian và tiền bạc hơn mức có thể.<o:p></o:p></span></p> -->
+            <!-- <p class="MsoNormal"> -->
+                <!-- <span><o:p>&nbsp;</o:p></span></p> -->
+            <!-- <p class="style3" style="mso-add-space: auto; mso-list: l0 level1 lfo1"> -->
+                <!-- <![if !supportLists]><span>·&nbsp;&nbsp; </span><![endif]><span>Vay tiền để  -->
+                <!-- chơi bạc.<o:p></o:p></span></p> -->
+            <!-- <p class="MsoNormal"> -->
+                <!-- <span><o:p>&nbsp;</o:p></span></p> -->
+            <!-- <p class="style3" style="mso-add-space: auto; mso-list: l0 level1 lfo1"> -->
+                <!-- <![if !supportLists]><span>·&nbsp;&nbsp; </span><![endif]><span>Cố gắng thắng  -->
+                <!-- lại phần cược đã thua.<o:p></o:p></span></p> -->
+            <!-- <p class="MsoNormal"> -->
+                <!-- <span><o:p>&nbsp;</o:p></span></p> -->
+            <!-- <p class="style3" style="mso-add-space: auto; mso-list: l0 level1 lfo1"> -->
+                <!-- <![if !supportLists]><span>·&nbsp;&nbsp; </span><![endif]><span>Xem xét các  -->
+                <!-- hành vi bất hợp pháp như giả mạo, gian lận hoặc trộm cắp để làm vốn.<o:p></o:p></span></p> -->
+            <!-- <p class="MsoNormal"> -->
+                <!-- <span><o:p>&nbsp;</o:p></span></p> -->
+            <!-- <p class="style3" style="mso-add-space: auto; mso-list: l0 level1 lfo1"> -->
+                <!-- <![if !supportLists]><span lang="EN-US">·<span>&nbsp;&nbsp; </span></span><![endif]> -->
+                <!-- <span lang="EN-US">Mất ngủ vì chơi bài<o:p></o:p></span></p> -->
+            <!-- <p class="MsoNormal"> -->
+                <!-- <span lang="EN-US"><o:p>&nbsp;</o:p></span></p> -->
+            <!-- <p class="style3" style="mso-add-space: auto; mso-list: l0 level1 lfo1"> -->
+                <!-- <![if !supportLists]><span lang="EN-US">·<span>&nbsp;&nbsp; </span></span><![endif]> -->
+                <!-- <span lang="EN-US">Xem xét việc làm tổn hại đến bản thân như là kết quả  -->
+                <!-- của việc chơi bài</span><span>.</span><span lang="EN-US"><o:p></o:p></span></p> -->
+            <!-- <p class="MsoNormal"> -->
+                <!-- <span lang="EN-US"><o:p>&nbsp;</o:p></span></p> -->
+            <!-- <p class="style3" style="mso-add-space: auto; mso-list: l0 level1 lfo1"> -->
+                <!-- <![if !supportLists]><span lang="EN-US">·<span>&nbsp;&nbsp; </span></span><![endif]> -->
+                <!-- <span lang="EN-US">Chơi bài để kiếm tiền để đáp ứng các nghĩa vụ tài  -->
+                <!-- chính</span><span>.</span><span lang="EN-US"><o:p></o:p></span></p> -->
+            <!-- <p class="MsoNormal"> -->
+                <!-- <span lang="EN-US"><o:p>&nbsp;</o:p></span></p> -->
+            <!-- <p class="style3" style="mso-add-space: auto; mso-list: l0 level1 lfo1"> -->
+                <!-- <![if !supportLists]><span lang="EN-US">·<span>&nbsp;&nbsp; </span></span><![endif]> -->
+                <!-- <span>N</span><span lang="EN-US">ỗ lực để giảm bớt hay ngừng chơi bài</span><span>  -->
+                <!-- bị thất bại.</span><span lang="EN-US"><o:p></o:p></span></p> -->
+            <!-- <p class="MsoNormal"> -->
+                <!-- <span lang="EN-US"><o:p>&nbsp;</o:p></span></p> -->
+            <!-- <p class="MsoNormal"> -->
+                <!-- <b><span class="style4" lang="EN-US">NHỮNG ẢNH HƯỞNG CỦA CHƠI BẠC</span><span  -->
+                    <!-- class="style4"> CÓ VẤN ĐỀ</span><span lang="EN-US"><o:p></o:p></span></b></p> -->
+            <!-- <p class="MsoListParagraphCxSpFirst"> -->
+                <!-- <![if !supportLists]><span lang="EN-US">·<span>&nbsp;&nbsp; </span></span><![endif]> -->
+                <!-- <span lang="EN-US">Cảm xúc buồn bã / trầm cảm<o:p></o:p></span></p> -->
+            <!-- <p class="MsoListParagraphCxSpMiddle"> -->
+                <!-- <![if !supportLists]><span lang="EN-US">·<span>&nbsp;&nbsp; </span></span><![endif]> -->
+                <!-- <span lang="EN-US">Tan vỡ gia đình/các mối quan hệ<o:p></o:p></span></p> -->
+            <!-- <p class="MsoListParagraphCxSpMiddle"> -->
+                <!-- <![if !supportLists]><span lang="EN-US">·<span>&nbsp;&nbsp; </span></span><![endif]> -->
+                <!-- <span lang="EN-US">Khả năng tự làm hại chính mình<o:p></o:p></span></p> -->
+            <!-- <p class="MsoListParagraphCxSpMiddle"> -->
+                <!-- <![if !supportLists]><span lang="EN-US">·<span>&nbsp;&nbsp; </span></span><![endif]> -->
+                <!-- <span lang="EN-US">Thua lỗ<o:p></o:p></span></p> -->
+            <!-- <p class="MsoListParagraphCxSpMiddle"> -->
+                <!-- <![if !supportLists]><span lang="EN-US">·<span>&nbsp;&nbsp; </span></span><![endif]> -->
+                <!-- <span>Trục trặc tài chính</span><span lang="EN-US"><o:p></o:p></span></p> -->
+            <!-- <p class="MsoListParagraphCxSpLast"> -->
+                <!-- <![if !supportLists]><span lang="EN-US">·<span>&nbsp;&nbsp; </span></span><![endif]> -->
+                <!-- <span lang="EN-US">Khả năng</span><span> phạm tội</span><span lang="EN-US"><o:p></o:p></span></p> -->
+        <!-- </td> -->
+
+    <!-- </tr> -->
+<!-- </table>    -->
+</div>
+</body>
+</html>

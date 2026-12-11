@@ -1,0 +1,437 @@
+﻿
+
+    <!DOCTYPE html>
+<html >
+
+<head>
+
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <!-- <meta name="viewport" content="width=device-width, initial-scale=1"> -->
+	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+    <meta name="description" content="">
+    <meta name="author" content="">
+
+    <title>Gaming Rule</title>
+
+    <!-- Bootstrap Core CSS -->
+    <link href="bootstrap/css/bootstrap.min.css" rel="stylesheet">
+
+   
+
+  
+
+    <!-- Custom Fonts -->
+    <link href="bootstrap/font-awesome/css/font-awesome.min.css" rel="stylesheet" type="text/css">
+
+  <!-- <script src="Scripts/jquery-1.4.1.min.js" type="text/javascript"></script> -->
+  <script>
+      document.onselectstart = function () {
+          window.getSelection().removeAllRanges();
+      };
+</script>
+
+   <script>
+
+       var idleTime = 30000;
+	var idleTimer;
+
+	function startIdleTimer() {
+		idleTimer = setTimeout(goHome, idleTime);
+	}
+
+	function resetIdleTimer() {
+		clearTimeout(idleTimer);
+		startIdleTimer();
+	}
+
+	function goHome() {
+		window.location.href = "home.htm";
+	}
+
+	["touchstart","touchmove","click","scroll"].forEach(function(evt){
+		document.addEventListener(evt, resetIdleTimer, true);
+	});
+
+	startIdleTimer();
+            
+      
+    </script>
+<script>
+	document.addEventListener('gesturestart', function (e) {
+		e.preventDefault();
+	});
+
+	document.addEventListener('touchmove', function (e) {
+    if (e.scale && e.scale !== 1) {
+        e.preventDefault();
+    }
+	}, { passive: false });
+
+	document.addEventListener('dblclick', function(e){
+		e.preventDefault();
+	}, { passive: false });
+</script>
+</head>
+
+<body style="overflow: -moz-scrollbars-vertical;overflow-x: hidden;">
+<div class=row>
+        <div class="col-sm-12" style="background-color:white">
+              <div class=row"> 
+                  <div class="col-sm-1" style="vertical-align:middle;text-align:left;padding-left:10px">
+                   <a href="Home_ko.htm">  <h1><img src="assets/images/btn_back.png" height=80 /></h1></a>
+                </div>
+                  <div class="col-sm-10" id="parent-element" style="height:120px;text-align:center">
+                      <h1 style="color:#6c000a;font-size:100px;font-weight:bold">게임 규칙</h1>
+                </div>
+                  <div class=col-sm-1 style="text-align:right;vertical-align:middle">
+                 
+                </div>
+            </div>
+           
+
+        </div>
+    </div>
+    <link href="assets/main.css" rel="stylesheet" type="text/css" />
+    <style>
+	html, body{
+			overflow-y: auto;   
+			overflow-x: hidden; 
+			touch-action: pan-y;
+		}
+	table.MsoTableGrid{
+		margin-left:auto;
+		margin-right:auto;
+		border-collapse:collapse;
+	}
+
+	table.MsoTableGrid td,
+	table.MsoTableGrid th{
+		text-align:center !important;
+		vertical-align:middle !important;
+	}
+	table.MsoTableGrid p{
+		margin:0;
+	}
+ p.MsoNormal
+	{margin-top:0in;
+	margin-right:0in;
+	margin-bottom:10.0pt;
+	margin-left:0in;
+	line-height:115%;
+	font-size:20px;
+	
+	}
+	
+
+
+        p.MsoListParagraphCxSpFirst
+	{margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.5in;
+	margin-bottom:.0001pt;
+	line-height:115%;
+	
+	font-family:"Calibri","sans-serif";
+	}
+p.MsoListParagraphCxSpMiddle
+	{margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.5in;
+	margin-bottom:.0001pt;
+	line-height:115%;
+	
+	font-family:"Calibri","sans-serif";
+	}
+p.MsoListParagraphCxSpLast
+	{margin-top:0in;
+	margin-right:0in;
+	margin-bottom:10.0pt;
+	margin-left:.5in;
+	line-height:115%;
+
+	font-family:"Calibri","sans-serif";
+	}
+
+        .style1
+        {
+            color: #FF0000;
+        }
+
+    </style>
+<div style="padding:10px">
+
+<div class="game_title">식보</div>
+<div class="game_rule">
+    <p class="MsoNormal">
+        <b><span lang="EN-US">식보 (Sic Bo)</span></b>
+		<span lang="EN-US">식보는 “Tai Sai” 또는 “Dai Siu”라고도 하며 아시아에서 매우 인기있는 카지노 테이블 게임이다.<span class="apple-converted-space">&nbsp;<o:p></o:p></span></span></p>
+    <p class="MsoNormal">
+        <span lang="EN-US">이 게임은 세 개의 주사위를 굴려서 승패를 결정짓는 예측게임이다. 이 게임은 테이블과 주사위 세 개를 이용하여 플레이한다. 일견 카지노 크랩스와 비슷해 보이나 식보는 이해하고 플레이하기 약간 더 쉽다.<o:p></o:p></span></p>
+    
+	<p class="MsoNormal">
+		<img 
+			src="assets/images/content_sicbo.png"
+			width="712"
+			height="287"
+			style="display:block; margin:auto;" />
+	</p>
+	
+    <p class="MsoNormal">
+        <b><span lang="EN-US"><o:p>&nbsp;</o:p></span></b></p>
+
+    <p class="MsoNormal">
+        <span lang="EN-US" class="headline2">플레이 방법</span>
+        <span lang="EN"><o:p></o:p></span>
+    </p>
+	
+    <table border="1" cellpadding="0" cellspacing="0" class="MsoTableGrid">
+        <tr>
+            <td valign="top" width="250">
+                <p align="center" class="MsoNormal">
+                    <b><span lang="EN-US">배팅 옵션<o:p></o:p></span></b></p>
+            </td>
+            <td valign="top" width="630">
+                <p align="center" class="MsoNormal">
+                    <b><span lang="EN-US">내용<o:p></o:p></span></b></p>
+            </td>
+            <td valign="top" width="123">
+                <p align="center" class="MsoNormal">
+                    <b><span lang="EN-US">배당률<o:p></o:p></span></b></p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top" width="151">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">Specific Triple<o:p></o:p></span></p>
+            </td>
+            <td valign="top" width="416">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">세 개의 주사위의 특정 숫자가 모두 동일 (예: 5가 세 개)<o:p></o:p></span></p>
+            </td>
+            <td valign="top" width="123">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">150:1<o:p></o:p></span></p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top" width="151">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">Any Triple<o:p></o:p></span></p>
+            </td>
+            <td valign="top" width="416">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">세 개의 주사위의 아무 숫자가 모두 동일<o:p></o:p></span></p>
+            </td>
+            <td valign="top" width="123">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">24:1<o:p></o:p></span></p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top" width="151">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">Specific Double<o:p></o:p></span></p>
+            </td>
+            <td valign="top" width="416">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">두 개의 주사위의 특정 숫자가 동일 (예: 5가 두 개)<o:p></o:p></span></p>
+            </td>
+            <td valign="top" width="123">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">8:1<o:p></o:p></span></p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top" width="151">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">Two-Dice Combination<o:p></o:p></span></p>
+            </td>
+            <td valign="top" width="416">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">두 개의 주사위의 숫자는 다르나 특정한 숫자가 나올 때 (5와 6)<o:p></o:p></span></p>
+            </td>
+            <td valign="top" width="123">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">5:1<o:p></o:p></span></p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top" width="151">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">Specific Number<o:p></o:p></span></p>
+            </td>
+            <td colspan="2" valign="top" width="539">
+                <p class="MsoNormal">
+                    <span lang="EN-US"><span>
+                    </span><b>한 개의 특정 숫자가 나올 때(예 5)</b><o:p></o:p></span></p>
+            </td>
+        </tr>
+        <tr>
+            <td rowspan="3" valign="top" width="151">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US"><o:p>&nbsp;</o:p></span></p>
+            </td>
+            <td valign="top" width="416">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">주사위 하나에서 특정 숫자가 나올 경우<o:p></o:p></span></p>
+            </td>
+            <td valign="top" width="123">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">1:1<o:p></o:p></span></p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top" width="416">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">주사위 둘에서 특정 숫자가 나올 경우<o:p></o:p></span></p>
+            </td>
+            <td valign="top" width="123">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">2:1<o:p></o:p></span></p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top" width="416">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">주사위 세개에서 특정 숫자가 나올 경우<o:p></o:p></span></p>
+            </td>
+            <td valign="top" width="123">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">3:1<o:p></o:p></span></p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top" width="151">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">Three Dice Total<o:p></o:p></span></p>
+            </td>
+            <td colspan="2" valign="top" width="539">
+                <p class="MsoNormal">
+                    <span lang="EN-US"><span>
+                    </span>Sum of all three dice<o:p></o:p></span></p>
+            </td>
+        </tr>
+        <tr>
+            <td rowspan="6" valign="top" width="151">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US"><o:p>&nbsp;</o:p></span></p>
+            </td>
+            <td valign="top" width="416">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">세 개의 주사위 숫자의 합이 4 또는 17<o:p></o:p></span></p>
+            </td>
+            <td valign="top" width="123">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">50:1<o:p></o:p></span></p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top" width="416">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">세 개의 주사위 숫자의 합이 5 또는 16<o:p></o:p></span></p>
+            </td>
+            <td valign="top" width="123">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">18:1<o:p></o:p></span></p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top" width="416">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">세 개의 주사위 숫자의 합이 6 또는 15<o:p></o:p></span></p>
+            </td>
+            <td valign="top" width="123">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">14:1<o:p></o:p></span></p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top" width="416">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">세 개의 주사위 숫자의 합이 7 또는 14<o:p></o:p></span></p>
+            </td>
+            <td valign="top" width="123">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">12:1<o:p></o:p></span></p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top" width="416">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">세 개의 주사위 숫자의 합이 8 또는 13<o:p></o:p></span></p>
+            </td>
+            <td valign="top" width="123">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">8:1<o:p></o:p></span></p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top" width="416">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">세 개의 주사위 숫자의 합이 9, 10, 11, 또는 12<o:p></o:p></span></p>
+            </td>
+            <td valign="top" width="123">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">6:1<o:p></o:p></span></p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top" width="151">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">Small<o:p></o:p></span></p>
+            </td>
+            <td valign="top" width="416">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">세 개의 주사위 숫자의 합이 4~10. 이 베팅은 모든 트리플에서 패한다.<o:p></o:p></span></p>
+            </td>
+            <td valign="top" width="123">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">1:1<o:p></o:p></span></p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top" width="151">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">Big<o:p></o:p></span></p>
+            </td>
+            <td valign="top" width="416">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">세 개의 주사위 숫자의 합이 11~17. 이 베팅은 모든 트리플에서 패한다.<o:p></o:p></span></p>
+            </td>
+            <td valign="top" width="123">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN-US">1:1<o:p></o:p></span></p>
+            </td>
+        </tr>
+    </table>
+    <p class="MsoNormal">
+        <b><span lang="EN-US"><o:p>&nbsp;</o:p></span></b></p>
+    <p class="MsoNormal">
+        <b><span lang="EN-US"><span class="style1">세부규칙</span><span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        </span><o:p></o:p></span></b>
+    </p>
+    <p class="MsoListParagraphCxSpFirst">
+        <![if !supportLists]><span lang="EN-US">1.<span>&nbsp;&nbsp; </span></span><![endif]>
+        <span lang="EN-US">주사위가 “cocked” 되거나 한 주사위가 다른 주사위 위에 올라탈 (stacked) 경우, 그 라운드는 무효로 한다.<span><o:p></o:p></span></span></p>
+    <p class="MsoListParagraphCxSpMiddle">
+        <![if !supportLists]><span lang="EN-US">2.<span>&nbsp;&nbsp; </span></span><![endif]>
+        <span lang="EN-US">주사위가 쉐이커에서 깨질 경우, 그 라운드는 무효로 한다.<span><o:p></o:p></span></span></p>
+    <p class="MsoListParagraphCxSpMiddle">
+        <![if !supportLists]><span lang="EN-US">3.<span>&nbsp;&nbsp; </span></span><![endif]>
+        <span lang="EN-US">흔들기 전에 커버가 닫혀 있지 않은 경우, 그 라운드는 무효로 한다.<span><o:p></o:p></span></span></p>
+    <p class="MsoListParagraphCxSpMiddle">
+        <![if !supportLists]><span lang="EN-US">4.<span>&nbsp;&nbsp; </span></span><![endif]>
+        <span lang="EN-US">세이커가 오작동할 경우, 그 라운드는 무효로 한다.<o:p></o:p></span></p>
+    <p class="MsoListParagraphCxSpMiddle">
+        <![if !supportLists]><span lang="EN-US">5.<span>&nbsp;&nbsp; </span></span><![endif]>
+        <span lang="EN-US">표시등이 오작동할 경우에는 결과는 인정하며, 그에 따라 배당액이 지급된다.<span><o:p></o:p></span></span></p>
+    <p class="MsoListParagraphCxSpMiddle">
+        <![if !supportLists]><span lang="EN-US">6.<span>&nbsp;&nbsp; </span></span><![endif]>
+        <span lang="EN-US">상기 규칙에 관한 분쟁이 발생할 경우 테이블게임 매니저가 최종 결정권을 갖는다.<o:p></o:p></span></p>
+    </div>
+</div>
+</body>
+</html>

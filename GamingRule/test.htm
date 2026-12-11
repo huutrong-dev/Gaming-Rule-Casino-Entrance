@@ -1,0 +1,47 @@
+﻿<!DOCTYPE html>
+<html>
+<body>
+
+      <OBJECT classid="clsid:9BE31822-FDAD-461B-AD51-BE1D1C159921"
+     codebase="http://downloads.videolan.org/pub/videolan/vlc/latest/win32/axvlc.cab"
+     width="100%" height="100%" id="vlcEmb" events="True">
+ 
+   <param name="ShowDisplay" value="True" />
+   <param name="AutoLoop" value="True" />
+   <param name="AutoPlay" value="True" />
+   <param name="aspectRatio" value="16:9" />
+    <param name="src" value="rtsp://123.30.116.86:1935/BA701/701tiny.stream" />
+   <embed id="vlcEmb" aspectRatio="16:9" type="application/x-google-vlc-plugin" version="VideoLAN.VLCPlugin.2" autoplay="yes" loop="yes" width="100%" height="100%"
+     target="rtsp://123.30.116.86:1935/BA701/701tiny.stream"></embed>
+     
+</OBJECT>
+
+
+<p id="demo">Click the button to change the color of this paragraph.</p>
+
+
+
+<script type="text/javascript" language="javascript">
+    var vlc = document.getElementById("vlcEmb");
+    alert(vlc);
+   player("rtmp://123.30.116.86:1935/BA705/705tiny.stream");
+    function player(vid) {
+        try {
+            var options = new Array(":aspect-ratio=16:10");
+            var id = vlc.playlist.add(vid, 'Video', options);
+            vlc.video.aspectRatio = "16:9";
+            vlc.playlist.playItem(id);
+            vlc.video.fullscreen = false;
+
+        }
+        catch (ex) {
+            alert(ex);
+        }
+    }
+    function mute() {
+        vlc.audio.toggleMute();
+    }
+  </script>
+
+</body>
+</html>

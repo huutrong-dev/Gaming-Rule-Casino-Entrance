@@ -1,0 +1,439 @@
+﻿<!DOCTYPE html>
+<html >
+
+<head>
+
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <!-- <meta name="viewport" content="width=device-width, initial-scale=1"> -->
+	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+    <meta name="description" content="">
+    <meta name="author" content="">
+
+    <title>Gaming Rule</title>
+
+    <!-- Bootstrap Core CSS -->
+    <!-- <link href="bootstrap/css/bootstrap.min.css" rel="stylesheet"> -->
+	<!-- <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.0.0/dist/css/bootstrap.min.css" integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm" crossorigin="anonymous"> -->
+	<link href="bootstrap/fontawesome-free/css/all.min.css" rel="stylesheet" type="text/css">
+	<link href="bootstrap/bootstrap.min.css" rel="stylesheet">
+   
+
+  
+
+    <!-- Custom Fonts -->
+    <link href="bootstrap/font-awesome/css/font-awesome.min.css" rel="stylesheet" type="text/css">
+<!-- <script src="Scripts/jquery-1.4.1.min.js" type="text/javascript"></script> -->
+  <script>
+      document.onselectstart = function () {
+          window.getSelection().removeAllRanges();
+      };
+</script>
+
+    <script>
+
+        var idleTime = 30000;
+	var idleTimer;
+
+	function startIdleTimer() {
+		idleTimer = setTimeout(goHome, idleTime);
+	}
+
+	function resetIdleTimer() {
+		clearTimeout(idleTimer);
+		startIdleTimer();
+	}
+
+	function goHome() {
+		window.location.href = "home.htm";
+	}
+
+	["touchstart","touchmove","click","scroll"].forEach(function(evt){
+		document.addEventListener(evt, resetIdleTimer, true);
+	});
+
+	startIdleTimer();
+            
+      
+    </script>
+<script>
+	document.addEventListener('gesturestart', function (e) {
+		e.preventDefault();
+	});
+
+	document.addEventListener('touchmove', function (e) {
+    if (e.scale && e.scale !== 1) {
+        e.preventDefault();
+    }
+	}, { passive: false });
+
+	document.addEventListener('dblclick', function(e){
+		e.preventDefault();
+	}, { passive: false });
+</script>	
+
+  
+</head>
+
+<body style="overflow: -moz-scrollbars-vertical;overflow-x: hidden;">
+<div class=row>
+        <div class="col-sm-12" style="background-color:white">
+              <div class=row"> 
+                  <div class="col-sm-1" style="vertical-align:middle;text-align:left;padding-left:10px">
+                   <a href="Home_cn.htm">  <h1><img src="assets/images/btn_back.png" height=80 /></h1></a>
+                </div>
+                  <div class="col-sm-12" id="parent-element" style="height:120px;text-align:center">
+                      <h1 style="color:#6c000a;font-size:100px;font-weight:bold">游戏规则</h1>
+                </div>
+                  <div class=col-sm-1 style="text-align:right;vertical-align:middle">
+                 
+                </div>
+            </div>
+           
+
+        </div>
+    </div>
+    <link href="assets/main.css" rel="stylesheet" type="text/css" />
+    <style>
+html, body{
+			overflow-y: auto;   
+			overflow-x: hidden; 
+			touch-action: pan-y;
+		}
+.cont-border: {
+	border: 5px solid rgba(0,0,0,.125) !important;
+}
+
+
+
+table.MsoTableGrid
+	{border:solid windowtext 1.0pt;
+	
+	
+	}
+ p.MsoNormal
+	{margin-top:0in;
+	margin-right:0in;
+	margin-bottom:10.0pt;
+	margin-left:0in;
+	line-height:115%;
+	font-size:20px;
+	
+	}
+	
+  
+        p.MsoListParagraphCxSpFirst
+	{margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.5in;
+	margin-bottom:.0001pt;
+	line-height:115%;
+	font-size:20px;
+	font-family:"Calibri","sans-serif";
+	}
+p.MsoListParagraphCxSpMiddle
+	{margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.5in;
+	margin-bottom:.0001pt;
+	line-height:115%;
+	font-size:20px;
+	font-family:"Calibri","sans-serif";
+	}
+p.MsoListParagraphCxSpLast
+	{margin-top:0in;
+	margin-right:0in;
+	margin-bottom:10.0pt;
+	margin-left:.5in;
+	line-height:115%;
+	font-size:20px;
+	font-family:"Calibri","sans-serif";
+	}
+
+      
+        .style1
+        {
+            text-indent: -.25in;
+            line-height: 115%;
+            font-size: 11.0pt;
+            font-family: Calibri, sans-serif;
+            color: black;
+            margin-left: .5in;
+            margin-right: 0in;
+            margin-top: 0in;
+            margin-bottom: 10.0pt;
+        }
+
+      
+    </style>
+<div style="padding:10px">
+
+<div class="game_title">老虎机游戏规则</div>
+<div class="game_rule">
+
+    <p class="MsoNormal">
+        <span lang="ZH-TW">
+        当我们看到数不胜数，各式各样变化无穷的老虎机游戏时其实它们的玩法却不尽相同。只要学会机器上面按钮的用途并且懂得怎样去读懂上面的出彩表，那么您就可以轻松玩转任何一款形式的老虎机了。<o:p></o:p></span></p>
+    <p class="MsoNormal">
+        <span lang="ZH-TW">
+        话虽如此但也请谨记当您在玩游戏过程中，卷轴转动停止时未必会洽好停在出彩表的派彩线上。如果阁下您对任何一款老虎机存在任何疑问，请务必咨询赌场内</span><span 
+            lang="ZH-CN">部</span><span lang="ZH-TW">游戏机管理员</span><span lang="ZH-CN">工</span><span 
+            lang="ZH-TW">，他们将会很乐意为您服务。<o:p></o:p></span></p>
+    <p class="MsoNormal">
+        <span lang="EN-US"><o:p>&nbsp;</o:p></span></p>
+    <p class="MsoNormal">
+        <b><span lang="ZH-TW" class="text-danger font-weight-bold">老虎机按键<o:p></o:p></span></b></p>
+    <p class="MsoNormal">
+        <span lang="EN-US"><o:p>&nbsp;</o:p></span></p>
+    <p class="MsoNormal">
+        <span lang="ZH-TW">所有带有图像功能的老虎机的前方都排列着不同的按键。所有这些按键都有着各自的作用和用途。总体上来说这些按键分为两行，一行至少</span><span 
+            lang="EN-US">5</span><span lang="ZH-TW">个按键，但有些也会以每行</span><span 
+            lang="EN-US">5</span><span lang="ZH-TW">到</span><span lang="EN-US">7</span><span 
+            lang="ZH-TW">个按键排列。</span><span lang="EN-US"><o:p></o:p></span></p>
+    <p class="MsoNormal">
+        <span lang="EN-US"><o:p>&nbsp;</o:p></span></p>
+    <p class="MsoNormal">
+        <span lang="ZH-TW">后面一排的按键往往和玩家要下注在每条线上的数量有关，按从左到右，从小到大的顺序排列。例如每条线上注码为</span><span 
+            lang="EN-US">1</span><span lang="ZH-TW">，</span><span lang="EN-US">2</span><span 
+            lang="ZH-TW">，</span><span lang="EN-US">5</span><span lang="ZH-TW">，</span><span 
+            lang="EN-US">10</span><span lang="ZH-TW">，</span><span lang="EN-US">20</span><span 
+            lang="ZH-TW">的排列。后面这排按键往往在游戏中起着决定性作用。</span><span lang="EN-US"><o:p></o:p></span></p>
+    <p class="MsoNormal">
+        <span lang="EN-US"><o:p>&nbsp;</o:p></span></p>
+    <p class="MsoNormal">
+        <span lang="ZH-TW">前排按键包括每轮转动线，最大下注，退钱，有些还会有帮助按键。这些按键的具体用途解释如下。<o:p></o:p></span></p>
+		
+		
+    <!-- <p class="MsoNormal"> -->
+        <!-- <span lang="EN-US"><o:p>&nbsp;</o:p></span></p> -->
+    <!-- <p class="MsoNormal"> -->
+        <!-- <b><span lang="ZH-TW">每轮转动线<o:p></o:p></span></b></p> -->
+    <!-- <p class="MsoNormal"> -->
+        <!-- <span lang="ZH-TW">这些按键控制着每轮游戏下注在几条线。<o:p></o:p></span></p> -->
+    <!-- <p class="MsoNormal"> -->
+        <!-- <span lang="EN-US"><o:p>&nbsp;</o:p></span></p> -->
+    <!-- <p class="MsoNormal"> -->
+        <!-- <b><span lang="ZH-TW">最大下注<o:p></o:p></span></b></p> -->
+    <!-- <p class="MsoNormal"> -->
+        <!-- <span lang="ZH-TW">这些按键表示游戏时自动按最大数量的金额下注。<o:p></o:p></span></p> -->
+    <!-- <p class="MsoNormal"> -->
+        <!-- <span lang="EN-US"><o:p>&nbsp;</o:p></span></p> -->
+    <!-- <p class="MsoNormal"> -->
+        <!-- <b><span lang="ZH-TW">退钱</span><span lang="EN-US">/</span><span lang="ZH-TW">结算</span><span  -->
+            <!-- lang="EN-US"><o:p></o:p></span></b></p> -->
+    <!-- <p class="MsoNormal"> -->
+        <!-- <span lang="ZH-TW">按此键即表示您将从机器里面取出现金。<o:p></o:p></span></p> -->
+    <!-- <p class="MsoNormal"> -->
+        <!-- <span lang="EN-US"><o:p>&nbsp;</o:p></span></p> -->
+    <!-- <p class="MsoNormal"> -->
+        <!-- <b><span lang="ZH-TW">帮助</span><span lang="EN-US">/</span><span lang="ZH-TW">查看出彩表</span><span  -->
+            <!-- lang="EN-US"><o:p></o:p></span></b></p> -->
+    <!-- <p class="MsoNormal"> -->
+        <!-- <span lang="ZH-TW">在有些特定的机器上此按键将引导至游戏介绍或信息页面。<o:p></o:p></span></p> -->
+
+	<div class="card-deck">
+		  <div class="card col-md-4">
+			
+			<img align="left" alt="Description: Video Slot Diagram" 
+            hspace="12" 
+            src="assets/images/all_button_press.png" 
+            v:shapes="Picture_x0020_17" width="100%" /><span lang="EN-US"><o:p></o:p></span>
+			  
+			
+		  </div>
+		  <div class="card col-md-8">
+			<div class="card-body">
+			  <h5 class="card-title text-danger font-weight-bold"><img src="assets/images/1_circle.png" width="20px" class="mr-2"/>开始/旋转</h5>
+			  <p class="card-text font-weight-normal">游戏开始</p>
+			  
+			  <h5 class="card-title text-danger font-weight-bold"><img src="assets/images/2_circle.png" width="20px" class="mr-2"/>满线下注</h5>
+			  <p class="card-text font-weight-normal">就一按此键就能自动设定成满线下注</p>
+			  
+			  <h5 class="card-title text-danger font-weight-bold"><img src="assets/images/3_circle.png" width="20px" class="mr-2"/>设定投注线</h5>
+			  <p class="card-text font-weight-normal">这些按键控制每次投注“线”的数量</p>
+			  
+			  <h5 class="card-title text-danger font-weight-bold"><img src="assets/images/4_circle.png" width="20px" class="mr-2"/>自动开始</h5>
+			  <p class="card-text font-weight-normal">按下这个按钮或使用插槽选择开始不停止旋转</p>
+			  
+			  <h5 class="card-title text-danger font-weight-bold"><img src="assets/images/5_circle.png" width="20px" class="mr-2"/>赢得领取</h5>
+			  <p class="card-text font-weight-normal">使用此按钮添加最新所赢得到您账户来兑现</p>
+			  
+			  <h5 class="card-title text-danger font-weight-bold"><img src="assets/images/6_circle.png" width="20px" class="mr-2"/>信息和帮助</h5>
+			  <p class="card-text font-weight-normal">了解更多细节、规则和奖金</p>
+			  
+			  <h5 class="card-title text-danger font-weight-bold"><img src="assets/images/7_circle.png" width="20px" class="mr-2"/>兑现</h5>
+			  <p class="card-text font-weight-normal">按这个按钮就可以把钱从老虎机里领取兑现</p>
+			  
+			  <h5 class="card-title text-danger font-weight-bold"><img src="assets/images/8_circle.png" width="20px" class="mr-2"/>选项</h5>
+			  <p class="card-text font-weight-normal">改声音，旋转特性，语言</p>
+		  </div>
+		 </div>
+	</div>
+
+
+
+
+    <p class="MsoNormal">
+        <span lang="EN-US"><o:p>&nbsp;</o:p></span></p>
+    <p class="MsoNormal">
+        <b><span lang="ZH-TW" class="text-danger font-weight-bold">出彩表显示<o:p></o:p></span></b></p>
+    <p class="MsoNormal">
+        <span lang="EN-US"><o:p>&nbsp;</o:p></span></p>
+    <p class="MsoNormal">
+        <span lang="ZH-TW">一般来说老虎机的出彩表显示在以下三个地方。机器显示屏的上方；显示屏下方的控制板面；或者在通过按机器上的帮助</span><span 
+            lang="EN-US">/</span><span lang="ZH-TW">查看出彩表的按键显示在显示屏上。</span><span 
+            lang="EN-US"><o:p></o:p></span></p>
+    <p class="MsoNormal">
+        <span lang="ZH-TW">在游戏开始前建议您花一到两分钟的时间</span><span lang="ZH-CN">仔细</span><span 
+            lang="ZH-TW">阅读一下出彩表上的所有信息因为这将包含游戏出彩表，奖金和下注须知。如果累积奖池必须最大下注才能获得一般会标示</span><span 
+            lang="ZH-CN">于较</span><span lang="ZH-TW">明显的位置。<o:p></o:p></span></p>
+    <p class="MsoNormal">
+        <span lang="EN-US"><o:p>&nbsp;</o:p></span></p>
+    <p class="MsoNormal">
+        <b><span lang="ZH-TW" class="text-danger font-weight-bold">操作指南<o:p></o:p></span></b></p>
+    <p class="MsoNormal">
+        <span lang="ZH-TW">第一步：操作前先熟读出彩表<o:p></o:p></span></p>
+    <p class="MsoNormal">
+        <span lang="ZH-TW">第二步：投入硬币或纸币并确认其数额正确<o:p></o:p></span></p>
+    <p class="MsoNormal">
+        <span lang="ZH-TW">第三步：选择每条线的下注额度<o:p></o:p></span></p>
+    <p class="MsoNormal">
+        <span lang="ZH-TW">第四步：选择每轮游戏下注几条线<o:p></o:p></span></p>
+    <p class="MsoNormal">
+        <span lang="ZH-TW">第五步：轮轴滚动游戏开始<o:p></o:p></span></p>
+    <p class="MsoNormal">
+        <span lang="ZH-TW">第六步：输赢结果显示<o:p></o:p></span></p>
+    <p class="MsoNormal">
+        <span lang="ZH-TW">第七步：回到第五步操作<o:p></o:p></span></p>
+    <p class="MsoNormal">
+        <span lang="ZH-TW">第八步：按结算按键取出现金<o:p></o:p></span></p>
+    <p class="MsoNormal">
+        <span lang="EN-US"><o:p>&nbsp;</o:p></span></p>
+    <p class="MsoNormal">
+        <span lang="ZH-TW">老虎机是所有赌场游戏中最简单的一种，只需掌握小小技能就可以做个赢家。在我们来看对于每一位老虎机玩家来说最重要的还是第一步</span><span 
+            lang="EN-US">“</span><span lang="ZH-TW">必须</span><span lang="EN-US">”</span><span 
+            lang="ZH-TW">熟读出彩表。</span><span lang="EN-US"><o:p></o:p></span></p>
+    <p class="MsoNormal">
+        <span lang="EN-US"><o:p>&nbsp;</o:p></span></p>
+    <p class="MsoNormal">
+        <b><span lang="ZH-TW">要想学习具体的游戏，详情请见实际机器</span><span lang="ZH-CN">操作</span><span 
+            lang="ZH-TW">。<o:p></o:p></span></b></p>
+    <p class="MsoNormal">
+        <span lang="EN-US"><o:p>&nbsp;</o:p></span></p>
+    <p class="MsoNormal">
+        <b><span lang="ZH-TW" class="text-danger font-weight-bold">老虎机游戏规则及</span><span lang="ZH-TW" class="text-danger">处理方式</span><span 
+            lang="ZH-TW"><o:p></o:p></span></b></p>
+    <p class="MsoNormal">
+        <span lang="EN-US"><o:p>&nbsp;</o:p></span></p>
+    <p class="MsoNormal" 
+        style="mso-list: l0 level1 lfo1; mso-element: frame; mso-element-wrap: auto; mso-height-rule: exactly; text-underline: black;">
+        <![if !supportLists]><span lang="ZH-TW">1.<span>&nbsp;&nbsp;&nbsp; </span>
+        </span><![endif]><span lang="ZH-TW">根据越南法律规定，只有年满</span><span lang="EN-US">18</span><span 
+            lang="ZH-TW">周岁以上的外国籍人士允许进入赌场区域。<o:p></o:p></span></p>
+    <p class="MsoNormal" 
+        style="mso-list: l0 level1 lfo1; mso-element: frame; mso-element-wrap: auto; mso-height-rule: exactly; text-underline: black;">
+        <![if !supportLists]><span lang="ZH-TW">2.<span>&nbsp;&nbsp;&nbsp; </span>
+        </span><![endif]><span lang="ZH-TW">本公司管理层拥有绝对的自由裁量权，即有权拒绝任何一个人进入赌场且无需做出任何解释。<o:p></o:p></span></p>
+    <p class="MsoNormal" 
+        style="mso-list: l0 level1 lfo1; mso-element: frame; mso-element-wrap: auto; mso-height-rule: exactly; text-underline: black;">
+        <![if !supportLists]><span lang="ZH-TW">3.<span>&nbsp;&nbsp;&nbsp; </span>
+        </span><![endif]><span lang="ZH-TW">为了能够给所有客人提供一个既安全，隐秘又舒适的环境，在以下情形下赌场管理层可以</span><span 
+            lang="ZH-CN">有权提出</span><span lang="ZH-TW">要求任何一个人离开或拒绝进入赌场：<o:p></o:p></span></p>
+    <p class="MsoNormal" 
+        style="mso-list: l0 level2 lfo1; mso-element: frame; mso-element-wrap: auto; mso-height-rule: exactly; text-underline: black;">
+        <![if !supportLists]><span lang="ZH-TW">a.<span>&nbsp;&nbsp;&nbsp; </span>
+        </span><![endif]><span lang="ZH-TW">妨碍公众秩序</span><span lang="EN-US">/</span><span 
+            lang="ZH-TW">情绪失控<o:p></o:p></span></p>
+    <p class="MsoNormal" 
+        style="mso-list: l0 level2 lfo1; mso-element: frame; mso-element-wrap: auto; mso-height-rule: exactly; text-underline: black;">
+        <![if !supportLists]><span lang="ZH-TW">b.<span>&nbsp;&nbsp;&nbsp; </span>
+        </span><![endif]><span lang="ZH-TW">携带任何武器，危险品或毒品<o:p></o:p></span></p>
+    <p class="MsoNormal" 
+        style="mso-list: l0 level2 lfo1; mso-element: frame; mso-element-wrap: auto; mso-height-rule: exactly; text-underline: black;">
+        <![if !supportLists]><span lang="ZH-TW">c.<span>&nbsp;&nbsp;&nbsp; </span>
+        </span><![endif]><span lang="ZH-TW">携带或使用任何类型视频记录装置</span><span lang="EN-US">/</span><span 
+            lang="ZH-TW">或相类似的电子设备<o:p></o:p></span></p>
+    <p class="MsoNormal" 
+        style="mso-list: l0 level1 lfo1; mso-element: frame; mso-element-wrap: auto; mso-height-rule: exactly; text-underline: black;">
+        <![if !supportLists]><span lang="ZH-TW">4.<span>&nbsp;&nbsp;&nbsp; </span>
+        </span><![endif]><span lang="ZH-TW">所有包裹也许会被保安人员要求接受检查<o:p></o:p></span></p>
+    <p class="MsoNormal" 
+        style="mso-list: l0 level1 lfo1; mso-element: frame; mso-element-wrap: auto; mso-height-rule: exactly; text-underline: black;">
+        <![if !supportLists]><span lang="ZH-TW">5.<span>&nbsp;&nbsp;&nbsp; </span>
+        </span><![endif]><span lang="ZH-CN">如果客人在</span><span lang="ZH-TW">赌场</span><span 
+            lang="ZH-CN">内</span><span lang="ZH-TW">遗失或</span><span lang="ZH-CN">有</span><span 
+            lang="ZH-TW">贵重物品的</span><span lang="ZH-CN">损坏</span><span lang="ZH-TW">，公司领导层将</span><span 
+            lang="ZH-CN">概不</span><span lang="ZH-TW">负责。<o:p></o:p></span></p>
+    <p class="MsoNormal" 
+        style="mso-list: l0 level1 lfo1; mso-element: frame; mso-element-wrap: auto; mso-height-rule: exactly; text-underline: black;">
+        <![if !supportLists]><span lang="ZH-TW">6.<span>&nbsp;&nbsp;&nbsp; </span>
+        </span><![endif]><span lang="ZH-TW">公司在任何时候都将享有自由裁量权，</span><span lang="ZH-CN">有权</span><span 
+            lang="ZH-TW">暂停或终止任何一台老虎机的操作出于机器维护，维修保养或机器故障的目的并且此机器将暂停游戏直至保养或维修完毕。<o:p></o:p></span></p>
+    <p class="MsoNormal" 
+        style="mso-list: l0 level1 lfo1; mso-element: frame; mso-element-wrap: auto; mso-height-rule: exactly; text-underline: black;">
+        <![if !supportLists]><span lang="ZH-TW">7.<span>&nbsp;&nbsp;&nbsp; </span>
+        </span><![endif]><span lang="ZH-TW">
+        在机器故障，错误或由于赌场员工失误的情况下所造成的多赔款项或奖金一经要求客人应无条件退还超出的部分。<o:p></o:p></span></p>
+    <p class="MsoNormal" 
+        style="mso-list: l0 level1 lfo1; mso-element: frame; mso-element-wrap: auto; mso-height-rule: exactly; text-underline: black;">
+        <![if !supportLists]><span lang="ZH-TW">8.<span>&nbsp;&nbsp;&nbsp; </span>
+        </span><![endif]><span lang="ZH-TW">对在机器出现故障下所产生的游戏结果本公司没有赔付的义务，无论输赢。<o:p></o:p></span></p>
+    <p class="MsoNormal" 
+        style="mso-list: l0 level1 lfo1; mso-element: frame; mso-element-wrap: auto; mso-height-rule: exactly; text-underline: black;">
+        <![if !supportLists]><span lang="ZH-TW">9.<span>&nbsp;&nbsp;&nbsp; </span>
+        </span><![endif]><span lang="ZH-TW">
+        对于在机器出现故障，电力故障，人为破坏或其他任何可能发生的事情所造成的游戏终止，对其造成的相关结果本公司将不对任何客人</span><span 
+            lang="EN-US">/</span><span lang="ZH-TW">金额做出赔偿或退还。<o:p></o:p></span></p>
+    <p class="MsoNormal" 
+        style="mso-list: l0 level1 lfo1; mso-element: frame; mso-element-wrap: auto; mso-height-rule: exactly; text-underline: black;">
+        <![if !supportLists]><span lang="ZH-TW">10.<span> </span></span><![endif]>
+        <span lang="ZH-TW">
+        考虑到所有客人的权益，如果有任何一位客人离开但保留机器超过一小时（即使在离开前有通知工作人员）的，所有余额（如果有）将会被退出并兑换成现金后保存在账房，等待以上客人再次回到赌场时领取，那台被保留的机器可以供下一位客人使用。<o:p></o:p></span></p>
+    <p class="MsoNormal" 
+        style="mso-list: l0 level1 lfo1; mso-element: frame; mso-element-wrap: auto; mso-height-rule: exactly; text-underline: black;">
+        <![if !supportLists]><span lang="ZH-TW">11.<span> </span></span><![endif]>
+        <span lang="ZH-TW">
+        对于遗留在任何一台机器里的无人认领的钱或金额本公司享有绝对的决定权。在任何情况下如果有人认领，本公司将有权决定正确的失主（如果有）。<o:p></o:p></span></p>
+    <p class="MsoNormal" 
+        style="mso-list: l0 level1 lfo1; mso-element: frame; mso-element-wrap: auto; mso-height-rule: exactly; text-underline: black;">
+        <![if !supportLists]><span lang="ZH-TW">12.<span> </span></span><![endif]>
+        <span lang="ZH-TW">任何不利于越南法律的欺诈和犯罪行为都将受到控告或起诉。<o:p></o:p></span></p>
+    <p class="MsoNormal" 
+        style="mso-list: l0 level1 lfo1; mso-element: frame; mso-element-wrap: auto; mso-height-rule: exactly; text-underline: black;">
+        <![if !supportLists]><span lang="ZH-TW">13.<span> </span></span><![endif]>
+        <span lang="ZH-TW">对于在任何时候更改赌场营业时间的决定本公司将保留绝对的自由裁量权。<o:p></o:p></span></p>
+    <p class="MsoNormal" 
+        style="mso-list: l0 level1 lfo1; mso-element: frame; mso-element-wrap: auto; mso-height-rule: exactly; text-underline: black;">
+        <![if !supportLists]><span lang="ZH-TW">14.<span> </span></span><![endif]>
+        <span lang="ZH-TW">在不作出提前通知的情况下，本公</span><span lang="ZH-CN">司有权</span><span 
+            lang="ZH-TW">修改，增加，撤销或废除以上条款和规</span><span lang="ZH-CN">则</span><span 
+            lang="ZH-TW">。<o:p></o:p></span></p>
+    <p class="MsoNormal" 
+        style="mso-list: l0 level1 lfo1; mso-element: frame; mso-element-wrap: auto; mso-height-rule: exactly; text-underline: black;">
+        <![if !supportLists]><span lang="ZH-TW">15.<span> </span></span><![endif]>
+        <span lang="ZH-TW">
+        在游戏进行中所发生的情况，事件，或在任何情况下可能出现的问题若没有在以上被列举的规则和条款内，本公司领导层将保留最终的解释和决定权。<o:p></o:p></span></p>
+    <p class="MsoNormal" 
+        style="mso-list: l0 level1 lfo1; mso-element: frame; mso-element-wrap: auto; mso-height-rule: exactly; text-underline: black;">
+        <![if !supportLists]><span lang="ZH-TW">16.<span> </span></span><![endif]>
+        <span lang="ZH-TW">所有进入赌场的客人即被视为已经阅读，理解并接受以上所有规则和条款。<o:p></o:p></span></p>
+	<p class="MsoNormal" 
+        style="mso-list: l0 level1 lfo1; mso-element: frame; mso-element-wrap: auto; mso-height-rule: exactly; text-underline: black;">
+        <![if !supportLists]><span lang="ZH-TW">17.<span> </span></span><![endif]>
+        <span lang="ZH-TW">故意破坏机件索赔价格表<o:p></o:p></span></p>
+		<div style="margin-top: 10; width: 100%; float: right; padding-left: 10%">
+			<img align="left" alt="Description: Video Slot Diagram" height="700" 
+			hspace="12" 
+			src="assets/images/destruction.png" 
+			v:shapes="Picture_x0020_17" width="80%" />
+		</div>
+	
+	</div>
+				
+		 
+	</div>
+</div>
+</body>
+</html>

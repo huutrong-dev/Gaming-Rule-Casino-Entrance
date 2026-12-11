@@ -1,0 +1,596 @@
+﻿
+
+    <!DOCTYPE html>
+<html >
+
+<head>
+
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <!-- <meta name="viewport" content="width=device-width, initial-scale=1"> -->
+	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+    <meta name="description" content="">
+    <meta name="author" content="">
+
+    <title>Gaming Rule</title>
+
+    <!-- Bootstrap Core CSS -->
+    <link href="bootstrap/css/bootstrap.min.css" rel="stylesheet">
+
+   
+
+  
+
+    <!-- Custom Fonts -->
+    <link href="bootstrap/font-awesome/css/font-awesome.min.css" rel="stylesheet" type="text/css">
+<!-- <script src="Scripts/jquery-1.4.1.min.js" type="text/javascript"></script> -->
+  <script>
+      document.onselectstart = function () {
+          window.getSelection().removeAllRanges();
+      };
+</script>
+  
+   
+    <script>
+      
+        var idleTime = 30000;
+	var idleTimer;
+
+	function startIdleTimer() {
+		idleTimer = setTimeout(goHome, idleTime);
+	}
+
+	function resetIdleTimer() {
+		clearTimeout(idleTimer);
+		startIdleTimer();
+	}
+
+	function goHome() {
+		window.location.href = "home.htm";
+	}
+
+	["touchstart","touchmove","click","scroll"].forEach(function(evt){
+		document.addEventListener(evt, resetIdleTimer, true);
+	});
+
+	startIdleTimer();
+            
+      
+    </script>
+<script>
+	document.addEventListener('gesturestart', function (e) {
+		e.preventDefault();
+	});
+
+	document.addEventListener('touchmove', function (e) {
+    if (e.scale && e.scale !== 1) {
+        e.preventDefault();
+    }
+	}, { passive: false });
+
+	document.addEventListener('dblclick', function(e){
+		e.preventDefault();
+	}, { passive: false });
+</script>
+</head>
+
+<body style="overflow: -moz-scrollbars-vertical;overflow-x: hidden;">
+<div class=row>
+        <div class="col-sm-12" style="background-color:white">
+          <div class=row"> 
+                  <div class="col-sm-1" style="vertical-align:middle;text-align:left;padding-left:10px">
+                   <a href="Home.htm">  <h1><img src="assets/images/btn_back.png" height=80 /></h1></a>
+                </div>
+                  <div class="col-sm-10" id="parent-element" style="height:120px;text-align:center">
+                      <h1 style="color:#6c000a;font-size:100px;font-weight:bold">GAME RULES</h1>
+                </div>
+                  <div class=col-sm-1 style="text-align:right;vertical-align:middle">
+                 
+                </div>
+            </div>
+           
+
+        </div>
+    </div>
+    <link href="assets/main.css" rel="stylesheet" type="text/css" />
+    <style>
+html, body{
+			overflow-y: auto;   
+			overflow-x: hidden; 
+			touch-action: pan-y;
+		}
+table.MsoTableGrid{
+		margin-left:auto;
+		margin-right:auto;
+		border-collapse:collapse;
+	}
+
+	table.MsoTableGrid td,
+	table.MsoTableGrid th{
+		text-align:center !important;
+		vertical-align:middle !important;
+	}
+	table.MsoTableGrid p{
+		margin:0;
+	}
+ p.MsoNormal
+	{margin-top:0in;
+	margin-right:0in;
+	margin-bottom:10.0pt;
+	margin-left:0in;
+	line-height:115%;
+	
+	font-size:15.0pt;
+	padding:10px
+	}
+  
+        .style3
+        {
+            width: 72px;
+            height: 96px;
+        }
+        .style5
+        {
+            text-indent: -.25in;
+            line-height: 115%;
+            font-size: 15.0pt;
+            font-family: Calibri, sans-serif;
+            margin-left: .5in;
+            margin-right: 0in;
+            margin-top: 0in;
+            margin-bottom: .0001pt;
+        }
+        .style6
+        {
+            text-indent: -.25in;
+            line-height: 115%;
+            font-size: 15.0pt;
+            font-family: Calibri, sans-serif;
+            margin-left: .5in;
+            margin-right: 0in;
+            margin-top: 0in;
+            margin-bottom: 10.0pt;
+        }
+        .style7
+        {
+            text-indent: -.25in;
+            line-height: 115%;
+            vertical-align: baseline;
+            font-size:15.0pt;
+            font-family: Calibri, sans-serif;
+            margin-left: .5in;
+            margin-right: 0in;
+            margin-top: 0in;
+            margin-bottom: .0001pt;
+        }
+        .style8
+        {
+            text-indent: -.25in;
+            line-height: 115%;
+            vertical-align: baseline;
+            font-size: 15.0pt;
+            font-family: Calibri, sans-serif;
+            margin-left: .5in;
+            margin-right: 0in;
+            margin-top: 0in;
+            margin-bottom: 10.0pt;
+        }
+        .style9
+        {
+            width: 415px;
+        }
+        .style10
+        {
+            color: #FF0000;
+        }
+		.bg-header{
+			background-color: #d1cccc
+		}
+    </style>
+<div style="padding:10px">
+
+<div class="game_title">HO TRAM STUD POKER</div>
+<div class="game_rule">
+	<p class="MsoNormal">
+        <span lang="EN-US" class="headline2">INTRODUCTION<o:p></o:p></span>
+    </p>
+	<p class="MsoNormal">
+        <span lang="EN-US">Ho Tram Stud Poker is an exciting Poker game that started on 
+        a Cruise ship in the Caribbean Islands before it moved through the US and parts 
+        of Europe. Ho Tram Stud Poker is when you play the Dealer or house rather than 
+        other players, and there is also a Jackpot bonus which is progressive and so 
+        attractive to encourage more players to join in.<o:p></o:p></span></p>
+    <p class="MsoNormal">
+        <span lang="EN-US">If a Player’s ending five-card poker hand is higher than the 
+        Dealer, the Player wins regardless of whether other Player’s at the table have a 
+        higher hand.<o:p></o:p></span></p>
+    <p class="MsoNormal">
+        <span lang="EN-US" class="headline2">DESCRIPTION, INTERPRETATION OF GAME TERMS, IMAGES, HOW TO PLAY, PAYOUT<o:p></o:p></span></p>
+    <p class="MsoNormal">
+        <span lang="EN-US">Maximum Payout: $7,500 per Box, excluding Jackpot payment.<o:p></o:p></span>
+    </p>
+    <p class="MsoNormal">
+        <span lang="EN-US">♠ Each player places their Ante on the layout.<o:p></o:p></span></p>
+    <p class="MsoNormal">
+        <span lang="EN-US">♠ Each player also has the option to participate in the 
+        progressive Jackpot.<o:p></o:p></span></p>
+    <p class="MsoNormal">
+        <span lang="EN-US">♠ Each player and the Dealer will then receive five cards. 
+        All the cards are dealt face down, except one Dealer card is exposed.<o:p></o:p></span></p>
+    <p class="MsoNormal">
+        <span lang="EN-US">♠ The Player may examine their cards but sharing of 
+        information is not allowed.<o:p></o:p></span></p>
+    <p class="MsoNormal">
+        <span lang="EN-US">♠ Player violation will result in a dead hand and forfeiture 
+        of all wagers.<o:p></o:p></span></p>
+    <p class="MsoNormal">
+        <span lang="EN-US">♠ Players have the option to either play or fold. Any player 
+        choosing to play, must make an additional wager equal to twice the amount of the 
+        Ante.<o:p></o:p></span></p>
+    <p class="MsoNormal">
+        <span lang="EN-US">♠ Any player who chooses to fold forfeits his Ante.<o:p></o:p></span></p>
+    <p class="MsoNormal">
+        <span lang="EN-US">♠ After all the players have made their decisions, the Dealer 
+        reveals his four hole cards.<o:p></o:p></span></p>
+    <p class="MsoNormal">
+        <span lang="EN-US">♠ The Dealer only qualifies (plays) if their hand either (1) 
+        contains both an Ace and a King or (2) forms a pair or any higher-ranked poker 
+        hand.<o:p></o:p></span></p>
+    <p class="MsoNormal">
+        <span lang="EN-US">♠ The Dealer then compares his five-card hand to those of the 
+        other players. All players whose hands beat the Dealer’s qualified hand win.<o:p></o:p></span></p>
+    <p class="MsoNormal">
+        <span lang="EN-US">♠ If the Dealer’s hand does not qualify, only the Ante bets 
+        of player’s get paid while the respective raise bets all push (return to their 
+        respective players unpaid).<o:p></o:p></span></p>
+    <p class="MsoNormal">
+        <span lang="EN-US">♠ If a player’s cards beat the Dealer’s qualifying cards, the 
+        player will receive even money (1-1) on the Ante, and the following odds (list 
+        behind)<o:p></o:p></span></p>
+    <p class="MsoNormal">
+        <span lang="EN-US">Cards are ranked from highest to lowest as follow:<o:p></o:p></span></p>
+    <table border="1" cellpadding="0" cellspacing="0" class="MsoTableGrid">
+        <tr>
+            <td valign="top" width="247" class="bg-header">
+                <p class="MsoNormal">
+                    <b><span lang="EN">Qualifying Cards<o:p></o:p></span></b></p>
+            </td>
+            <td valign="top" class="style9 bg-header">
+                <p class="MsoNormal">
+                    <b><span lang="EN">Ranked Poker hand <o:p></o:p></span></b>
+                </p>
+            </td>
+            <td valign="top" width="199"  class="bg-header">
+                <p align="center" class="MsoNormal">
+                    <b><span lang="EN">Pays<o:p></o:p></span></b></p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top" width="247">
+                <p class="MsoNormal">
+                    <span lang="EN"><o:p>&nbsp;</o:p></span></p>
+                <p class="MsoNormal">
+                    <span lang="EN">Royal Flush<o:p></o:p></span></p>
+            </td>
+            <td valign="top" class="style9">
+                <p class="MsoNormal">
+                        <img alt="" class="style3" src="assets/images/card/ace_spade.png" /><img alt="" class="style3" src="assets/images/card/king_spade.png" /><img alt="" class="style3" src="assets/images/card/queen_spade.png" /><img alt=""                class="style3" src="assets/images/card/Jack_spade.png" /><img alt="" class="style3" src="assets/images/card/10_spade.png" /></p>
+            </td>
+            <td valign="top" width="199">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN"><o:p>&nbsp;</o:p></span></p>
+                <p align="center" class="MsoNormal">
+                    <span lang="EN">100 to 1<o:p></o:p></span></p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top" width="247">
+                <p class="MsoNormal">
+                    <span lang="EN"><o:p>&nbsp;</o:p></span></p>
+                <p class="MsoNormal">
+                    <span lang="EN">Straight Flush<o:p></o:p></span></p>
+            </td>
+            <td valign="top" class="style9">
+                <p class="MsoNormal">
+                    <img alt="" class="style3" src="assets/images/card/5_spade.png" /><img 
+                        alt="" class="style3" src="assets/images/card/4_spade.png" /><img alt="" 
+                        class="style3" src="assets/images/card/3_spade.png" /><img alt="" 
+                        class="style3" src="assets/images/card/2_spade.png" /><img alt="" 
+                        class="style3" src="assets/images/card/ace_spade.png" /></p>
+            </td>
+            <td valign="top" width="199">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN"><o:p>&nbsp;</o:p></span></p>
+                <p align="center" class="MsoNormal">
+                    <span lang="EN">50 to 1<o:p></o:p></span></p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top" width="247">
+                <p class="MsoNormal">
+                    <span lang="EN"><o:p>&nbsp;</o:p></span></p>
+                <p class="MsoNormal">
+                    <span lang="EN">Four of A Kind<o:p></o:p></span></p>
+            </td>
+            <td valign="top" class="style9">
+                <p class="MsoNormal">
+                    <img alt="" class="style3" src="assets/images/card/ace_spade.png" /><img alt="" 
+                        class="style3" src="assets/images/card/ace_club.png" /><img alt="" 
+                        class="style3" src="assets/images/card/ace_diamond.png" /><img alt="" 
+                        class="style3" src="assets/images/card/ace_heart.png" /><img alt="" 
+                        class="style3" src="assets/images/card/8_heart.png" /></p>
+            </td>
+            <td valign="top" width="199">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN"><o:p>&nbsp;</o:p></span></p>
+                <p align="center" class="MsoNormal">
+                    <span lang="EN">20 to 1<o:p></o:p></span></p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top" width="247">
+                <p class="MsoNormal">
+                    <span lang="EN"><o:p>&nbsp;</o:p></span></p>
+                <p class="MsoNormal">
+                    <span lang="EN">Full House<o:p></o:p></span></p>
+            </td>
+            <td valign="top" class="style9">
+                <p class="MsoNormal">
+                    <span ><img alt="" class="style3" src="assets/images/card/3_spade.png" /><img 
+                        alt="" class="style3" src="assets/images/card/3_club.png" /><img alt="" 
+                        class="style3" src="assets/images/card/3_diamond.png" /><img alt="" class="style3" src="assets/images/card/8_heart.png" /><img 
+                        alt="" class="style3" src="assets/images/card/8_club.png" /></span></p>
+            </td>
+            <td valign="top" width="199">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN"><o:p>&nbsp;</o:p></span></p>
+                <p align="center" class="MsoNormal">
+                    <span lang="EN">7 to 1<o:p></o:p></span></p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top" width="247">
+                <p class="MsoNormal">
+                    <span lang="EN"><o:p>&nbsp;</o:p></span></p>
+                <p class="MsoNormal">
+                    <span lang="EN">Flush<o:p></o:p></span></p>
+            </td>
+            <td valign="top" class="style9">
+                <p class="MsoNormal">
+                    <span>
+                    <img alt="" class="style3" src="assets/images/card/queen_heart.png" /><img 
+                        alt="" class="style3" src="assets/images/card/jack_heart.png" /><img alt="" 
+                        class="style3" src="assets/images/card/5_heart.png" /><img alt="" 
+                        class="style3" src="assets/images/card/3_heart.png" /><img alt="" 
+                        class="style3" src="assets/images/card/2_heart.png" /></span></p>
+            </td>
+            <td valign="top" width="199">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN"><o:p>&nbsp;</o:p></span></p>
+                <p align="center" class="MsoNormal">
+                    <span lang="EN">5 to 1<o:p></o:p></span></p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top" width="247">
+                <p class="MsoNormal">
+                    <span lang="EN"><o:p>&nbsp;</o:p></span></p>
+                <p class="MsoNormal">
+                    <span lang="EN">Straight<span>&nbsp;&nbsp; </span><o:p></o:p></span>
+                </p>
+                <p class="MsoNormal">
+                    <span lang="EN">(</span><b><span lang="EN-US">5,<span> </span>4,<span> </span>3, 
+                    2,<span> </span>Ace </span></b><span lang="EN-US">is a lowest straight)</span><span 
+                        lang="EN"><o:p></o:p></span></p>
+            </td>
+            <td valign="top" class="style9">
+                <p class="MsoNormal">
+                    <span>
+                    <img alt="" class="style3" src="assets/images/card/ace_heart.png" /><img alt="" 
+                        class="style3" src="assets/images/card/king_club.png" /><img alt="" 
+                        class="style3" src="assets/images/card/queen_heart.png" /><img alt="" 
+                        class="style3" src="assets/images/card/Jack_spade.png" /><img alt="" 
+                        class="style3" src="assets/images/card/10_spade.png" /></span></p>
+            </td>
+            <td valign="top" width="199">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN"><o:p>&nbsp;</o:p></span></p>
+                <p align="center" class="MsoNormal">
+                    <span lang="EN">4 to 1<o:p></o:p></span></p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top" width="247">
+                <p class="MsoNormal">
+                    <span lang="EN"><o:p>&nbsp;</o:p></span></p>
+                <p class="MsoNormal">
+                    <span lang="EN">Three of A Kind<o:p></o:p></span></p>
+            </td>
+            <td valign="top" class="style9">
+                <p class="MsoNormal">
+                    <span>
+                    <img alt="" class="style3" src="assets/images/card/9_spade.png" /><img alt="" 
+                        class="style3" src="assets/images/card/9_club.png" /><img alt="" 
+                        class="style3" src="assets/images/card/9_diamond.png" /><img alt="" 
+                        class="style3" src="assets/images/card/7_heart.png" /><img alt="" 
+                        class="style3" src="assets/images/card/3_club.png" /></span></p>
+            </td>
+            <td valign="top" width="199">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN"><o:p>&nbsp;</o:p></span></p>
+                <p align="center" class="MsoNormal">
+                    <span lang="EN">3 to 1<o:p></o:p></span></p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top" width="247">
+                <p class="MsoNormal">
+                    <span lang="EN"><o:p>&nbsp;</o:p></span></p>
+                <p class="MsoNormal">
+                    <span lang="EN">Two Pairs<o:p></o:p></span></p>
+            </td>
+            <td valign="top" class="style9">
+                <p class="MsoNormal">
+                    <span>
+                    <img alt="" class="style3" src="assets/images/card/7_heart.png" /><img alt="" 
+                        class="style3" src="assets/images/card/7_club.png" /><img alt="" 
+                        class="style3" src="assets/images/card/5_heart.png" /><img alt="" 
+                        class="style3" src="assets/images/card/5_club.png" /><img alt="" 
+                        class="style3" src="assets/images/card/queen_heart.png" /></span></p>
+            </td>
+            <td valign="top" width="199">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN"><o:p>&nbsp;</o:p></span></p>
+                <p align="center" class="MsoNormal">
+                    <span lang="EN">2 to 1<o:p></o:p></span></p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top" width="247">
+                <p class="MsoNormal">
+                    <span lang="EN"><o:p>&nbsp;</o:p></span></p>
+                <p class="MsoNormal">
+                    <span lang="EN">One Pair<o:p></o:p></span></p>
+            </td>
+            <td valign="top" class="style9">
+                <p class="MsoNormal">
+                    <span>
+                    <img alt="" class="style3" src="assets/images/card/Jack_spade.png" /><img 
+                        alt="" class="style3" src="assets/images/card/jack_heart.png" /><img alt="" 
+                        class="style3" src="assets/images/card/king_club.png" /><img alt="" 
+                        class="style3" src="assets/images/card/9_diamond.png" /><img alt="" 
+                        class="style3" src="assets/images/card/7_spade.png" /></span></p>
+            </td>
+            <td valign="top" width="199">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN"><o:p>&nbsp;</o:p></span></p>
+                <p align="center" class="MsoNormal">
+                    <span lang="EN">1 to 1<o:p></o:p></span></p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top" width="247">
+                <p class="MsoNormal">
+                    <span lang="EN"><o:p>&nbsp;</o:p></span></p>
+                <p class="MsoNormal">
+                    <span lang="EN">Ace-King<o:p></o:p></span></p>
+            </td>
+            <td valign="top" class="style9">
+                <p class="MsoNormal">
+                    <span>
+                    <img alt="" class="style3" src="assets/images/card/ace_heart.png" /><img alt="" 
+                        class="style3" src="assets/images/card/king_spade.png" /><img alt="" class="style3" src="assets/images/card/8_spade.png" /><img alt="" 
+                        class="style3" src="assets/images/card/7_heart.png" /><img alt="" 
+                        class="style3" src="assets/images/card/3_club.png" /></span></p>
+            </td>
+            <td valign="top" width="199">
+                <p align="center" class="MsoNormal">
+                    <span lang="EN"><o:p>&nbsp;</o:p></span></p>
+                <p align="center" class="MsoNormal">
+                    <span lang="EN">1 to 1<o:p></o:p></span></p>
+            </td>
+        </tr>
+    </table>
+    <p class="MsoNormal">
+        <span lang="EN"><o:p>&nbsp;</o:p></span></p>
+   
+   <p class="MsoNormal">
+        <span lang="EN-US" class="headline2">Progressive Jackpot<o:p></o:p></span>
+    </p>
+    <p class="MsoNormal">
+        <span lang="EN">Is an optional wager placed prior to the cards’ being dealt that 
+        entitles the Player to a Jackpot payout if the Player’s hand qualifies according 
+        to the progressive Jackpot Payouts.<o:p></o:p></span></p>
+    <table border="1" cellpadding="0" cellspacing="0" class="MsoTableGrid">
+		<tr>
+            <td valign="top" width="247" class="bg-header">
+                <p class="MsoNormal">
+                    <b><span lang="EN">Progressive Jackpot</span></b></p>
+            </td>
+            <td valign="top" class="style9 bg-header">
+                <p class="MsoNormal">
+                    <b><span lang="EN">Pays</span></b>
+                </p>
+            </td>
+		</tr>
+		<tr>
+            <td valign="top" width="247">
+                <p class="MsoNormal"><span lang="EN">Royal Flush</span></p>
+            </td>
+            <td valign="top" class="style9">
+                <p class="MsoNormal"><span lang="EN">100% of the Progressive Jackpot</span></p>
+            </td>
+		</tr>
+		<tr>
+            <td valign="top" width="247">
+                <p class="MsoNormal"><span lang="EN">Straight Flush</span></p>
+            </td>
+            <td valign="top" class="style9">
+                <p class="MsoNormal"><span lang="EN">10% of the Progressive Jackpot</span></p>
+            </td>
+		</tr>
+		<tr>
+            <td valign="top" width="247">
+                <p class="MsoNormal"><span lang="EN">Four of A Kind</span></p>
+            </td>
+            <td valign="top" class="style9">
+                <p class="MsoNormal"><span lang="EN">$250</span></p>
+            </td>
+		</tr>
+		<tr>
+            <td valign="top" width="247">
+                <p class="MsoNormal"><span lang="EN">Full House</span></p>
+            </td>
+            <td valign="top" class="style9">
+                <p class="MsoNormal"><span lang="EN">$50</span></p>
+            </td>
+		</tr>
+		<tr>
+            <td valign="top" width="247">
+                <p class="MsoNormal"><span lang="EN">Flush</span></p>
+            </td>
+            <td valign="top" class="style9">
+                <p class="MsoNormal"><span lang="EN">$25</span></p>
+            </td>
+		</tr>
+	</table>
+		
+	<p class="MsoNormal"><b><span class="style10">PAYMENT METHOD</span></b></p>
+	<p class="MsoNormal"><span>All winning bets are paid by chips.</span></p>	
+		
+		
+    <p class="MsoNormal">
+        <b><span lang="EN-US"><span class="style10">IRREGULARITIES</span><span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        </span><o:p></o:p></span></b>
+    </p>
+    <p class="MsoNormal"><span>1.	The hand shall be voided in the event of a misdeal. Players have the option to alter or change their bets.</span></p>	
+	<p class="MsoNormal"><span>2.	If the Dealer does not receive the correct number of cards for their hand the round will be void.</span></p>	
+	<p class="MsoNormal"><span>3.	If a box with a wager is not given cards players that received cards will be given the option to stay in the hand or opt out.</span></p>	
+	<p class="MsoNormal"><span>4.	If an empty non wager box has been dealt to in error and noticed after any Players have viewed their cards; then the extra hand shall be discarded, and play continues.</span></p>	
+	<p class="MsoNormal"><span>5.	One exposed card dealt shall not constitute a misdeal. The Dealer will turn the card over and continue to deal the game in this event. If the face up card is on the Dealer’s hand, that card shall be the Dealer’s face up card.</span></p>	
+	<p class="MsoNormal"><span>6.	The round of play shall constitute a misdeal when two or more cards of the entire hand are incorrectly exposed.</span></p>	
+	<p class="MsoNormal"><span>7.	The Players shall not exchange cards or communicate information regarding their hand. Any violation may result in their hands being deemed a "dead hand" i.e. the Player shall lose their ante and jackpot wager and take no further part in that round of play.</span></p>	
+	<p class="MsoNormal"><span>8.	In the event of a Progressive Jackpot, payment may be withheld for a period of up to 72 hours or until determination has been made as to the validity of the patron’s claim.</span></p>	
+	<p class="MsoNormal"><span>9.	Verification must be sought by Surveillance if any Players inadvertently picked up cards belonging to another Player. After confirmation, the cards will be returned to the rightful position.</span></p>	
+	<p class="MsoNormal"><span>10.	During settlement, if a player’s “Bet” is less than double the Ante, the Dealer shall pay/take the actual, and inform the Player of the correct betting procedure.</span></p>
+	<p class="MsoNormal"><span>11.	During settlement, if a player’s “Bet” is greater than double the Ante, the Dealer shall pay/take the amount equal to double the Ante and inform the Player of the correct betting procedure.</span></p>
+	<p class="MsoNormal"><span>12.	The ante shall be forfeited in the event that a Player after making an ante bet does not have enough money to wager the “bet”.</span></p>
+	<p class="MsoNormal"><span>13.	If cards are delivered to a box with no wager, the cards will be placed in the discard rack and the game will continued.<span></p>
+	<p class="MsoNormal"><span>14.	Table Games Management has the right to make a final decision if there is any dispute regarding all above stated Irregularities.</span></p>
+ 
+	</br>
+  	<p class="MsoNormal"><b><span class="style10">PROTOCOL FOR RESOLVING DISPUTES BETWEEN THE CASINO AND PLAYERS</span></b></p>
+	<p class="MsoNormal"><span>1.	When disputes arise, a supervisor or manager from the relevant gambling management department must be immediately notified for investigation and provide a resolution.</span></p>
+	<p class="MsoNormal"><span>2.	The Casino will investigate using available information such as system recordings, interviews, and surveillance footage …to resolve customer disputes according to gambling regulations. </span></p>
+	<p class="MsoNormal"><span>3.	All disputes will be handled based on specific game regulations. </span></p>
+	<p class="MsoNormal"><span>4.	If a dispute results from gambling equipment malfunction or process errors not caused by the customer, Casino management may: </span></p>
+	<p class="MsoNormal"><span>&nbsp;•	Retain related betting or winning credits until investigation completion.</span></p>
+	<p class="MsoNormal"><span>&nbsp;•	Turn off related gambling equipment during investigation.</span></p>
+	<p class="MsoNormal"><span>&nbsp;•	Guide employees involved in process errors according to Casino HR policies. </span></p>
+	<p class="MsoNormal"><span>5.	Management has the authority to make the final decision in any disputes.</span></p>
+	<p class="MsoNormal"><span>6.	Players dissatisfied with the Casino Management Board's decision or internal dispute resolution process can escalate disputes to competent authorities or seek resolution through courts or arbitrators in Vietnam.</span></p>
+    
+    </div>
+</div>
+</body>
+</html>
