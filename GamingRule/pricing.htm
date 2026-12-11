@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+    <meta name="description" content="">
+    <meta name="author" content="">
+
+    <title>Gaming Rule</title>
+
+    <!-- Bootstrap Core CSS -->
+    <link href="bootstrap/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Custom Fonts -->
+    <link href="bootstrap/font-awesome/css/font-awesome.min.css" rel="stylesheet" type="text/css">
+
+    <script>
+        document.onselectstart = function () {
+            window.getSelection().removeAllRanges();
+        };
+    </script>
+    <script>
+        var idleTime = 30000;
+        var idleTimer;
+
+        function startIdleTimer() {
+            idleTimer = setTimeout(goHome, idleTime);
+        }
+
+        function resetIdleTimer() {
+            clearTimeout(idleTimer);
+            startIdleTimer();
+        }
+
+        function goHome() {
+            window.location.href = "home.htm";
+        }
+
+        ["touchstart", "touchmove", "click", "scroll"].forEach(function (evt) {
+            document.addEventListener(evt, resetIdleTimer, true);
+        });
+
+        startIdleTimer();
+    </script>
+    <script>
+        document.addEventListener('gesturestart', function (e) {
+            e.preventDefault();
+        });
+
+        document.addEventListener('touchmove', function (e) {
+            if (e.scale && e.scale !== 1) {
+                e.preventDefault();
+            }
+        }, { passive: false });
+
+        document.addEventListener('dblclick', function (e) {
+            e.preventDefault();
+        }, { passive: false });
+    </script>
+</head>
+
+<body style="overflow: -moz-scrollbars-vertical;overflow-x: hidden;">
+    <div class="row">
+        <div class="col-sm-12" style="background-color:white">
+            <div class="row">
+                <div class="col-sm-1" style="vertical-align:middle;text-align:left;padding-left:10px">
+                    <a href="home.htm"><h1><img src="assets/images/btn_back.png" height="80" /></h1></a>
+                </div>
+                <div class="col-sm-10" id="parent-element" style="height:120px;text-align:center">
+                    <h1 style="color:#6c000a;font-size:100px;font-weight:bold">GAME RULES</h1>
+                </div>
+                <div class="col-sm-1" style="text-align:right;vertical-align:middle">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <link href="assets/main.css" rel="stylesheet" type="text/css" />
+    <style>
+        html, body {
+            overflow-y: auto;
+            overflow-x: hidden;
+            touch-action: pan-y;
+        }
+        p.MsoNormal {
+            margin-top: 0in;
+            margin-right: 0in;
+            margin-bottom: 12.0pt;
+            margin-left: 0in;
+            line-height: 135%;
+            font-size: 20px;
+        }
+    </style>
+
+    <div style="padding: 10px 30px;">
+        <div class="game_title">PRICING AND REWARDS POLICY</div>
+        <div class="game_rule">
+            <p class="MsoNormal">1. In addition to payouts in all games, The Grand Ho Tram provides commercial pricing discounts and other rewards to all eligible casino players who satisfy the relevant terms and conditions set forth in the Pricing and Rewards Policy (briefly referred to as “Pricing Policy”).</p>
+            <p class="MsoNormal">2. The Pricing Policy, which represents The Grand Ho Tram’s commitments to all eligible casino players, shall form an integral part of, and/or supplement to, the rules of games, the VIP Rolling Programs, including all programs or agreements that pre-existed before the effective date of the Pricing Policy. Where such a program or agreement does not exit, the terms and conditions of the Pricing Policy shall apply. Where the terms and conditions of the Pricing Policy conflict with the terms and conditions of a pre-existing program or agreement, the terms and conditions of the Pricing Policy shall prevail, unless otherwise specifically approved by The Grand Ho Tram’s management. Where the terms and conditions of the Pricing Policy conflict with the terms and conditions of a program or agreement executed after the effective date of the Pricing Policy the latter shall prevail.</p>
+            <p class="MsoNormal">3. The Pricing Policy may be modified by The Grand Ho Tram’s management from time to time.</p>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+    <meta name="description" content="">
+    <meta name="author" content="">
+
+    <title>Gaming Rule</title>
+
+    <!-- Bootstrap Core CSS -->
+    <link href="bootstrap/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Custom Fonts -->
+    <link href="bootstrap/font-awesome/css/font-awesome.min.css" rel="stylesheet" type="text/css">
+
+    <script>
+        document.onselectstart = function () {
+            window.getSelection().removeAllRanges();
+        };
+    </script>
+    <script>
+        var idleTime = 30000;
+        var idleTimer;
+
+        function startIdleTimer() {
+            idleTimer = setTimeout(goHome, idleTime);
+        }
+
+        function resetIdleTimer() {
+            clearTimeout(idleTimer);
+            startIdleTimer();
+        }
+
+        function goHome() {
+            window.location.href = "home_vn.htm";
+        }
+
+        ["touchstart", "touchmove", "click", "scroll"].forEach(function (evt) {
+            document.addEventListener(evt, resetIdleTimer, true);
+        });
+
+        startIdleTimer();
+    </script>
+    <script>
+        document.addEventListener('gesturestart', function (e) {
+            e.preventDefault();
+        });
+
+        document.addEventListener('touchmove', function (e) {
+            if (e.scale && e.scale !== 1) {
+                e.preventDefault();
+            }
+        }, { passive: false });
+
+        document.addEventListener('dblclick', function (e) {
+            e.preventDefault();
+        }, { passive: false });
+    </script>
+</head>
+
+<body style="overflow: -moz-scrollbars-vertical;overflow-x: hidden;">
+    <div class="row">
+        <div class="col-sm-12" style="background-color:white">
+            <div class="row">
+                <div class="col-sm-1" style="vertical-align:middle;text-align:left;padding-left:10px">
+                    <a href="home_vn.htm"><h1><img src="assets/images/btn_back.png" height="80" /></h1></a>
+                </div>
+                <div class="col-sm-10" id="parent-element" style="height:120px;text-align:center">
+                    <h1 style="color:#6c000a;font-size:85px;font-weight:bold">LUẬT TRÒ CHƠI</h1>
+                </div>
+                <div class="col-sm-1" style="text-align:right;vertical-align:middle">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <link href="assets/main.css" rel="stylesheet" type="text/css" />
+    <style>
+        html, body {
+            overflow-y: auto;
+            overflow-x: hidden;
+            touch-action: pan-y;
+        }
+        p.MsoNormal {
+            margin-top: 0in;
+            margin-right: 0in;
+            margin-bottom: 12.0pt;
+            margin-left: 0in;
+            line-height: 135%;
+            font-size: 20px;
+        }
+    </style>
+
+    <div style="padding: 10px 30px;">
+        <div class="game_title">CHÍNH SÁCH GIÁ VÀ TRẢ THƯỞNG</div>
+        <div class="game_rule">
+            <p class="MsoNormal">1. Ngoài phương thức trả thưởng trong tất cả trò chơi, The Grand Hồ Tràm còn cung cấp những ưu đãi thương mại và các phần thưởng khác cho mọi khách chơi casino đủ điều kiện, miễn là đáp ứng đầy đủ các điều kiện và điều khoản quy định trọng Chính sách giá và trả thưởng (gọi tắt là “Chính sách giá”).</p>
+            <p class="MsoNormal">2. Chính sách giá thể hiện cam kết của The Grand Hồ Tràm đối với tất cả khách chơi casino đủ điều kiện và sẽ là phần không thể tách rời, và/hoặc đóng vai trò bổ sung cho thể lệ các trò chơi, các Chương trình VIP Rolling, cũng như mọi chương trình hoặc thỏa thuận đã có trước ngày Chính sách giá có hiệu lực. Trong trường hợp không tồn tại chương trình hay thỏa thuận nào trước đó, các điều khoản và điều kiện trong Chính sách giá sẽ được áp dụng. Nếu có sự mâu thuẫn giữa Chính sách giá và điều kiện và điều khoản của một chương trình hay thỏa thuận đã tồn tại trước đó, thì Chính sách giá sẽ được ưu tiên áp dụng, trừ khi Ban quản lý The Grand Hồ Tràm có phê duyệt khác. Nếu điều kiện và điều khoản của Chính sách Giá mâu thuẫn với điều kiện và điều khoản của một chương trình hoặc thỏa thuận được thực hiện sau ngày có hiệu lực của Chính sách Giá, thì các điều khoản và điều kiện sau sẽ được áp dụng.</p>
+            <p class="MsoNormal">3. Chính sách giá có thể được ban quản lý The Grand Ho Tram thay đổi theo thời gian.</p>
+        </div>
+    </div>
+</body>
+</html>
